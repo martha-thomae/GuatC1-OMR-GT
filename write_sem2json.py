@@ -2,8 +2,8 @@ from pathlib import Path
 import json
 
 
-sem_indir = Path("corrected-merged-samples/semantic/")
-hummens_indir = Path("corrected-merged-samples/mens/")
+sem_indir = Path("merged-samples/semantic/")
+hummens_indir = Path("merged-samples/mens/")
 outdir = Path("original/")
 
 piece_names = [
@@ -53,7 +53,7 @@ for piece_name in piece_names:
         # - the content to include it in the 'semantic' value of the corresponding region in the JSON file
         # Retrieving content
         with seq_filepath.open("r") as f:
-            content = f.read().replace("\\n", "\n")
+            content = f.read()
         # Retrieving region (from filepath name)
         region_id = seq_filepath.stem.split("_Region")[-1]
         # Assigning the semantic content to the corresponding region in the json file
