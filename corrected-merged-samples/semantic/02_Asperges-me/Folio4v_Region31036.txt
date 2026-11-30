@@ -1,0 +1,1 @@
+*clefC3\n[SB\nSc]\n[Sd\nSe]\n[Se\nSd]\n[SB\nSc\nSd\nSG\nSA]\nSG\n=\n[SG\nSA]\n[Sc\nSB]\n[Sc\nSd]\n*custosd\n

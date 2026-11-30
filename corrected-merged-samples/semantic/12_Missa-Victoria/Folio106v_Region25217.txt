@@ -1,0 +1,1 @@
+*clefC3\n*k[b-]\n*met(C|3/2)\nSr_2\nsr_2\nS.G\nS.d\nS.e\nS.c\nSd\nse\ns~f\nS~g\nS~f\ns~e\ns~d\nS~c\n*custosd\n

@@ -1,0 +1,1 @@
+*clefG2\n*met(C)\nsa\nMa\nsb\nMa\nMb\\\nMcc\nMdd\nmcc\nmb\\\nMcc\nMee\nMff\nsee\nmdd\nmcc\nMdd\nMdd\n*custosee\n

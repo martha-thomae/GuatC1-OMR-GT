@@ -1,0 +1,1 @@
+*clefG2\n*k[b-]\n*met(C)\nLr_3\nLr_3\ns.dd\nMg\nMa\nMb-\ns.cc\nMb-\nsa\nMg\nsdd\nMg\nMa\nMb-\nscc\nMb-\nMg\n*custosdd\n

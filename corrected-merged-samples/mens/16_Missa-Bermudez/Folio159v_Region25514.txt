@@ -1,0 +1,1 @@
+*clefC3\n*met(C)\nse\nMe\nsA\nMe\nsA\nse\nmB\nmB\nmB\nmB\nM:e\nmd\nmc\\\nmB\nMA\nmA\nmA\nmA\nmA\nM:d\nmc\\\n*custosB\n

@@ -1,0 +1,1 @@
+*clefC4\nsr_3\nsc\nMc\nMc\nSd\nsc\nsB\nsA\nSc\nLr_3\nSr_3\nsc\nMA\\\nMc\nSB\nsA\nsr_2\ns.G\nME\nsG\nsG\nSF\nSE\nLr_3\nSr_3\ns.c\nMA\\\nMA\\\nMA\\\n*custosc\n

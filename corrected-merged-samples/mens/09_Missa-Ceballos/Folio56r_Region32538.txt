@@ -1,0 +1,1 @@
+*clefC4\n*met(C)\nLr_3\ns:A\nMA\\\nMF\nMG\nMA\nMF\nsE\nMr_2\nsA\nMA\\\nMF\nMG\n*custosA\n

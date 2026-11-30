@@ -1,0 +1,1 @@
+*clefC3\n*met(C|3/2)\nsG\nsG\nsA\nSB\nsA\nsB\nsc\nsA\nSd\nsr_3\nsG\nsA\nsA\nSB\nsA\nsB\nsc\nsA\n*custose\n

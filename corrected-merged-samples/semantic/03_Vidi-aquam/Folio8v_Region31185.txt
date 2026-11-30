@@ -1,0 +1,1 @@
+*clefC3\n[Sc\nSB]\n[SA\nSd\nSc\nLB]\n[SB\nSc\nSB\nSA\nLG]\nSG\n[SF\nSA\nSc]\n[Sc\nSd\nLc]\n[Sc\nSd\nSe\nLd]\n*custosd\n

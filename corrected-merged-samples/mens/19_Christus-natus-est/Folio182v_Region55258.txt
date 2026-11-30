@@ -1,0 +1,1 @@
+*clefC3\n*k[b-]\n*met(C)\nsr_4\nsd\nse\nsf#\nM:g\nmf\nMe\nMc\\\nsd\nMr_3\nMd\nsd\ns:a\nMe\nmf#\nMg\nmf\nsg\nMc\\\nMf\nMd\n*custosg\n

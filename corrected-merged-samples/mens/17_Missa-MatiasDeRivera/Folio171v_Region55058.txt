@@ -1,0 +1,1 @@
+*clefC3\nM:c\\\nmc\\\nsd\nLr_3\nMr_3\nsc\nMd\nsc\nsd\nse\nM:d\nmc\\\nMB\nsc\nMB\nMc\nM:e\nme\nMf\nMd\nMe\n*custosc\n

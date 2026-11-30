@@ -1,0 +1,1 @@
+*clefF4\n*k[b-]\n*met(C)\ns:F\nMC\nsD\nM:AA\nmBB-\nMC\nMAA\nMBB-\nMC\nMFF\nsF\nME\nMF\nMD\\\nsC\nMFF\nsF\nME\nsD\nSC\n==\n

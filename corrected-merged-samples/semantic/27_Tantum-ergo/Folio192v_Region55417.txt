@@ -1,0 +1,1 @@
+*clefG2\n*k[b-]\n*met(C|)\nLr_2\nSf\nsg\ns.a\nMa\nSa\nsg\nsb-\nSa\nsg\nMf\nsf\n

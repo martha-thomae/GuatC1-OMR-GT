@@ -1,0 +1,1 @@
+*clefC1\nM:a\nma\nMg\\\nM:b\nmb\nsb\nSr_3\nMr_3\nMg\\\nMa\nMa\nMg\nMg\nsf\nse\nsr_2\nMr_3\nMa\nMg#\\\nsa\nMb\n*custosa\n

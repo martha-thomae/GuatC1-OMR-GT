@@ -1,0 +1,1 @@
+*clefC4\nM:A\nmG\nMF\nME\nMD\nMC\nM:F\nmE\nsC\nLr_3\nMr_1\nMC\nMD\nME\nMF\nMG\nsA\nMr_2\nMG\n*custosA\n

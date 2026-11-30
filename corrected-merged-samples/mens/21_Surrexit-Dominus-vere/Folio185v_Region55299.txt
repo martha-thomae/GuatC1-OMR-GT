@@ -1,0 +1,1 @@
+*clefC4\n*k[b-]\nMr_3\nM:A\nmE\nMG\nMC\nMc\nMA\\\nMA\\\nsG\nMr_3\nMc\nsA\nMc\nmB-\nmA\\\nMB-\nsc\nM:A\\\nmB-\nMc\n*custosd\n

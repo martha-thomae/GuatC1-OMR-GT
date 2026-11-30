@@ -1,0 +1,1 @@
+*clefC1\nSe\nsr_1\nse\nse\nse\nSd\nsd\n*met(C)\nsd\nLr_2\nsr_2\nMr_2\nMg\nMf\nMd\nMe\nMf#\nsg\nsg\nSr_3\nsr_3\nMr_3\nMg\\\nMa\nMcc\nMb\nMa\n*custosg\n

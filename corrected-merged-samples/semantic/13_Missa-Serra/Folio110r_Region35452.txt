@@ -1,0 +1,1 @@
+*clefF4\n*k[b-e-]\n*met(C)\nLr_3\nLr_3\nLr_4\nSr_4\nsr_4\nsF\nsD\nMF\nMBB-\nsC\nM.BB-\nmC\nmD\\\nmE-\nsF\nME-\nMD\\\nsF\nME\nsF\n*custosBB\n

@@ -1,0 +1,1 @@
+*clefC4\nsr_2\nMr_1\nMr_1\nME\nM:F\nmE\nMF\nsE\nMG\nM:F\nmE\nMF\n*met(C)\nsE\nM:C\nmD\nSE\n==\n

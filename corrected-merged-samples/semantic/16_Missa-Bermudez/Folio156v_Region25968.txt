@@ -1,0 +1,1 @@
+*clefG2\n*met(C)\nLr_3\nSr_3\nsr_3\ns.cc\nMcc\nMcc\nMb\\\nsa\nsg#\nMr_2\nMb\\\nMcc\nmcc\nmb\\\n*custoscc\n

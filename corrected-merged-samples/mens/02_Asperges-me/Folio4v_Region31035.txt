@@ -1,0 +1,1 @@
+*clefC3\n*met(C|)\n[Sd\nSe\nSf\nSg]\n[Sg\nSf]\n[Se\nSd]\nSe\nSd\n*custosB\n

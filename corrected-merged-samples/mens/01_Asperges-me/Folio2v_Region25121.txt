@@ -1,0 +1,1 @@
+*clefG2\n*met(C)\nsr_3\n[scc\nsdd]\nsb\nscc\nsdd\nMcc\nMee\nsff\nsdd\nMee\nscc\nMb\nM:dd\nmee\n*custosff\n

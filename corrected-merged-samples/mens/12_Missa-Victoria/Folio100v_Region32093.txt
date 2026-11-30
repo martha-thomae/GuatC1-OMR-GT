@@ -1,0 +1,1 @@
+*clefC3\n*k[b-]\nLr_3\nSr_3\nsr_3\nM:d\nmd\nMd\nMd\nMe\nmc\\\nmd\nme\nmf\nsg\nmf#\nme\nMf\nMg\nsc\nM:e\nme\nMf\nMe\nMg\nM:g\nmf\nme\nmd\nMe\nMc\nM:d\nme\n*custosf\n

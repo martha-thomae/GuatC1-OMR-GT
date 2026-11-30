@@ -1,0 +1,1 @@
+*clefF4\nMF\nMF\nsE\nsD\nM:C\nmBB\nMAA\nMAA\nsGG\nSr_3\nsG\nMF\nMF\nsE\nMD\\\nMD\\\nM:C\nmBB\nsAA\nsGG\nSr_3\nMr_2\nMC\nsBB\nsAA\nsGG\nsC\nMD\nMD\nSAA\n*met(C|3/2)\n
