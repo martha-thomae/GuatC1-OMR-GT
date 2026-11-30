@@ -2,7 +2,7 @@
     "regions": [
         {
             "image_name": "54v.jpg",
-            "semantic": "*clefG2\n*met(C)\nsee\nMff\nMee\nMcc\nMdd\nsee\nMr_4\nMcc\nMdd\nMee\nMff\nM.ee\nmdd\nMcc\nmb/\nma\n*custosb\n",
+            "semantic": "*clefG2\n*met(C)\nsee\nMff\nMee\nMcc\nMdd\nsee\nMr_4\nMcc\nMdd\nMee\nMff\nM.ee\nmdd\nMcc\nmb\nma\n*custosb\n",
             "bounding_box": {
                 "fromX": 294,
                 "toX": 1164,
@@ -44,7 +44,7 @@
         },
         {
             "image_name": "54v.jpg",
-            "semantic": "*clefC3\n*met(C)\nLr_3\nLr_3\nse\nMf\nMe\nMc\\\nMd\nse\nMr_3\nMc\\\nMd\nMe\nMf\nsd\nmc#/\nmB\nSc#\n==\n",
+            "semantic": "*clefC3\n*met(C)\nLr_3\nLr_3\nse\nMf\nMe\nMc\\\nMd\nse\nMr_3\nMc\\\nMd\nMe\nMf\nsd\nmc#\nmB\nSc#\n==\n",
             "bounding_box": {
                 "fromX": 328,
                 "toX": 1144,
@@ -72,7 +72,7 @@
         },
         {
             "image_name": "54v.jpg",
-            "semantic": "*clefC3\nmc\\\nmd\nme\nmf\nMg\nMc\\\nMd\nMB\nMA\nsd\nmc#/\nmB\nsc#\n==\n",
+            "semantic": "*clefC3\nmc\\\nmd\nme\nmf\nMg\nMc\\\nMd\nMB\nMA\nsd\nmc#\nmB\nsc#\n==\n",
             "bounding_box": {
                 "fromX": 206,
                 "toX": 1145,
@@ -156,7 +156,7 @@
         },
         {
             "image_name": "55r.jpg",
-            "semantic": "*clefC4\n*met(C)\nsA\nMG\nM.c\nmB\nMA\\\nMG\nMA\\\nsF\nME\nsA\nMF\nMG\nMA/\nsD\nsA\n*custosA\n",
+            "semantic": "*clefC4\n*met(C)\nsA\nMG\nM.c\nmB\nMA\\\nMG\nMA\\\nsF\nME\nsA\nMF\nMG\nMA\nsD\nsA\n*custosA\n",
             "bounding_box": {
                 "fromX": 275,
                 "toX": 1130,
@@ -170,7 +170,7 @@
         },
         {
             "image_name": "55r.jpg",
-            "semantic": "*clefC4\nMr_3\nMA\\\nMG\nM.c\nmB\nMA\\\nMG\nMA/\nMD\nME\nMF\nMD\nSA\n==\n",
+            "semantic": "*clefC4\nMr_3\nMA\\\nMG\nM.c\nmB\nMA\\\nMG\nMA\nMD\nME\nMF\nMD\nSA\n==\n",
             "bounding_box": {
                 "fromX": 157,
                 "toX": 1096,
@@ -184,7 +184,7 @@
         },
         {
             "image_name": "55v.jpg",
-            "semantic": "*clefG2\n*met(C)\nsr_3\nsee\nMff\nMee\nMcc\nsdd\nmcc\nmb\\\nscc\nMa\nM.b/\nma\nsa\n*custosg\n",
+            "semantic": "*clefG2\n*met(C)\nsr_3\nsee\nMff\nMee\nMcc\nsdd\nmcc\nmb\\\nscc\nMa\nM.b\nma\nsa\n*custosg\n",
             "bounding_box": {
                 "fromX": 303,
                 "toX": 1154,
@@ -240,7 +240,7 @@
         },
         {
             "image_name": "55v.jpg",
-            "semantic": "*clefC3\nmA\nmB\nmc\\\nmd\nMe\nMc\\\nMd\nMe\nsf\nsd\nmc/\nmB\nmc\\\nmd\nme\nmc\\\n*custosd\n",
+            "semantic": "*clefC3\nmA\nmB\nmc\\\nmd\nMe\nMc\\\nMd\nMe\nsf\nsd\nmc\nmB\nmc\\\nmd\nme\nmc\\\n*custosd\n",
             "bounding_box": {
                 "fromX": 205,
                 "toX": 1177,
@@ -296,7 +296,7 @@
         },
         {
             "image_name": "56r.jpg",
-            "semantic": "*clefC2\nsa\nMg\nMf\nme/\nmd\nMe\\\nsa\nMg\nMa\nsg\nMf\nse\nSe\n==\n",
+            "semantic": "*clefC2\nsa\nMg\nMf\nme\nmd\nMe\\\nsa\nMg\nMa\nsg\nMf\nse\nSe\n==\n",
             "bounding_box": {
                 "fromX": 160,
                 "toX": 1118,
@@ -310,7 +310,7 @@
         },
         {
             "image_name": "56r.jpg",
-            "semantic": "*clefC4\n*met(C)\nLr_3\ns.A\nMA\\\nMF\nMG\nMA/\nMF\nsE\nMr_2\nsA\nMA\\\nMF\nMG\n*custosA\n",
+            "semantic": "*clefC4\n*met(C)\nLr_3\ns.A\nMA\\\nMF\nMG\nMA\nMF\nsE\nMr_2\nsA\nMA\\\nMF\nMG\n*custosA\n",
             "bounding_box": {
                 "fromX": 317,
                 "toX": 1134,
@@ -324,7 +324,7 @@
         },
         {
             "image_name": "56r.jpg",
-            "semantic": "*clefC4\nMA/\nMF\nsE\nsr_3\nsA\nMB-\nMA\\\nMF\nMG\nSA\nMr_2\nME\nMF\nME\nMC\nMD\nsE\nSA\n==\n",
+            "semantic": "*clefC4\nMA\nMF\nsE\nsr_3\nsA\nMB-\nMA\\\nMF\nMG\nSA\nMr_2\nME\nMF\nME\nMC\nMD\nsE\nSA\n==\n",
             "bounding_box": {
                 "fromX": 154,
                 "toX": 1089,
@@ -338,7 +338,7 @@
         },
         {
             "image_name": "56v.jpg",
-            "semantic": "*clefG2\n*met(C)\nsee\nMff\\\nsee\nMcc\\\nMdd\\\nMee\\\nM.ff\\\nmee\\\nMdd\\\nMcc\\\nsb\nscc\nSr_4\nsee\nMee\\\nMdd\\\n*custoscc\n",
+            "semantic": "*clefG2\n*met(C)\nsee\nMff\nsee\nMcc\nMdd\nMee\nM.ff\nmee\nMdd\nMcc\nsb\nscc\nSr_4\nsee\nMee\nMdd\n*custoscc\n",
             "bounding_box": {
                 "fromX": 279,
                 "toX": 1163,
@@ -352,7 +352,7 @@
         },
         {
             "image_name": "56v.jpg",
-            "semantic": "*clefG2\nscc\nsr_4\nsee\nMff\\\nMee\\\nMcc\\\nsdd\nmcc\\\nmb\\\nMa/\nMb/\nsa\nMr_3\nsee\nMdd\\\nMee\\\nMcc\\\nMb\\\nMb\\\n*custosa\n",
+            "semantic": "*clefG2\nscc\nsr_4\nsee\nMff\nMee\nMcc\nsdd\nmcc\nmb\\\nMa\nMb\nsa\nMr_3\nsee\nMdd\nMee\nMcc\nMb\\\nMb\\\n*custosa\n",
             "bounding_box": {
                 "fromX": 166,
                 "toX": 1160,
@@ -366,7 +366,7 @@
         },
         {
             "image_name": "56v.jpg",
-            "semantic": "*clefG2\nMa/\nMb\\\nMcc\\\nsa\nMg/\nsa\nMr_3\nMee\\\nMff\\\nMee\\\nMcc\\\nMdd\\\nMee\\\nsff\nM.ee\\\nmdd\\\nMdd\\\nsee\n*custosgg\n",
+            "semantic": "*clefG2\nMa\nMb\\\nMcc\nsa\nMg\nsa\nMr_3\nMee\nMff\nMee\nMcc\nMdd\nMee\nsff\nM.ee\nmdd\nMdd\nsee\n*custosgg\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1156,
@@ -380,7 +380,7 @@
         },
         {
             "image_name": "56v.jpg",
-            "semantic": "*clefG2\nSr_3\nMr_4\nsgg\nMff\\\nMee\\\nMee\\\nM.dd\\\nmcc\\\nMb\\\nsa\nMg/\nSa\nsr_3\nMr_3\nMcc\\\nmcc\\\nmb\\\nmcc\\\nmdd\\\n*custosee\n",
+            "semantic": "*clefG2\nSr_3\nMr_4\nsgg\nMff\nMee\nMee\nM.dd\nmcc\nMb\\\nsa\nMg\nSa\nsr_3\nMr_3\nMcc\nmcc\nmb\\\nmcc\nmdd\n*custosee\n",
             "bounding_box": {
                 "fromX": 183,
                 "toX": 1151,
@@ -394,7 +394,7 @@
         },
         {
             "image_name": "56v.jpg",
-            "semantic": "*clefC3\n*met(C)\nLr_3\nSr_3\nMr_3\nse\nMc\\\nMd\\\nMe\\\nMf\\\nsd\nmc/\nmB/\nMc\\\nMd\\\nMA/\nMe\\\nMe\\\nMd\\\n*custosc\n",
+            "semantic": "*clefC3\n*met(C)\nLr_3\nSr_3\nMr_3\nse\nMc\\\nMd\nMe\nMf\nsd\nmc\nmB\nMc\\\nMd\nMA\nMe\nMe\nMd\n*custosc\n",
             "bounding_box": {
                 "fromX": 336,
                 "toX": 1165,
@@ -408,7 +408,7 @@
         },
         {
             "image_name": "56v.jpg",
-            "semantic": "*clefC3\nsc\nSr_4\nMr_4\nMe\\\nMf\\\nMe\\\nMc\\\nMd\\\nse\nMA/\nMB/\nM.c\\\nmd\\\nse\nMA/\nse\nmd\\\nmc\\\nMB/\n*custosB\n",
+            "semantic": "*clefC3\nsc\nSr_4\nMr_4\nMe\nMf\nMe\nMc\\\nMd\nse\nMA\nMB\nM.c\\\nmd\nse\nMA\nse\nmd\nmc\\\nMB\n*custosB\n",
             "bounding_box": {
                 "fromX": 205,
                 "toX": 1163,
@@ -422,7 +422,7 @@
         },
         {
             "image_name": "56v.jpg",
-            "semantic": "*clefC3\nMB/\nSA\nSr_3\nMr_4\nsa\nMg\\\nMf\\\nMf\\\nM.e\\\nmd\\\nMc\\\nse\nMd\\\nse\nMr_4\nsa\nMg\\\n*custosf\n",
+            "semantic": "*clefC3\nMB\nSA\nSr_3\nMr_4\nsa\nMg\nMf\nMf\nM.e\nmd\nMc\\\nse\nMd\nse\nMr_4\nsa\nMg\n*custosf\n",
             "bounding_box": {
                 "fromX": 211,
                 "toX": 1156,
@@ -436,7 +436,7 @@
         },
         {
             "image_name": "56v.jpg",
-            "semantic": "*clefC3\nM.f\\\nme\\\nMd\\\nMc\\\nMd\\\nMB\\\nsA\nMr_3\nMc\\\nmc\\\nmB\\\nmc\\\nmd\\\nMe\\\nMe\\\nsf\n*custose\n",
+            "semantic": "*clefC3\nM.f\nme\nMd\nMc\\\nMd\nMB\\\nsA\nMr_3\nMc\\\nmc\\\nmB\\\nmc\\\nmd\nMe\nMe\nsf\n*custose\n",
             "bounding_box": {
                 "fromX": 217,
                 "toX": 1165,
@@ -450,7 +450,7 @@
         },
         {
             "image_name": "57r.jpg",
-            "semantic": "*clefC2\n*met(C)\nSr_3\nsa\nMb\\\nsa\nMf\\\nMg\\\nMa\\\nMa\\\nMg\\\nsa\nSr_3\nMr_4\nMa\\\nMg\\\nMf\\\nsa\nsr_4\n*custosa\n",
+            "semantic": "*clefC2\n*met(C)\nSr_3\nsa\nMb\nsa\nMf\nMg\nMa\nMa\nMg\nsa\nSr_3\nMr_4\nMa\nMg\nMf\nsa\nsr_4\n*custosa\n",
             "bounding_box": {
                 "fromX": 285,
                 "toX": 1148,
@@ -464,7 +464,7 @@
         },
         {
             "image_name": "57r.jpg",
-            "semantic": "*clefC2\nMr_4\nMa\\\nMf\\\nMg\\\nMa\\\nMd/\nsa\nsr_4\nMr_4\nsa\nMg\\\nMa\\\nMf\\\nMe\\\nsa\nMg\\\nMa\\\nsg\nMf\\\nse\nSc\n*custosa\n",
+            "semantic": "*clefC2\nMr_4\nMa\nMf\nMg\nMa\nMd\nsa\nsr_4\nMr_4\nsa\nMg\nMa\nMf\nMe\\\nsa\nMg\nMa\nsg\nMf\nse\nSc\n*custosa\n",
             "bounding_box": {
                 "fromX": 160,
                 "toX": 1153,
@@ -478,7 +478,7 @@
         },
         {
             "image_name": "57r.jpg",
-            "semantic": "*clefC2\nMr_4\nM.a\\\nma\\\nMa\\\nMg\\\nMf\\\nM.cc\\\nmb\\\nsa\nMg\\\nscc\nMb\\\nMa\\\nMa\\\nM.g\\\nmf\\\nMe\\\nMd/\nse\n*custose\n",
+            "semantic": "*clefC2\nMr_4\nM.a\nma\nMa\nMg\nMf\nM.cc\nmb\nsa\nMg\nscc\nMb\nMa\nMa\nM.g\nmf\nMe\\\nMd\nse\n*custose\n",
             "bounding_box": {
                 "fromX": 157,
                 "toX": 1140,
@@ -492,7 +492,7 @@
         },
         {
             "image_name": "57r.jpg",
-            "semantic": "*clefC2\nsr_4\nMr_3\nMe/\nMf\\\nMe/\nMc/\nMd/\nse\nMe\\\nM.a\\\nmg\\\nMg\\\nsa\n*custoscc\n",
+            "semantic": "*clefC2\nsr_4\nMr_3\nMe\nMf\nMe\nMc\nMd\nse\nMe\\\nM.a\nmg\nMg\nsa\n*custoscc\n",
             "bounding_box": {
                 "fromX": 154,
                 "toX": 1100,
@@ -506,7 +506,7 @@
         },
         {
             "image_name": "57r.jpg",
-            "semantic": "*clefC4\n*met(C)\nLr_3\nSr_3\nsr_3\nsA\nMF/\nMG/\nMA\\\nMB\\\nsA\nMr_3\nMA/\nMG/\nMF/\nsA\nSr_3\nsA\nMF/\nMG/\n*custosA\n",
+            "semantic": "*clefC4\n*met(C)\nLr_3\nSr_3\nsr_3\nsA\nMF\nMG\nMA\\\nMB\nsA\nMr_3\nMA\nMG\nMF\nsA\nSr_3\nsA\nMF\nMG\n*custosA\n",
             "bounding_box": {
                 "fromX": 300,
                 "toX": 1132,
@@ -520,7 +520,7 @@
         },
         {
             "image_name": "57r.jpg",
-            "semantic": "*clefC4\nMA/\nMF/\nsE\nSr_2\nsE\nMF/\nME/\nMC/\nMD/\nsE\nMr_3\nM.e\\\nme\\\nMe\\\nMd\\\nMc\\\nsf\nMe\\\nMd\\\n*custosc\n",
+            "semantic": "*clefC4\nMA\nMF\nsE\nSr_2\nsE\nMF\nME\nMC\nMD\nsE\nMr_3\nM.e\nme\nMe\nMd\nMc\nsf\nMe\nMd\n*custosc\n",
             "bounding_box": {
                 "fromX": 155,
                 "toX": 1119,
@@ -534,7 +534,7 @@
         },
         {
             "image_name": "57r.jpg",
-            "semantic": "*clefC4\nsc\nsr_3\nMr_3\nsA\nMG/\nMF/\nMF/\nM.E/\nmD/\nMC/\nMD/\nMC/\nMc\\\nMd\\\nMd\\\nMG/\nMA/\nMr_2\nME/\n",
+            "semantic": "*clefC4\nsc\nsr_3\nMr_3\nsA\nMG\nMF\nMF\nM.E\nmD\nMC\nMD\nMC\nMc\nMd\nMd\nMG\nMA\nMr_2\nME\n",
             "bounding_box": {
                 "fromX": 151,
                 "toX": 1082,
@@ -548,7 +548,7 @@
         },
         {
             "image_name": "57r.jpg",
-            "semantic": "*clefC4\nMF/\nMD/\ns.A\nMA\\\nMc\\\nMc\\\nmF/\nmG/\nmA\\\nmB\\\n*custosc\n",
+            "semantic": "*clefC4\nMF\nMD\ns.A\nMA\\\nMc\nMc\nmF\nmG\nmA\\\nmB\n*custosc\n",
             "bounding_box": {
                 "fromX": 149,
                 "toX": 1083,
@@ -562,7 +562,7 @@
         },
         {
             "image_name": "57v.jpg",
-            "semantic": "*clefG2\nMee\\\nMee\\\nsff\nSee\nMr_4\nMee\\\nMff\\\nMee\\\nMcc\\\nsdd\nMcc\\\nMee\\\nM.dd\\\nmcc\\\nMcc\\\n*custosdd\n",
+            "semantic": "*clefG2\nMee\nMee\nsff\nSee\nMr_4\nMee\nMff\nMee\nMcc\nsdd\nMcc\nMee\nM.dd\nmcc\nMcc\n*custosdd\n",
             "bounding_box": {
                 "fromX": 282,
                 "toX": 1156,
@@ -576,7 +576,7 @@
         },
         {
             "image_name": "57v.jpg",
-            "semantic": "*clefG2\nM.dd\\\nmcc\\\nMb\\\nsa\nMg/\nsa\nMr_4\nMff\\\nMff\\\nMee\\\nmdd\\\nmcc\\\nmdd\\\nmee\\\nMff\\\nMee\\\nMdd\\\nMff\\\nMee\\\n*custosdd\n",
+            "semantic": "*clefG2\nM.dd\nmcc\nMb\\\nsa\nMg\nsa\nMr_4\nMff\nMff\nMee\nmdd\nmcc\nmdd\nmee\nMff\nMee\nMdd\nMff\nMee\n*custosdd\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1150,
@@ -590,7 +590,7 @@
         },
         {
             "image_name": "57v.jpg",
-            "semantic": "*clefG2\nsdd\nmcc\\\nmb\\\nscc\nLr_3\nMr_3\nMee\\\nMff\\\nMee\\\nMcc\\\nMdd\\\nSee\nMr_3\nMcc\\\nMdd\\\nMcc\\\nMa/\n*custosb\n",
+            "semantic": "*clefG2\nsdd\nmcc\nmb\\\nscc\nLr_3\nMr_3\nMee\nMff\nMee\nMcc\nMdd\nSee\nMr_3\nMcc\nMdd\nMcc\nMa\n*custosb\n",
             "bounding_box": {
                 "fromX": 184,
                 "toX": 1163,
@@ -604,7 +604,7 @@
         },
         {
             "image_name": "57v.jpg",
-            "semantic": "*clefG2\nMb\\\nsa\nMr_3\nMee\\\nMff\\\nMee\\\nMgg\\\nsff\nmee\\\nmdd\\\nScc\n==\n",
+            "semantic": "*clefG2\nMb\\\nsa\nMr_3\nMee\nMff\nMee\nMgg\nsff\nmee\nmdd\nScc\n==\n",
             "bounding_box": {
                 "fromX": 193,
                 "toX": 1143,
@@ -618,7 +618,7 @@
         },
         {
             "image_name": "57v.jpg",
-            "semantic": "*clefC3\nMe\\\nsa\nMf\\\nmg\\\nmf\\\nme\\\nmd\\\nMc\\\nMe\\\nMd\\\nMc\\\nMd\\\nMB/\nsA\nMr_3\nMa\\\n*custosg\n",
+            "semantic": "*clefC3\nMe\nsa\nMf\nmg\nmf\nme\nmd\nMc\\\nMe\nMd\nMc\\\nMd\nMB\nsA\nMr_3\nMa\n*custosg\n",
             "bounding_box": {
                 "fromX": 336,
                 "toX": 1166,
@@ -632,7 +632,7 @@
         },
         {
             "image_name": "57v.jpg",
-            "semantic": "*clefC3\nMg\\\nMf\\\nse\ns.d\nMc\\\nsB\nsA\nMr_3\nMa\\\nMa\\\nMg\\\nmf\\\nme\\\nmf\\\nmg\\\nMa\\\nMg\\\nMg\\\nMf\\\n*custosg\n",
+            "semantic": "*clefC3\nMg\nMf\nse\ns.d\nMc\\\nsB\nsA\nMr_3\nMa\nMa\nMg\nmf\nme\nmf\nmg\nMa\nMg\nMg\nMf\n*custosg\n",
             "bounding_box": {
                 "fromX": 217,
                 "toX": 1167,
@@ -646,7 +646,7 @@
         },
         {
             "image_name": "57v.jpg",
-            "semantic": "*clefC3\nsg\nMf\\\nme\\\nmd\\\nSe\nMr_4\nMe\\\nMd\\\nMe\\\nsf\nMe\\\nM.a\\\nmf\\\nMg\\\ns.a\nMg\\\nMa\\\nMe\\\nMf\\\n*custose\n",
+            "semantic": "*clefC3\nsg\nMf\nme\nmd\nSe\nMr_4\nMe\nMd\nMe\nsf\nMe\nM.a\nmf\nMg\ns.a\nMg\nMa\nMe\nMf\n*custose\n",
             "bounding_box": {
                 "fromX": 217,
                 "toX": 1174,
@@ -660,7 +660,7 @@
         },
         {
             "image_name": "57v.jpg",
-            "semantic": "*clefC3\nMe\\\nMd\\\nMe\\\nMf\\\nsd\nmc/\nmB/\nsc\nMd\\\nMc\\\nMd\\\nMc\\\nsd\nSe\n==\n",
+            "semantic": "*clefC3\nMe\nMd\nMe\nMf\nsd\nmc\nmB\nsc\nMd\nMc\\\nMd\nMc\\\nsd\nSe\n==\n",
             "bounding_box": {
                 "fromX": 223,
                 "toX": 1155,
@@ -674,7 +674,7 @@
         },
         {
             "image_name": "58r.jpg",
-            "semantic": "*clefC2\nMr_4\nMcc\\\nMa\\\nMb\\\nMcc\\\nmc/\nmd/\nme\\\nmf\\\nmg\\\nme\\\nmf\\\nmg\\\nsa\nMg\\\nMa\\\n*custosf\n",
+            "semantic": "*clefC2\nMr_4\nMcc\nMa\nMb\nMcc\nmc\nmd\nme\\\nmf\nmg\nme\\\nmf\nmg\nsa\nMg\nMa\n*custosf\n",
             "bounding_box": {
                 "fromX": 288,
                 "toX": 1130,
@@ -688,7 +688,7 @@
         },
         {
             "image_name": "58r.jpg",
-            "semantic": "*clefC2\nMf\\\nse\nSr_3\nMr_3\nMf\\\nMf\\\nMe\\\nmd/\nmc/\nmd/\nme/\nMf\\\nMe\\\nsf\nsr_3\nsa\nscc\n[sa\nsb]\nsa\n*custosa\n",
+            "semantic": "*clefC2\nMf\nse\nSr_3\nMr_3\nMf\nMf\nMe\\\nmd\nmc\nmd\nme\nMf\nMe\\\nsf\nsr_3\nsa\nscc\n[sa\nsb]\nsa\n*custosa\n",
             "bounding_box": {
                 "fromX": 155,
                 "toX": 1123,
@@ -702,7 +702,7 @@
         },
         {
             "image_name": "58r.jpg",
-            "semantic": "*clefC2\nMr_4\nMa\\\nMg\\\nMa\\\nMb\\\nMcc\\\nMb\\\nMg\\\nMa\\\nMa\\\nMg\\\nMcc\\\nMa\\\nscc\nmb\\\nma\\\nsb\nMr_4\nsa\n*custosa\n",
+            "semantic": "*clefC2\nMr_4\nMa\nMg\nMa\nMb\nMcc\nMb\nMg\nMa\nMa\nMg\nMcc\nMa\nscc\nmb\nma\nsb\nMr_4\nsa\n*custosa\n",
             "bounding_box": {
                 "fromX": 162,
                 "toX": 1124,
@@ -716,7 +716,7 @@
         },
         {
             "image_name": "58r.jpg",
-            "semantic": "*clefC2\nMa\\\nMg\\\nsa\nmg\\\nmf\\\nse\nsr_3\nsa\nMb\\\nMa\\\nMf\\\nMg\\\nSa\n==\n",
+            "semantic": "*clefC2\nMa\nMg\nsa\nmg\nmf\nse\nsr_3\nsa\nMb\nMa\nMf\nMg\nSa\n==\n",
             "bounding_box": {
                 "fromX": 162,
                 "toX": 1089,
@@ -730,7 +730,7 @@
         },
         {
             "image_name": "58r.jpg",
-            "semantic": "*clefC4\nMc\\\nMA\\\nsd\nsc\nSr_3\nMr_2\nME/\nMF/\nMD/\nM.A\\\nmB\\\nMc\\\nMd\\\nsA\nsD\nsr_3\n*custosd\n",
+            "semantic": "*clefC4\nMc\nMA\\\nsd\nsc\nSr_3\nMr_2\nME\nMF\nMD\nM.A\\\nmB\nMc\nMd\nsA\nsD\nsr_3\n*custosd\n",
             "bounding_box": {
                 "fromX": 297,
                 "toX": 1126,
@@ -744,7 +744,7 @@
         },
         {
             "image_name": "58r.jpg",
-            "semantic": "*clefC4\nMr_4\nMd\\\nMd\\\nMc\\\nmd\\\nmc\\\nmd\\\nme\\\nMf\\\nMc\\\nM.d\\\nmc\\\nMA\\\nMc\\\nsd\nsG\nSA\nMr_3\nMA\\\n*custosG\n",
+            "semantic": "*clefC4\nMr_4\nMd\nMd\nMc\nmd\nmc\nmd\nme\nMf\nMc\nM.d\nmc\nMA\\\nMc\nsd\nsG\nSA\nMr_3\nMA\\\n*custosG\n",
             "bounding_box": {
                 "fromX": 154,
                 "toX": 1135,
@@ -758,7 +758,7 @@
         },
         {
             "image_name": "58r.jpg",
-            "semantic": "*clefC4\nMG/\nMA/\nMB\\\nMc\\\nmF/\nmG/\nmA\\\nmB\\\nMc\\\nMA\\\nMd\\\nMc\\\nsf\nse\nsA\nMr_3\nMA\\\nMB\\\n*custosA\n",
+            "semantic": "*clefC4\nMG\nMA\nMB\nMc\nmF\nmG\nmA\\\nmB\nMc\nMA\\\nMd\nMc\nsf\nse\nsA\nMr_3\nMA\\\nMB\n*custosA\n",
             "bounding_box": {
                 "fromX": 142,
                 "toX": 1134,
@@ -772,7 +772,7 @@
         },
         {
             "image_name": "58r.jpg",
-            "semantic": "*clefC4\nMA\\\nMF/\nMG/\nSA\nMr_3\nMA/\nMG/\nMA/\nsB-\nSA\n==\n",
+            "semantic": "*clefC4\nMA\\\nMF\nMG\nSA\nMr_3\nMA\nMG\nMA\nsB-\nSA\n==\n",
             "bounding_box": {
                 "fromX": 141,
                 "toX": 1095,
@@ -786,7 +786,7 @@
         },
         {
             "image_name": "58v.jpg",
-            "semantic": "*clefG2\n*met(C)\nscc\nsdd\nMdd\\\nMcc\\\nMdd\\\nsff\nmee\\\nmdd\\\nscc\nMr_4\nMee\\\nMff\\\nMee\\\nMcc\\\nMdd\\\nsee\n*custosee\n",
+            "semantic": "*clefG2\n*met(C)\nscc\nsdd\nMdd\nMcc\nMdd\nsff\nmee\nmdd\nscc\nMr_4\nMee\nMff\nMee\nMcc\nMdd\nsee\n*custosee\n",
             "bounding_box": {
                 "fromX": 322,
                 "toX": 1150,
@@ -800,7 +800,7 @@
         },
         {
             "image_name": "58v.jpg",
-            "semantic": "*clefG2\nMr_4\nMee\\\nMff\\\nMee\\\nMdd\\\nscc\nMb\\\nsa\nSa\nsr_3\nMee\\\nMee\\\nMdd\\\nMcc\\\nMb\\\nMdd\\\nMcc\\\nM.b\\\nma\\\n*custosa\n",
+            "semantic": "*clefG2\nMr_4\nMee\nMff\nMee\nMdd\nscc\nMb\\\nsa\nSa\nsr_3\nMee\nMee\nMdd\nMcc\nMb\\\nMdd\nMcc\nM.b\\\nma\\\n*custosa\n",
             "bounding_box": {
                 "fromX": 183,
                 "toX": 1157,
@@ -814,7 +814,7 @@
         },
         {
             "image_name": "58v.jpg",
-            "semantic": "*clefG2\nsa\nMg#/\nsa\nMr_3\nMee\\\nMee\\\nMcc\\\nMdd\\\nsff\nMee\\\nsdd\nMdd\\\nMcc\\\nMr_4\nMee\\\nMff\\\nMee\\\nMcc\\\n*custosdd\n",
+            "semantic": "*clefG2\nsa\nMg#\nsa\nMr_3\nMee\nMee\nMcc\nMdd\nsff\nMee\nsdd\nMdd\nMcc\nMr_4\nMee\nMff\nMee\nMcc\n*custosdd\n",
             "bounding_box": {
                 "fromX": 184,
                 "toX": 1161,
@@ -828,7 +828,7 @@
         },
         {
             "image_name": "58v.jpg",
-            "semantic": "*clefG2\nMdd\\\nsee\nMr_3\nMcc\\\nM.cc\\\nmdd\\\nMee\\\nsdd\nMcc\\\nsdd\nsr_4\n*custosee\n",
+            "semantic": "*clefG2\nMdd\nsee\nMr_3\nMcc\nM.cc\nmdd\nMee\nsdd\nMcc\nsdd\nsr_4\n*custosee\n",
             "bounding_box": {
                 "fromX": 190,
                 "toX": 1129,
@@ -842,7 +842,7 @@
         },
         {
             "image_name": "58v.jpg",
-            "semantic": "*clefC3\n*met(C)\nse\nsf\nMf\\\nMe\\\nMg\\\nMc\\\nsd\nse\nMr_3\nMc\\\nMd\\\nMe\\\nMf\\\nsd\n*custosc\n",
+            "semantic": "*clefC3\n*met(C)\nse\nsf\nMf\nMe\nMg\nMc\\\nsd\nse\nMr_3\nMc\\\nMd\nMe\nMf\nsd\n*custosc\n",
             "bounding_box": {
                 "fromX": 326,
                 "toX": 1160,
@@ -856,7 +856,7 @@
         },
         {
             "image_name": "58v.jpg",
-            "semantic": "*clefC3\nmc/\nmB/\nsc\nMr_3\nMc\\\nMd\\\nMe\\\nMf\\\nsd\nMc\\\nsd\nsA\nMr_3\nM.a\\\nma\\\nMg\\\nMf\\\nMe\\\n*custosg\n",
+            "semantic": "*clefC3\nmc\nmB\nsc\nMr_3\nMc\\\nMd\nMe\nMf\nsd\nMc\\\nsd\nsA\nMr_3\nM.a\nma\nMg\nMf\nMe\n*custosg\n",
             "bounding_box": {
                 "fromX": 192,
                 "toX": 1166,
@@ -870,7 +870,7 @@
         },
         {
             "image_name": "58v.jpg",
-            "semantic": "*clefC3\nMg\\\nMf\\\nM.e\\\nmd\\\nMc\\\nMd\\\nsB\nSA\nSr_3\nsr_3\nMr_4\nMg\\\nMg\\\nMe\\\nMg\\\nsa\nMg#\\\nMg#\\\n*custosa\n",
+            "semantic": "*clefC3\nMg\nMf\nM.e\nmd\nMc\\\nMd\nsB\nSA\nSr_3\nsr_3\nMr_4\nMg\nMg\nMe\nMg\nsa\nMg#\nMg#\n*custosa\n",
             "bounding_box": {
                 "fromX": 198,
                 "toX": 1167,
@@ -884,7 +884,7 @@
         },
         {
             "image_name": "58v.jpg",
-            "semantic": "*clefC3\nsa\nMg#\\\nMa\\\nMe\\\nMf\\\nMe\\\nMc\\\nMd\\\nse\nsd\nMr_3\nsd\n*custosc\n",
+            "semantic": "*clefC3\nsa\nMg#\nMa\nMe\nMf\nMe\nMc\\\nMd\nse\nsd\nMr_3\nsd\n*custosc\n",
             "bounding_box": {
                 "fromX": 194,
                 "toX": 1154,
@@ -898,7 +898,7 @@
         },
         {
             "image_name": "59r.jpg",
-            "semantic": "*clefC2\n*met(C)\nsa\nsa\nMa\\\nMa\\\nMb\\\nMa\\\nMf\\\nMg\\\nsa\nMr_4\nsa\nMg\\\nMa\\\nMa\\\nM.a\\\nmg\\\n*custose\n",
+            "semantic": "*clefC2\n*met(C)\nsa\nsa\nMa\nMa\nMb\nMa\nMf\nMg\nsa\nMr_4\nsa\nMg\nMa\nMa\nM.a\nmg\n*custose\n",
             "bounding_box": {
                 "fromX": 290,
                 "toX": 1132,
@@ -912,7 +912,7 @@
         },
         {
             "image_name": "59r.jpg",
-            "semantic": "*clefC2\nse\nsa\nMr_4\nM.a\\\nma\\\nMg\\\nMf\\\nMe\\\nM.f\\\nmd\\\nM.f\\\nme\\\nMd/\nMc/\nMr_2\nMe\\\nMa\\\nMa\\\n*custosd\n",
+            "semantic": "*clefC2\nse\nsa\nMr_4\nM.a\nma\nMg\nMf\nMe\\\nM.f\nmd\\\nM.f\nme\\\nMd\nMc\nMr_2\nMe\\\nMa\nMa\n*custosd\n",
             "bounding_box": {
                 "fromX": 163,
                 "toX": 1129,
@@ -926,7 +926,7 @@
         },
         {
             "image_name": "59r.jpg",
-            "semantic": "*clefC2\nMd/\nsa\nMg\\\n[sf\nse]\nsc\nsr_2\nMr_3\nMa\\\nMa\\\nMf\\\nMg\\\nscc\nmb\\\nma\\\nMb\\\nMg\\\nscc\nsb\n*custosa\n",
+            "semantic": "*clefC2\nMd\nsa\nMg\n[sf\nse]\nsc\nsr_2\nMr_3\nMa\nMa\nMf\nMg\nscc\nmb\nma\nMb\nMg\nscc\nsb\n*custosa\n",
             "bounding_box": {
                 "fromX": 161,
                 "toX": 1125,
@@ -940,7 +940,7 @@
         },
         {
             "image_name": "59r.jpg",
-            "semantic": "*clefC2\nMr_4\nMa\\\nMcc\\\nMb\\\nmcc\\\nmb\\\nma\\\nmg\\\nsa\nsa\nMr_4\nsa\nMd/\nM.a\\\nmg\\\n*custosf\n",
+            "semantic": "*clefC2\nMr_4\nMa\nMcc\nMb\nmcc\nmb\nma\nmg\nsa\nsa\nMr_4\nsa\nMd\nM.a\nmg\n*custosf\n",
             "bounding_box": {
                 "fromX": 155,
                 "toX": 1098,
@@ -954,7 +954,7 @@
         },
         {
             "image_name": "59r.jpg",
-            "semantic": "*clefC4\n*met(C)\nsA\nsd\nMd\\\nMA/\nMG/\nMF/\nsB-\nSA\nSr_3\nsA\nsA\nMA\\\nMA\\\nMB-\\\n*custosA\n",
+            "semantic": "*clefC4\n*met(C)\nsA\nsd\nMd\nMA\nMG\nMF\nsB-\nSA\nSr_3\nsA\nsA\nMA\\\nMA\\\nMB-\n*custosA\n",
             "bounding_box": {
                 "fromX": 300,
                 "toX": 1130,
@@ -968,7 +968,7 @@
         },
         {
             "image_name": "59r.jpg",
-            "semantic": "*clefC4\nMA\\\nMF/\nMG/\nsA\nMr_3\nM.d\\\nmd\\\nMc\\\nMB\\\nMA\\\nMc\\\nMc\\\nMd\\\nMA\\\nMG/\nMD/\nMA\\\nME/\n*custosF\n",
+            "semantic": "*clefC4\nMA\\\nMF\nMG\nsA\nMr_3\nM.d\nmd\nMc\nMB\nMA\\\nMc\nMc\nMd\nMA\\\nMG\nMD\nMA\\\nME\n*custosF\n",
             "bounding_box": {
                 "fromX": 153,
                 "toX": 1131,
@@ -982,7 +982,7 @@
         },
         {
             "image_name": "59r.jpg",
-            "semantic": "*clefC4\nMF/\nMD/\nsE\nMr_3\nMe\\\nMe\\\nMc\\\nMe\\\nM.f\\\nme\\\nMd\\\nM.c\\\nmB\\\nsG\nMr_3\nMc\\\nMc\\\nMA\\\nMd\\\n*custose\n",
+            "semantic": "*clefC4\nMF\nMD\nsE\nMr_3\nMe\nMe\nMc\nMe\nM.f\nme\nMd\nM.c\nmB\nsG\nMr_3\nMc\nMc\nMA\\\nMd\n*custose\n",
             "bounding_box": {
                 "fromX": 153,
                 "toX": 1126,
@@ -996,7 +996,7 @@
         },
         {
             "image_name": "59r.jpg",
-            "semantic": "*clefC4\nM.e\\\nme\\\nMf\\\nse\nsA\nMr_3\nsA\nMD/\nM.A\\\nmG\\\nMF/\nMG/\nMF/\nMD/\n*custosA\n",
+            "semantic": "*clefC4\nM.e\nme\nMf\nse\nsA\nMr_3\nsA\nMD\nM.A\\\nmG\\\nMF\nMG\nMF\nMD\n*custosA\n",
             "bounding_box": {
                 "fromX": 145,
                 "toX": 1101,
@@ -1010,7 +1010,7 @@
         },
         {
             "image_name": "59v.jpg",
-            "semantic": "*clefG2\nSr_3\nMr_4\nMee\\\nMff\\\nMee\\\nMcc\\\nMdd\\\nsee\nMr_3\nMcc\\\nMdd\\\nMcc\\\nMa/\nMb\\\nsa\n*custoscc\n",
+            "semantic": "*clefG2\nSr_3\nMr_4\nMee\nMff\nMee\nMcc\nMdd\nsee\nMr_3\nMcc\nMdd\nMcc\nMa\nMb\\\nsa\n*custoscc\n",
             "bounding_box": {
                 "fromX": 327,
                 "toX": 1154,
@@ -1024,7 +1024,7 @@
         },
         {
             "image_name": "59v.jpg",
-            "semantic": "*clefG2\nsr_3\ns.cc\nMb\\\nMcc\\\nMdd\\\nMee\\\nMee\\\nSa\ns.dd\nMdd\\\nsdd\nscc#\nMr_3\nMcc#\\\nMdd\\\nMcc#\\\nMdd\\\n*custosdd\n",
+            "semantic": "*clefG2\nsr_3\ns.cc\nMb\\\nMcc\nMdd\nMee\nMee\nSa\ns.dd\nMdd\nsdd\nscc#\nMr_3\nMcc#\nMdd\nMcc#\nMdd\n*custosdd\n",
             "bounding_box": {
                 "fromX": 181,
                 "toX": 1155,
@@ -1038,7 +1038,7 @@
         },
         {
             "image_name": "59v.jpg",
-            "semantic": "*clefG2\nMdd\\\nscc#\nMr_3\nMdd\\\nMee\\\nMee\\\nMff\\\nsdd\nmcc\\\nmb\\\nMa/\nM.b/\nma/\nsa\nMg#/\nSa\n==\n",
+            "semantic": "*clefG2\nMdd\nscc#\nMr_3\nMdd\nMee\nMee\nMff\nsdd\nmcc\nmb\\\nMa\nM.b\nma\nsa\nMg#\nSa\n==\n",
             "bounding_box": {
                 "fromX": 181,
                 "toX": 1135,
@@ -1052,7 +1052,7 @@
         },
         {
             "image_name": "59v.jpg",
-            "semantic": "*clefC3\nMc\\\nsf\nMe\\\nM.a\\\nmf\\\nMg\\\nsa\nMr_4\nMe\\\nMf\\\nMe\\\nMd\\\nMe\\\nMf\\\nsd\nmc/\nmB/\n*custosc\n",
+            "semantic": "*clefC3\nMc\\\nsf\nMe\nM.a\nmf\nMg\nsa\nMr_4\nMe\nMf\nMe\nMd\nMe\nMf\nsd\nmc\nmB\n*custosc\n",
             "bounding_box": {
                 "fromX": 321,
                 "toX": 1168,
@@ -1066,7 +1066,7 @@
         },
         {
             "image_name": "59v.jpg",
-            "semantic": "*clefC3\nsc\nMr_3\nMe\\\nMf\\\nmg\\\nmf\\\nme\\\nmd\\\nsd\nMc\\\nSd\ns.f\nMf\\\nsg\nSe\nsr_3\nMr_3\nMd\\\nMe\\\n*custose\n",
+            "semantic": "*clefC3\nsc\nMr_3\nMe\nMf\nmg\nmf\nme\nmd\nsd\nMc\\\nSd\ns.f\nMf\nsg\nSe\nsr_3\nMr_3\nMd\nMe\n*custose\n",
             "bounding_box": {
                 "fromX": 193,
                 "toX": 1171,
@@ -1080,7 +1080,7 @@
         },
         {
             "image_name": "59v.jpg",
-            "semantic": "*clefC3\nMe\\\nMf\\\nsd\nMc\\\nMd\\\nMf\\\nM.e\\\nmd\\\nMc\\\nMB/\nMc\\\nMd\\\nsB\nSA\n==\n",
+            "semantic": "*clefC3\nMe\nMf\nsd\nMc\\\nMd\nMf\nM.e\nmd\nMc\\\nMB\nMc\\\nMd\nsB\nSA\n==\n",
             "bounding_box": {
                 "fromX": 197,
                 "toX": 1147,
@@ -1094,7 +1094,7 @@
         },
         {
             "image_name": "60r.jpg",
-            "semantic": "*clefC2\nMf\\\nMe\\\nM.d/\nmc/\nsA\nsr_2\nMr_4\nMa\\\nMa\\\nMg\\\nM.a\\\nmg\\\nMf\\\nsa\nMg\\\nMf\\\n*custose\n",
+            "semantic": "*clefC2\nMf\nMe\\\nM.d\nmc\nsA\nsr_2\nMr_4\nMa\nMa\nMg\nM.a\nmg\nMf\nsa\nMg\nMf\n*custose\n",
             "bounding_box": {
                 "fromX": 294,
                 "toX": 1136,
@@ -1108,7 +1108,7 @@
         },
         {
             "image_name": "60r.jpg",
-            "semantic": "*clefC2\nme/\nmd/\nMe\\\nMe\\\nsa\nMr_3\nMd/\nsa\ns.g\nmf\\\nme\\\nsf\ns.a\nMa\\\nsb\nsa\nMr_4\nMa\\\nMb\\\n*custosa\n",
+            "semantic": "*clefC2\nme\nmd\nMe\\\nMe\\\nsa\nMr_3\nMd\nsa\ns.g\nmf\nme\\\nsf\ns.a\nMa\nsb\nsa\nMr_4\nMa\nMb\n*custosa\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1157,
@@ -1122,7 +1122,7 @@
         },
         {
             "image_name": "60r.jpg",
-            "semantic": "*clefC2\nMa\\\nMf\\\nMg\\\nsa\nMr_4\nMg\\\nMg\\\nMg\\\nMf\\\nMa\\\nMg\\\nMa\\\nse\n[sf\nse]\nSe\n==\n",
+            "semantic": "*clefC2\nMa\nMf\nMg\nsa\nMr_4\nMg\nMg\nMg\nMf\nMa\nMg\nMa\nse\n[sf\nse]\nSe\n==\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1098,
@@ -1136,7 +1136,7 @@
         },
         {
             "image_name": "60r.jpg",
-            "semantic": "*clefC4\nMr_3\nMA\\\nMD/\nsd\nMc\\\nMd\\\nMe\\\nsf\nse\nMr_3\nMA\\\nMB\\\nMA\\\nMF/\nMG/\n*custosA\n",
+            "semantic": "*clefC4\nMr_3\nMA\\\nMD\nsd\nMc\nMd\nMe\nsf\nse\nMr_3\nMA\\\nMB\nMA\\\nMF\nMG\n*custosA\n",
             "bounding_box": {
                 "fromX": 317,
                 "toX": 1129,
@@ -1150,7 +1150,7 @@
         },
         {
             "image_name": "60r.jpg",
-            "semantic": "*clefC4\nSA\nMr_3\nsA\nMG/\nMA/\nMF/\nME/\nME/\nSD\ns.d\nMd\\\nsG\nSA\nMr_3\nMA\\\nMB\\\nMB\\\n*custosA\n",
+            "semantic": "*clefC4\nSA\nMr_3\nsA\nMG\nMA\nMF\nME\nME\nSD\ns.d\nMd\nsG\nSA\nMr_3\nMA\\\nMB\nMB\n*custosA\n",
             "bounding_box": {
                 "fromX": 167,
                 "toX": 1132,
@@ -1164,7 +1164,7 @@
         },
         {
             "image_name": "60r.jpg",
-            "semantic": "*clefC4\nM.A/\nmG/\nMF/\nMG/\nME/\nME/\nsD\nMr_2\nsA\nMG/\nMF/\nMD/\nsE\nSA\n==\n",
+            "semantic": "*clefC4\nM.A\nmG\nMF\nMG\nME\nME\nsD\nMr_2\nsA\nMG\nMF\nMD\nsE\nSA\n==\n",
             "bounding_box": {
                 "fromX": 169,
                 "toX": 1113,
@@ -1206,7 +1206,7 @@
         },
         {
             "image_name": "60v.jpg",
-            "semantic": "*clefG2\nMa\nMb/\nsa\nMr_4\nsff\nMee\nsdd\nscc\nMr_4\nMee\nMff\nMee\nMdd\nMcc\nM.dd\nmdd\nMee\nMee\nsa\nsr_3\n*custosa\n",
+            "semantic": "*clefG2\nMa\nMb\nsa\nMr_4\nsff\nMee\nsdd\nscc\nMr_4\nMee\nMff\nMee\nMdd\nMcc\nM.dd\nmdd\nMee\nMee\nsa\nsr_3\n*custosa\n",
             "bounding_box": {
                 "fromX": 187,
                 "toX": 1163,
@@ -1220,7 +1220,7 @@
         },
         {
             "image_name": "60v.jpg",
-            "semantic": "*clefG2\nMr_2\nsa\nMg\nMa\nMa\nscc\nsb\nMr_3\nM.cc\nmcc\nMcc\nMb\\\nMg\nMa\nM.b/\nma\nsa\nMg\n*custosa\n",
+            "semantic": "*clefG2\nMr_2\nsa\nMg\nMa\nMa\nscc\nsb\nMr_3\nM.cc\nmcc\nMcc\nMb\\\nMg\nMa\nM.b\nma\nsa\nMg\n*custosa\n",
             "bounding_box": {
                 "fromX": 189,
                 "toX": 1131,
@@ -1248,7 +1248,7 @@
         },
         {
             "image_name": "60v.jpg",
-            "semantic": "*clefC3\nmc/\nmB\nMc\\\nMd\nme\nmd\nmc\\\nmB\\\nsA\nsB\nsA\nMr_3\nse\nMe\nMf\nMe\nMd\nMe\nMf\nsd\n*custosc\n",
+            "semantic": "*clefC3\nmc\nmB\nMc\\\nMd\nme\nmd\nmc\\\nmB\\\nsA\nsB\nsA\nMr_3\nse\nMe\nMf\nMe\nMd\nMe\nMf\nsd\n*custosc\n",
             "bounding_box": {
                 "fromX": 194,
                 "toX": 1161,
@@ -1360,7 +1360,7 @@
         },
         {
             "image_name": "61r.jpg",
-            "semantic": "*clefC4\nmG\nmF\nMG\nMA/\nsF\nsE\nsA\nsr_3\nMr_3\nsA\nMA\\\nMB\nMA\\\nMF\nMG\nsA\nMr_3\nsd\nMc\nsB\nSA\n*custosA\n",
+            "semantic": "*clefC4\nmG\nmF\nMG\nMA\nsF\nsE\nsA\nsr_3\nMr_3\nsA\nMA\\\nMB\nMA\\\nMF\nMG\nsA\nMr_3\nsd\nMc\nsB\nSA\n*custosA\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1148,
@@ -1374,7 +1374,7 @@
         },
         {
             "image_name": "61r.jpg",
-            "semantic": "*clefC4\nMr_3\nMA\\\nMB\nMA\\\nMG\nMF\nME\nME\nM.D\nmE\nmF\nmG\nMA/\nsD\nsE\nSA\nsr_3\nMr_3\nM.A\\\nmA\\\n",
+            "semantic": "*clefC4\nMr_3\nMA\\\nMB\nMA\\\nMG\nMF\nME\nME\nM.D\nmE\nmF\nmG\nMA\nsD\nsE\nSA\nsr_3\nMr_3\nM.A\\\nmA\\\n",
             "bounding_box": {
                 "fromX": 173,
                 "toX": 1134,
@@ -1388,7 +1388,7 @@
         },
         {
             "image_name": "61r.jpg",
-            "semantic": "*clefC4\nMA/\nMG\nME\nMF\nMG\nMA/\nMD\nsE\n*custose\n",
+            "semantic": "*clefC4\nMA\nMG\nME\nMF\nMG\nMA\nMD\nsE\n*custose\n",
             "bounding_box": {
                 "fromX": 171,
                 "toX": 1116,
@@ -1416,7 +1416,7 @@
         },
         {
             "image_name": "61v.jpg",
-            "semantic": "*clefG2\nMcc\nsdd\nscc\nMr_3\nMcc\nMdd\nMcc\nMa\nMb/\nMa\nMg\nSa\nMr_4\nMee\nMff\nMff\nsee\nMee\nMcc\nsdd\n*custosee\n",
+            "semantic": "*clefG2\nMcc\nsdd\nscc\nMr_3\nMcc\nMdd\nMcc\nMa\nMb\nMa\nMg\nSa\nMr_4\nMee\nMff\nMff\nsee\nMee\nMcc\nsdd\n*custosee\n",
             "bounding_box": {
                 "fromX": 179,
                 "toX": 1150,
@@ -1500,7 +1500,7 @@
         },
         {
             "image_name": "62r.jpg",
-            "semantic": "*clefC2\nMe/\nMc\nMe/\nMf\nsd\nse\nsd\nsr_3\nMr_4\nsa\nMg\nMa\nMb\nscc\nsb\nMr_4\nM.a\nma\n*custosa\n",
+            "semantic": "*clefC2\nMe\nMc\nMe\nMf\nsd\nse\nsd\nsr_3\nMr_4\nsa\nMg\nMa\nMb\nscc\nsb\nMr_4\nM.a\nma\n*custosa\n",
             "bounding_box": {
                 "fromX": 320,
                 "toX": 1161,
@@ -1514,7 +1514,7 @@
         },
         {
             "image_name": "62r.jpg",
-            "semantic": "*clefC2\nma\nma\nMf\nMd\\\nse\nsd\nMr_3\nMe\\\nMf\nMe\\\nMd\nMe\\\nMf\nM.e/\nmd\nsd\nmc\nmB\nMc\nMcc\nMa\n*custosb\n",
+            "semantic": "*clefC2\nma\nma\nMf\nMd\\\nse\nsd\nMr_3\nMe\\\nMf\nMe\\\nMd\nMe\\\nMf\nM.e\nmd\nsd\nmc\nmB\nMc\nMcc\nMa\n*custosb\n",
             "bounding_box": {
                 "fromX": 181,
                 "toX": 1145,
@@ -1570,7 +1570,7 @@
         },
         {
             "image_name": "62r.jpg",
-            "semantic": "*clefC4\nsA\nM.G\nmF\nsD\nMr_3\nM.d\nmd\nmd\nmd\nMc\nMA\\\nsB-\nsA\nMr_3\nMA\\\nMB-\nMA/\nMF\nMG\nMA/\nMB-\n*custosA\n",
+            "semantic": "*clefC4\nsA\nM.G\nmF\nsD\nMr_3\nM.d\nmd\nmd\nmd\nMc\nMA\\\nsB-\nsA\nMr_3\nMA\\\nMB-\nMA\nMF\nMG\nMA\nMB-\n*custosA\n",
             "bounding_box": {
                 "fromX": 174,
                 "toX": 1142,
@@ -1654,7 +1654,7 @@
         },
         {
             "image_name": "62v.jpg",
-            "semantic": "*clefG2\nsdd\nmcc\nmb\\\nscc\nsdd\nMr_4\nsdd\nscc\nMcc\nM.ff\nmee\nMdd\nscc\nmb/\nma\n*custosb\n",
+            "semantic": "*clefG2\nsdd\nmcc\nmb\\\nscc\nsdd\nMr_4\nsdd\nscc\nMcc\nM.ff\nmee\nMdd\nscc\nmb\nma\n*custosb\n",
             "bounding_box": {
                 "fromX": 185,
                 "toX": 1149,
@@ -1696,7 +1696,7 @@
         },
         {
             "image_name": "62v.jpg",
-            "semantic": "*clefC3\nsB-\nMc\\\nsd\nmc/\nmB\nsc\nsr_3\nMr_4\nMa\nMa\nMg\nMf\nMe\nsg\nMr_4\nsg\nMe\nMg\nsa\n*custosg\n",
+            "semantic": "*clefC3\nsB-\nMc\\\nsd\nmc\nmB\nsc\nsr_3\nMr_4\nMa\nMa\nMg\nMf\nMe\nsg\nMr_4\nsg\nMe\nMg\nsa\n*custosg\n",
             "bounding_box": {
                 "fromX": 192,
                 "toX": 1150,
@@ -1710,7 +1710,7 @@
         },
         {
             "image_name": "62v.jpg",
-            "semantic": "*clefC3\nM.g\nmf\nMf\nMg\nM.e\nme\nMe\nMf\nsd\nmc/\nmB\nsc\nMr_3\nMd\nMg\nMg\nMf\nme\nmd\n*custose\n",
+            "semantic": "*clefC3\nM.g\nmf\nMf\nMg\nM.e\nme\nMe\nMf\nsd\nmc\nmB\nsc\nMr_3\nMd\nMg\nMg\nMf\nme\nmd\n*custose\n",
             "bounding_box": {
                 "fromX": 194,
                 "toX": 1157,
@@ -1724,7 +1724,7 @@
         },
         {
             "image_name": "62v.jpg",
-            "semantic": "*clefC3\nse\nMr_3\nMd\nMd\nMd\nMf\nMe\nse\nMa\nMa\nsf\nMe\nmd\nmc\\\ns.d\nmc/\nmB\nSc#\n==\n",
+            "semantic": "*clefC3\nse\nMr_3\nMd\nMd\nMd\nMf\nMe\nse\nMa\nMa\nsf\nMe\nmd\nmc\\\ns.d\nmc\nmB\nSc#\n==\n",
             "bounding_box": {
                 "fromX": 194,
                 "toX": 1137,
@@ -1780,7 +1780,7 @@
         },
         {
             "image_name": "63r.jpg",
-            "semantic": "*clefC4\n*met(C)\nSr_3\nsr_3\nsA\ns.A\nMA/\nMG\nMG\nsA\nsB-\nMG\nMG\nM.F\n*custosG\n",
+            "semantic": "*clefC4\n*met(C)\nSr_3\nsr_3\nsA\ns.A\nMA\nMG\nMG\nsA\nsB-\nMG\nMG\nM.F\n*custosG\n",
             "bounding_box": {
                 "fromX": 315,
                 "toX": 1155,
@@ -1794,7 +1794,7 @@
         },
         {
             "image_name": "63r.jpg",
-            "semantic": "*clefC4\nmG\nsA\nMr_3\nMA/\nMA/\nMG\nMF\nMD\nsE\nMF\nMA/\nsG\nsC\ns.c\nMA\\\n*custosc\n",
+            "semantic": "*clefC4\nmG\nsA\nMr_3\nMA\nMA\nMG\nMF\nMD\nsE\nMF\nMA\nsG\nsC\ns.c\nMA\\\n*custosc\n",
             "bounding_box": {
                 "fromX": 171,
                 "toX": 1156,
@@ -1892,7 +1892,7 @@
         },
         {
             "image_name": "63v.jpg",
-            "semantic": "*clefG2\nMa\nMb/\nMa\nMg\nsa\nMr_3\nsee\nMee\nsee\nMff\nMee\nMgg\nM.ff\nmee\nsdd\nmcc\nmb\\\nScc\n==\n",
+            "semantic": "*clefG2\nMa\nMb\nMa\nMg\nsa\nMr_3\nsee\nMee\nsee\nMff\nMee\nMgg\nM.ff\nmee\nsdd\nmcc\nmb\\\nScc\n==\n",
             "bounding_box": {
                 "fromX": 188,
                 "toX": 1120,
@@ -1948,7 +1948,7 @@
         },
         {
             "image_name": "63v.jpg",
-            "semantic": "*clefC3\nsd\nMr_3\nMd\nMc\\\nMA\nmB\nmA\nmB\nmc/\nMd\nMB\nMA\nsd\nMc\\\ns.e\nMf\nse\nMr_3\nMd\nM.a\nma\nma\nma\nma\nma\nMa\nMf\nMg\nMa\n*custosD\n*custosB\n",
+            "semantic": "*clefC3\nsd\nMr_3\nMd\nMc\\\nMA\nmB\nmA\nmB\nmc\nMd\nMB\nMA\nsd\nMc\\\ns.e\nMf\nse\nMr_3\nMd\nM.a\nma\nma\nma\nma\nma\nMa\nMf\nMg\nMa\n*custosD\n*custosB\n",
             "bounding_box": {
                 "fromX": 189,
                 "toX": 1185,
@@ -1962,7 +1962,7 @@
         },
         {
             "image_name": "63v.jpg",
-            "semantic": "*clefC3\nsd\nsB\nMr_3\nM.e\nme\nMe\nMf\nMe\nMd\nMe\nMf\nme\nmd\nMc\\\nsd\nmc/\nmB\nsc\nMr_3\nM.c\\\nmc\\\nMc\\\nMd\nMc\\\nMd\nMc\\\nM.d\nme\nMf\nMe\nSe\n==\n",
+            "semantic": "*clefC3\nsd\nsB\nMr_3\nM.e\nme\nMe\nMf\nMe\nMd\nMe\nMf\nme\nmd\nMc\\\nsd\nmc\nmB\nsc\nMr_3\nM.c\\\nmc\\\nMc\\\nMd\nMc\\\nMd\nMc\\\nM.d\nme\nMf\nMe\nSe\n==\n",
             "bounding_box": {
                 "fromX": 190,
                 "toX": 1159,
@@ -2032,7 +2032,7 @@
         },
         {
             "image_name": "64r.jpg",
-            "semantic": "*clefC2\nMe/\nMd\nSe\ns.a\nMa\nsa\nMb\nMa\nMf\nMg\nsa\nSa\n==\n",
+            "semantic": "*clefC2\nMe\nMd\nSe\ns.a\nMa\nsa\nMb\nMa\nMf\nMg\nsa\nSa\n==\n",
             "bounding_box": {
                 "fromX": 178,
                 "toX": 1103,
@@ -2046,7 +2046,7 @@
         },
         {
             "image_name": "64r.jpg",
-            "semantic": "*clefC4\n*met(C)\nLr_3\nLr_4\nLr_4\nLr_3\nsr_3\nMr_3\nsA\nMA\\\nMB\nMA\\\nMF\nMG\nsA\nMr_2\nMD\nMF\nMD\nM.A/\nmG\nMF\n*custosD\n",
+            "semantic": "*clefC4\n*met(C)\nLr_3\nLr_4\nLr_4\nLr_3\nsr_3\nMr_3\nsA\nMA\\\nMB\nMA\\\nMF\nMG\nsA\nMr_2\nMD\nMF\nMD\nM.A\nmG\nMF\n*custosD\n",
             "bounding_box": {
                 "fromX": 304,
                 "toX": 1141,
@@ -2060,7 +2060,7 @@
         },
         {
             "image_name": "64r.jpg",
-            "semantic": "*clefC4\nMD\nsA\nmD\nmE\nmF\nmG\nsA\nsr_3\nMr_3\nsc\nMA\\\nMB\nMc\nMd\nMG\nMA/\nMF\nsE\nSD\nSr_3\nsr_3\nMr_2\nMD\n*custosA\n",
+            "semantic": "*clefC4\nMD\nsA\nmD\nmE\nmF\nmG\nsA\nsr_3\nMr_3\nsc\nMA\\\nMB\nMc\nMd\nMG\nMA\nMF\nsE\nSD\nSr_3\nsr_3\nMr_2\nMD\n*custosA\n",
             "bounding_box": {
                 "fromX": 173,
                 "toX": 1132,
@@ -2074,7 +2074,7 @@
         },
         {
             "image_name": "64r.jpg",
-            "semantic": "*clefC4\nM.A\\\nmA\\\nmA\\\nmA\\\nmA\\\nmA\\\nMA\\\nMF\nMG\nMA/\nsD\nMr_1\nMD\nM.d\nmd\nmd\nmd\nmd\nmd\nMc\nMA\\\nMB-\nMB-y\n*custosA\n",
+            "semantic": "*clefC4\nM.A\\\nmA\\\nmA\\\nmA\\\nmA\\\nmA\\\nMA\\\nMF\nMG\nMA\nsD\nMr_1\nMD\nM.d\nmd\nmd\nmd\nmd\nmd\nMc\nMA\\\nMB-\nMB-y\n*custosA\n",
             "bounding_box": {
                 "fromX": 171,
                 "toX": 1130,
@@ -2088,7 +2088,7 @@
         },
         {
             "image_name": "64r.jpg",
-            "semantic": "*clefC4\nsA\nMr_3\nM.A\\\nmA\\\nMA\\\nMB\nMA\\\nMF\nMG\nMA\\\nMB\nsA\nMr_3\nsA\nMA\\\nsA\nMD\nMA/\nMG\nMA/\n*custosB-\n",
+            "semantic": "*clefC4\nsA\nMr_3\nM.A\\\nmA\\\nMA\\\nMB\nMA\\\nMF\nMG\nMA\\\nMB\nsA\nMr_3\nsA\nMA\\\nsA\nMD\nMA\nMG\nMA\n*custosB-\n",
             "bounding_box": {
                 "fromX": 170,
                 "toX": 1142,
@@ -2130,7 +2130,7 @@
         },
         {
             "image_name": "64v.jpg",
-            "semantic": "*clefG2\nMb\\\nsa\nMr_3\nsff\nMee\nMdd\nMcc\nMee\nMdd\nMcc\nsdd\nMcc\nMb\\\nsa\nMg\nsa\nsr_2\nMa\nMb/\nMcc\nMdd\n*custosff\n",
+            "semantic": "*clefG2\nMb\\\nsa\nMr_3\nsff\nMee\nMdd\nMcc\nMee\nMdd\nMcc\nsdd\nMcc\nMb\\\nsa\nMg\nsa\nsr_2\nMa\nMb\nMcc\nMdd\n*custosff\n",
             "bounding_box": {
                 "fromX": 186,
                 "toX": 1146,
@@ -2214,7 +2214,7 @@
         },
         {
             "image_name": "64v.jpg",
-            "semantic": "*clefC3\nsa\nMr_4\nMe\nMf\nMf\nse\nMr_4\nMe\nMd\nMe\nMf\nsd\nmc/\nmB\nsc\nMc\\\nMc\\\nsc\nMd\nMc\\\n*custosd\n",
+            "semantic": "*clefC3\nsa\nMr_4\nMe\nMf\nMf\nse\nMr_4\nMe\nMd\nMe\nMf\nsd\nmc\nmB\nsc\nMc\\\nMc\\\nsc\nMd\nMc\\\n*custosd\n",
             "bounding_box": {
                 "fromX": 202,
                 "toX": 1168,
@@ -2270,7 +2270,7 @@
         },
         {
             "image_name": "65r.jpg",
-            "semantic": "*clefC2\nMf\nMe\\\nM.f\nmg\nsa\nMd\nse\nsa\nMb-\nsa\nsf\nMr_3\nse\nMf\nMg\nsa\nMd\nMe/\nmf\nmg\n*custosa\n",
+            "semantic": "*clefC2\nMf\nMe\\\nM.f\nmg\nsa\nMd\nse\nsa\nMb-\nsa\nsf\nMr_3\nse\nMf\nMg\nsa\nMd\nMe\nmf\nmg\n*custosa\n",
             "bounding_box": {
                 "fromX": 179,
                 "toX": 1144,
@@ -2298,7 +2298,7 @@
         },
         {
             "image_name": "65r.jpg",
-            "semantic": "*clefC2\nMg\nSa\nSr_3\nMr_4\nM.a\nma\nma\nma\nMg\nMa\nMe\\\nMf\nsg\nMr_3\nMe\\\nMf\nMd\nse\nMe/\nMc\nMd\n*custosf\n",
+            "semantic": "*clefC2\nMg\nSa\nSr_3\nMr_4\nM.a\nma\nma\nma\nMg\nMa\nMe\\\nMf\nsg\nMr_3\nMe\\\nMf\nMd\nse\nMe\nMc\nMd\n*custosf\n",
             "bounding_box": {
                 "fromX": 170,
                 "toX": 1137,
@@ -2312,7 +2312,7 @@
         },
         {
             "image_name": "65r.jpg",
-            "semantic": "*clefC2\nMf\nMe\\\nsg\nsa\nMg\nsa\ns.f\nme/\nmd\nMc\nMd\nMc\nMf\nMf\nMg\nM.a\nma\n*custosg\n",
+            "semantic": "*clefC2\nMf\nMe\\\nsg\nsa\nMg\nsa\ns.f\nme\nmd\nMc\nMd\nMc\nMf\nMf\nMg\nM.a\nma\n*custosg\n",
             "bounding_box": {
                 "fromX": 165,
                 "toX": 1106,
@@ -2340,7 +2340,7 @@
         },
         {
             "image_name": "65r.jpg",
-            "semantic": "*clefC4\nMA/\nMG\nsA\nsD\nsE\nMr_2\nMA\\\nMB\nMc\nMd\nMB\nMA\\\nsd\nMc\nsd\nMr_3\nsA\nMA\\\nMB\nMA\\\nMF\n*custosG\n",
+            "semantic": "*clefC4\nMA\nMG\nsA\nsD\nsE\nMr_2\nMA\\\nMB\nMc\nMd\nMB\nMA\\\nsd\nMc\nsd\nMr_3\nsA\nMA\\\nMB\nMA\\\nMF\n*custosG\n",
             "bounding_box": {
                 "fromX": 165,
                 "toX": 1145,
@@ -2354,7 +2354,7 @@
         },
         {
             "image_name": "65r.jpg",
-            "semantic": "*clefC4\nMG\nsA\nMr_3\nsA\nMA\\\nsA\nMG\nMA/\nsB\nsA\nMr_4\nM.d\nmd\nmd\nmd\nMc\nMd\nMB\nMc\nsd\nMr_3\n*custosA\n",
+            "semantic": "*clefC4\nMG\nsA\nMr_3\nsA\nMA\\\nsA\nMG\nMA\nsB\nsA\nMr_4\nM.d\nmd\nmd\nmd\nMc\nMd\nMB\nMc\nsd\nMr_3\n*custosA\n",
             "bounding_box": {
                 "fromX": 169,
                 "toX": 1146,
@@ -2522,7 +2522,7 @@
         },
         {
             "image_name": "66r.jpg",
-            "semantic": "*clefC2\nsg\nMr_4\nsa\nMg\nMa\nMa\nM.f\nmg\nsa\nMa\nsf\nme/\nmd\nse\nMr_3\nsa\nMa\nMb-\nMa\n*custosf\n",
+            "semantic": "*clefC2\nsg\nMr_4\nsa\nMg\nMa\nMa\nM.f\nmg\nsa\nMa\nsf\nme\nmd\nse\nMr_3\nsa\nMa\nMb-\nMa\n*custosf\n",
             "bounding_box": {
                 "fromX": 175,
                 "toX": 1141,
@@ -2578,7 +2578,7 @@
         },
         {
             "image_name": "66r.jpg",
-            "semantic": "*clefC4\nMc\nsB\nsA\nMr_3\nsd\nMc\nMd\nMd\nsB-\nsA\nM.D\nmE\nmF\nmG\nMA/\nMG\nMA/\nsB\nsA\n*custosA\n",
+            "semantic": "*clefC4\nMc\nsB\nsA\nMr_3\nsd\nMc\nMd\nMd\nsB-\nsA\nM.D\nmE\nmF\nmG\nMA\nMG\nMA\nsB\nsA\n*custosA\n",
             "bounding_box": {
                 "fromX": 171,
                 "toX": 1141,
@@ -2592,7 +2592,7 @@
         },
         {
             "image_name": "66r.jpg",
-            "semantic": "*clefC4\nMr_3\nsA\nMA\\\nMB\nMA\\\nMF\nMG\nMA/\nMF\nsE\nMD\nsd\nMc\nsd\nSA\nsr_3\nSA\n*custosG\n",
+            "semantic": "*clefC4\nMr_3\nsA\nMA\\\nMB\nMA\\\nMF\nMG\nMA\nMF\nsE\nMD\nsd\nMc\nsd\nSA\nsr_3\nSA\n*custosG\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1168,
@@ -2662,7 +2662,7 @@
         },
         {
             "image_name": "66v.jpg",
-            "semantic": "*clefC3\n*met(C)\nLr_3\nse\nMf\nMe\nMc\\\nMd\nse\nMr_3\nMc\\\nMd\nM.f\nme\nsd\nmc/\nmB\n*custosc\n",
+            "semantic": "*clefC3\n*met(C)\nLr_3\nse\nMf\nMe\nMc\\\nMd\nse\nMr_3\nMc\\\nMd\nM.f\nme\nsd\nmc\nmB\n*custosc\n",
             "bounding_box": {
                 "fromX": 333,
                 "toX": 1175,
@@ -2746,7 +2746,7 @@
         },
         {
             "image_name": "67r.jpg",
-            "semantic": "*clefC4\n*met(C)\nLr_3\nsE\nMD\nMC\nsF\nsE\nMr_2\nMA/\nMG\nMF\nsB-\nsA\nMr_4\nMe\nMd\n*custosc\n",
+            "semantic": "*clefC4\n*met(C)\nLr_3\nsE\nMD\nMC\nsF\nsE\nMr_2\nMA\nMG\nMF\nsB-\nsA\nMr_4\nMe\nMd\n*custosc\n",
             "bounding_box": {
                 "fromX": 308,
                 "toX": 1159,
@@ -2760,7 +2760,7 @@
         },
         {
             "image_name": "67r.jpg",
-            "semantic": "*clefC4\nMc\nsf\nse\nMr_3\nMA/\nMA/\nMG\nsA\nMD\nME\nMF\nMD\nM.C\nmD\nsE\nMr_2\nMA\\\n*custosA\n",
+            "semantic": "*clefC4\nMc\nsf\nse\nMr_3\nMA\nMA\nMG\nsA\nMD\nME\nMF\nMD\nM.C\nmD\nsE\nMr_2\nMA\\\n*custosA\n",
             "bounding_box": {
                 "fromX": 171,
                 "toX": 1137,
@@ -2774,7 +2774,7 @@
         },
         {
             "image_name": "67r.jpg",
-            "semantic": "*clefC4\nMA/\nMG\nsA\nMD\nME\nMF\nMD\nM.C\nmD\nsE\nSA\n==\n",
+            "semantic": "*clefC4\nMA\nMG\nsA\nMD\nME\nMF\nMD\nM.C\nmD\nsE\nSA\n==\n",
             "bounding_box": {
                 "fromX": 165,
                 "toX": 1112,
@@ -2802,7 +2802,7 @@
         },
         {
             "image_name": "67v.jpg",
-            "semantic": "*clefG2\nMee\nMff\nMee\nMcc\nMdd\nM.ee\nUdd\nUcc\nmb/\nma\nMb/\nMa\nMb/\nMcc\nM.a\nmg\nMg\nSa\nMr_3\n*custoscc\n",
+            "semantic": "*clefG2\nMee\nMff\nMee\nMcc\nMdd\nM.ee\nUdd\nUcc\nmb\nma\nMb\nMa\nMb\nMcc\nM.a\nmg\nMg\nSa\nMr_3\n*custoscc\n",
             "bounding_box": {
                 "fromX": 205,
                 "toX": 1175,
@@ -2858,7 +2858,7 @@
         },
         {
             "image_name": "67v.jpg",
-            "semantic": "*clefC3\nsc\nMr_3\nMc/\nMA\nsd\nmc/\nmB\nsc\n==\n",
+            "semantic": "*clefC3\nsc\nMr_3\nMc\nMA\nsd\nmc\nmB\nsc\n==\n",
             "bounding_box": {
                 "fromX": 220,
                 "toX": 1161,
@@ -2886,7 +2886,7 @@
         },
         {
             "image_name": "68r.jpg",
-            "semantic": "*clefC2\nMf\nMg\nsa\nMg\nMa\nsg\nMf\nse\nMr_3\nMe\\\nMf\nMe\\\nsa\nMg\nM.a\nmg\nsf\nme/\nmd\n*custose\n",
+            "semantic": "*clefC2\nMf\nMg\nsa\nMg\nMa\nsg\nMf\nse\nMr_3\nMe\\\nMf\nMe\\\nsa\nMg\nM.a\nmg\nsf\nme\nmd\n*custose\n",
             "bounding_box": {
                 "fromX": 182,
                 "toX": 1153,
@@ -2914,7 +2914,7 @@
         },
         {
             "image_name": "68r.jpg",
-            "semantic": "*clefC4\n*met(C)\nLr_3\nSr_3\ns.A\nMA\\\nMA\\\nMF\nMG\nM.A/\nmG\nMG\nSA\nsr_2\ns.E\nME\nMF\n*custosE\n",
+            "semantic": "*clefC4\n*met(C)\nLr_3\nSr_3\ns.A\nMA\\\nMA\\\nMF\nMG\nM.A\nmG\nMG\nSA\nsr_2\ns.E\nME\nMF\n*custosE\n",
             "bounding_box": {
                 "fromX": 318,
                 "toX": 1155,
@@ -2956,7 +2956,7 @@
         },
         {
             "image_name": "68v.jpg",
-            "semantic": "*clefG2\nMee\nMcc\nMdd\nsee\nscc\nMdd\nMb\\\nMcc\nma\nmb/\nmcc\nmdd\nsee\nMdd\nsee\nMr_4\nMee\nMff\nMee\nMcc\nMdd\nsee\n*custosee\n",
+            "semantic": "*clefG2\nMee\nMcc\nMdd\nsee\nscc\nMdd\nMb\\\nMcc\nma\nmb\nmcc\nmdd\nsee\nMdd\nsee\nMr_4\nMee\nMff\nMee\nMcc\nMdd\nsee\n*custosee\n",
             "bounding_box": {
                 "fromX": 193,
                 "toX": 1181,
@@ -2998,7 +2998,7 @@
         },
         {
             "image_name": "68v.jpg",
-            "semantic": "*clefC3\nMd\nse\nmc\\\nmd\nme\nmf\nMg\nsf\nMe\nMA\nMB\nMc\\\nMd\nMB\nMA\nsd\nmc/\nmB\nsc\nMr_3\nMe\nMf\nMe\n*custosd\n",
+            "semantic": "*clefC3\nMd\nse\nmc\\\nmd\nme\nmf\nMg\nsf\nMe\nMA\nMB\nMc\\\nMd\nMB\nMA\nsd\nmc\nmB\nsc\nMr_3\nMe\nMf\nMe\n*custosd\n",
             "bounding_box": {
                 "fromX": 217,
                 "toX": 1180,
@@ -3180,7 +3180,7 @@
         },
         {
             "image_name": "69v.jpg",
-            "semantic": "*clefC3\nMr_4\nMe\nMf\nMc\\\nMd\nMB\nMA\nsd\nmc/\nmB\nSc\n==\n",
+            "semantic": "*clefC3\nMr_4\nMe\nMf\nMc\\\nMd\nMB\nMA\nsd\nmc\nmB\nSc\n==\n",
             "bounding_box": {
                 "fromX": 218,
                 "toX": 1159,
@@ -3250,7 +3250,7 @@
         },
         {
             "image_name": "70r.jpg",
-            "semantic": "*clefC4\nMA\\\nMB\nM.c\nmB\nMA\\\nmG\nmF\nMG\nMA/\nsB\nSA\nSr_3\nMr_3\nsA\nMF\nMG\nMA/\nsB\n*custosA\n",
+            "semantic": "*clefC4\nMA\\\nMB\nM.c\nmB\nMA\\\nmG\nmF\nMG\nMA\nsB\nSA\nSr_3\nMr_3\nsA\nMF\nMG\nMA\nsB\n*custosA\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1149,
@@ -3278,7 +3278,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefG2\n*met(C)\nsee\nMff\\\nMee\\\nMcc\\\nMdd\\\nsee\nMr_4\nMdd\\\nMdd\\\nM.ff\\\nmee\\\nsdd\nmcc\\\nmb\\\nMcc\\\nMee\\\nMdd\\\nscc\nMb\\\nsa\n*custosb\n",
+            "semantic": "*clefG2\n*met(C)\nsee\nMff\nMee\nMcc\nMdd\nsee\nMr_4\nMdd\nMdd\nM.ff\nmee\nsdd\nmcc\nmb\\\nMcc\nMee\nMdd\nscc\nMb\\\nsa\n*custosb\n",
             "bounding_box": {
                 "fromX": 306,
                 "toX": 1163,
@@ -3292,7 +3292,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefG2\nMr_3\nMcc\\\nMcc\\\nMcc\\\nma/\nmb\\\nmcc\\\nmdd\\\nmee\\\nmff\\\nsdd\nmcc\\\nmb\\\nMa/\nMb/\nMa/\nMb/\nsa\nMr_3\nMee\\\nMee\\\nMee\\\nMff\\\nM.ee\\\nmdd\\\n*custoscc\n",
+            "semantic": "*clefG2\nMr_3\nMcc\nMcc\nMcc\nma\nmb\\\nmcc\nmdd\nmee\nmff\nsdd\nmcc\nmb\\\nMa\nMb\nMa\nMb\nsa\nMr_3\nMee\nMee\nMee\nMff\nM.ee\nmdd\n*custoscc\n",
             "bounding_box": {
                 "fromX": 194,
                 "toX": 1164,
@@ -3306,7 +3306,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefG2\nmcc\\\nmb\\\nMa/\nMb/\nscc\nsr_3\nMr_4\nMee\\\nmff\\\nmee\\\nmdd\\\nmcc\\\nMb\\\nscc\nM.b/\nmg/\nMcc\\\nMb\\\nsa\nMg/\nsa\nMr_3\nMdd\\\nMee\\\nsff\n*custosee\n",
+            "semantic": "*clefG2\nmcc\nmb\\\nMa\nMb\nscc\nsr_3\nMr_4\nMee\nmff\nmee\nmdd\nmcc\nMb\\\nscc\nM.b\nmg\nMcc\nMb\\\nsa\nMg\nsa\nMr_3\nMdd\nMee\nsff\n*custosee\n",
             "bounding_box": {
                 "fromX": 189,
                 "toX": 1171,
@@ -3320,7 +3320,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefG2\nmee\\\nmdd\\\nMcc\\\nM.ee\\\nmcc\\\nMdd\\\nmee\\\nmdd\\\nmcc\\\nmb\\\nMa/\nMb/\nsa\nMr_3\nsdd\nsff\nmee\\\nmdd\\\nscc\nMr_3\nMcc\\\nMdd\\\nMcc\\\nMa/\nMb/\nsa\nMr_3\nsee\nMff\\\n*custosee\n",
+            "semantic": "*clefG2\nmee\nmdd\nMcc\nM.ee\nmcc\nMdd\nmee\nmdd\nmcc\nmb\\\nMa\nMb\nsa\nMr_3\nsdd\nsff\nmee\nmdd\nscc\nMr_3\nMcc\nMdd\nMcc\nMa\nMb\nsa\nMr_3\nsee\nMff\n*custosee\n",
             "bounding_box": {
                 "fromX": 197,
                 "toX": 1171,
@@ -3334,7 +3334,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefG2\nM.ee\\\nUdd\\\nUcc\\\nmb/\nma/\nMb/\nMa/\nMb\\\nMcc\\\nsa\nMg/\nMa/\nscc\nMcc\\\nMdd\\\nMcc\\\nsdd\nsee\nsr_4\nMr_4\nsff\nMff\\\nMee\\\nM.ee\\\nmdd\\\nMb\\\nScc\n==\n",
+            "semantic": "*clefG2\nM.ee\nUdd\nUcc\nmb\nma\nMb\nMa\nMb\\\nMcc\nsa\nMg\nMa\nscc\nMcc\nMdd\nMcc\nsdd\nsee\nsr_4\nMr_4\nsff\nMff\nMee\nM.ee\nmdd\nMb\\\nScc\n==\n",
             "bounding_box": {
                 "fromX": 200,
                 "toX": 1140,
@@ -3348,7 +3348,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefC3\n*met(C)\nMr_4\nsa\nMg\\\nMe\\\nMf\\\nM.e\\\nmd\\\nMc\\\nMd\\\nMG/\nMA/\nsB-\nsA\nMr_2\nMc\\\nMd\\\nMe\\\nMf\\\nsd\nmc/\nmB/\nMc/\nMA/\nMc/\n*custosc\n",
+            "semantic": "*clefC3\n*met(C)\nMr_4\nsa\nMg\nMe\nMf\nM.e\nmd\nMc\\\nMd\nMG\nMA\nsB-\nsA\nMr_2\nMc\\\nMd\nMe\nMf\nsd\nmc\nmB\nMc\nMA\nMc\n*custosc\n",
             "bounding_box": {
                 "fromX": 311,
                 "toX": 1189,
@@ -3362,7 +3362,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefC3\nMc\\\nMd\\\nsA\nMB/\nM.A/\nmB/\nMc\\\nM.d\\\nmc\\\nse\nmd\\\nmc\\\nmB/\nmA/\nMB/\nMA/\nMc\\\nMd\\\nMe\\\nM.A/\nmB/\nMc/\nMd\\\nse\nMc\\\nMd\\\n*custosc\n",
+            "semantic": "*clefC3\nMc\\\nMd\nsA\nMB\nM.A\nmB\nMc\\\nM.d\nmc\\\nse\nmd\nmc\\\nmB\nmA\nMB\nMA\nMc\\\nMd\nMe\nM.A\nmB\nMc\nMd\nse\nMc\\\nMd\n*custosc\n",
             "bounding_box": {
                 "fromX": 212,
                 "toX": 1184,
@@ -3376,7 +3376,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefC3\nsc\nsr_2\nMr_1\nMG/\nMd\\\nMd\\\nse\nM.d\\\nmc\\\nsB\nMA/\nMe\\\nMf\\\nsg\nmf\\\nme\\\nsd\nse\nsf\nMr_4\nMe\\\nMc\\\nsd\nmc\\\nmB\\\nMc\\\nMd\\\n*custosG\n",
+            "semantic": "*clefC3\nsc\nsr_2\nMr_1\nMG\nMd\nMd\nse\nM.d\nmc\\\nsB\nMA\nMe\nMf\nsg\nmf\nme\nsd\nse\nsf\nMr_4\nMe\nMc\\\nsd\nmc\\\nmB\\\nMc\\\nMd\n*custosG\n",
             "bounding_box": {
                 "fromX": 214,
                 "toX": 1196,
@@ -3390,7 +3390,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefC3\nMG/\nMA/\nsB-\nMA/\nMe\\\nMf\\\nMe\\\nMd\\\nMe\\\nMf\\\nM.d\\\nmc\\\nMc\\\nMd\\\nM.g\\\nme\\\nsa\nmg\\\nmf\\\nmg\\\nmf\\\nme\\\nmd\\\nMc\\\nse\n*custosd\n",
+            "semantic": "*clefC3\nMG\nMA\nsB-\nMA\nMe\nMf\nMe\nMd\nMe\nMf\nM.d\nmc\\\nMc\\\nMd\nM.g\nme\nsa\nmg\nmf\nmg\nmf\nme\nmd\nMc\\\nse\n*custosd\n",
             "bounding_box": {
                 "fromX": 216,
                 "toX": 1210,
@@ -3404,7 +3404,7 @@
         },
         {
             "image_name": "70v.jpg",
-            "semantic": "*clefC3\nmd\\\nmc\\\nsB\nSA\nMr_3\nMa\\\nMa\\\nMf\\\nmg\\\nmf\\\nme\\\nmd\\\nmc/\nmB/\nMc/\nMA/\nMc/\nMd\\\nMA/\nsc\nsB\nSA\n==\n",
+            "semantic": "*clefC3\nmd\nmc\\\nsB\nSA\nMr_3\nMa\nMa\nMf\nmg\nmf\nme\nmd\nmc\nmB\nMc\nMA\nMc\nMd\nMA\nsc\nsB\nSA\n==\n",
             "bounding_box": {
                 "fromX": 218,
                 "toX": 1184,
@@ -3418,7 +3418,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\n*met(C)\nSr_3\nMr_4\nsa\nMg\\\nMe\\\nMf\\\nMg\\\nMc/\nM.d/\nme/\nMf\\\nMe\\\nse\nMr_3\nMa\\\nMa\\\nMg\\\nM.f\\\nme\\\n*custosd\n",
+            "semantic": "*clefC2\n*met(C)\nSr_3\nMr_4\nsa\nMg\nMe\\\nMf\nMg\nMc\nM.d\nme\nMf\nMe\\\nse\nMr_3\nMa\nMa\nMg\nM.f\nme\\\n*custosd\n",
             "bounding_box": {
                 "fromX": 302,
                 "toX": 1149,
@@ -3432,7 +3432,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\nmd/\nme/\nMf\\\nse\nMr_3\nMa\\\nMa\\\nMg\\\nM.a\\\nmg\\\nme\\\nmf\\\nMg\\\nMa\\\nM.g\\\nme\\\nMf\\\nse\nsa\nSr_3\nsr_3\nMr_4\nMg\\\nMa\\\nMb\\\n*custoscc\n",
+            "semantic": "*clefC2\nmd\nme\nMf\nse\nMr_3\nMa\nMa\nMg\nM.a\nmg\nme\\\nmf\nMg\nMa\nM.g\nme\\\nMf\nse\nsa\nSr_3\nsr_3\nMr_4\nMg\nMa\nMb\n*custoscc\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1152,
@@ -3446,7 +3446,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\nscc\nMa\\\nMb\\\nsg\nMa\\\nMg\\\nsg\nsf\nM.e/\nmd/\nMc/\nMA/\nsd\nMc/\nMd/\nsB\nsA\nsr_2\nMr_3\nMa\\\nMf\\\nMg\\\nMf\\\nme/\nmd/\nMe\\\nMf\\\n*custosg\n",
+            "semantic": "*clefC2\nscc\nMa\nMb\nsg\nMa\nMg\nsg\nsf\nM.e\nmd\nMc\nMA\nsd\nMc\nMd\nsB\nsA\nsr_2\nMr_3\nMa\nMf\nMg\nMf\nme\nmd\nMe\\\nMf\n*custosg\n",
             "bounding_box": {
                 "fromX": 178,
                 "toX": 1157,
@@ -3460,7 +3460,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\nMg\\\nmf\\\nme\\\nsd\nMe\\\nMA/\nMa\\\nMa\\\nMg\\\nsa\nmg\\\nmf\\\nse\nMa\\\nMb\\\nMcc\\\nMa\\\nMcc\\\nMb\\\nMr_4\nMg\\\nMa\\\nMg\\\n*custose\n",
+            "semantic": "*clefC2\nMg\nmf\nme\\\nsd\nMe\\\nMA\nMa\nMa\nMg\nsa\nmg\nmf\nse\nMa\nMb\nMcc\nMa\nMcc\nMb\nMr_4\nMg\nMa\nMg\n*custose\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1159,
@@ -3474,7 +3474,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\nMe\\\nMf\\\nse\nMr_3\nMe\\\nMf\\\nMe\\\nMd/\nM.f\\\nmg\\\nma\\\nmb\\\nscc\nMr_4\nMcc\\\nmcc\\\nmb\\\nma\\\nmg\\\nMf\\\nMd/\nse\nSe\n==\n",
+            "semantic": "*clefC2\nMe\\\nMf\nse\nMr_3\nMe\\\nMf\nMe\\\nMd\nM.f\nmg\nma\nmb\nscc\nMr_4\nMcc\nmcc\nmb\nma\nmg\nMf\nMd\nse\nSe\n==\n",
             "bounding_box": {
                 "fromX": 181,
                 "toX": 1126,
@@ -3488,7 +3488,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\n*met(C)\nLr_3\nsa\nMb\\\nMa\\\nMf\\\nMg\\\nSa\n*sc\nSr_3\nsr_3\nMr_4\nMa\\\nMa\\\nMg\\\nMf\\\nme\\\nmd\\\nMc/\nMd/\n*custose\n",
+            "semantic": "*clefC2\n*met(C)\nLr_3\nsa\nMb\nMa\nMf\nMg\nSa\n*sc\nSr_3\nsr_3\nMr_4\nMa\nMa\nMg\nMf\nme\\\nmd\\\nMc\nMd\n*custose\n",
             "bounding_box": {
                 "fromX": 319,
                 "toX": 1146,
@@ -3502,7 +3502,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\nse\nSr_3\nMr_4\nMa\\\nMa\\\nMg\\\nM.cc\\\nmb\\\nMa\\\nMg\\\nsa\nMf\\\nsg\nMe\\\nMf\\\nMg\\\nMe\\\nMc/\nsd\nse\nLr_3\nMr_4\nMcc\\\n*custosa\n",
+            "semantic": "*clefC2\nse\nSr_3\nMr_4\nMa\nMa\nMg\nM.cc\nmb\nMa\nMg\nsa\nMf\nsg\nMe\\\nMf\nMg\nMe\\\nMc\nsd\nse\nLr_3\nMr_4\nMcc\n*custosa\n",
             "bounding_box": {
                 "fromX": 181,
                 "toX": 1133,
@@ -3516,7 +3516,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\nMa\\\nMb\\\nMcc\\\nsa\nMg\\\nsa\nLr_3\nsa\nMb\\\nMa\\\nMf\\\nMg\\\nsa\nSr_4\nsr_4\nMr_3\nMe\\\nMf\\\nMe\\\nMc/\nMd/\nse\nLr_3\nMr_4\n*custosa\n",
+            "semantic": "*clefC2\nMa\nMb\nMcc\nsa\nMg\nsa\nLr_3\nsa\nMb\nMa\nMf\nMg\nsa\nSr_4\nsr_4\nMr_3\nMe\\\nMf\nMe\\\nMc\nMd\nse\nLr_3\nMr_4\n*custosa\n",
             "bounding_box": {
                 "fromX": 182,
                 "toX": 1137,
@@ -3530,7 +3530,7 @@
         },
         {
             "image_name": "71r.jpg",
-            "semantic": "*clefC2\nsa\nMa\\\nM.f\\\nme\\\nsd\nM.c/\nmd/\nse\nsa\n*sc\nMa\\\nMf\\\nMg\\\nsa\nMg\\\nSa\n==\n",
+            "semantic": "*clefC2\nsa\nMa\nM.f\nme\\\nsd\nM.c\nmd\nse\nsa\n*sc\nMa\nMf\nMg\nsa\nMg\nSa\n==\n",
             "bounding_box": {
                 "fromX": 177,
                 "toX": 1101,
