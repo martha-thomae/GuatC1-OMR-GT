@@ -66,6 +66,7 @@ for piece_name in piece_names:
     list_regions_in_piece = json_piece_data["regions"]
 
     list_regions_in_piece = change_encoding("semantic", sem_indir, piece_name, list_regions_in_piece)
+    list_regions_in_piece = change_encoding("humdrum-mens", sem_indir, piece_name, list_regions_in_piece)
 
     # Write the data back to the json file
     with json_piece_filepath.open("w", encoding="utf-8") as jfile:
