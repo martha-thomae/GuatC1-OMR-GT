@@ -1,1 +1,0 @@
-*clefC3\n*met(C)\nLr_3\nSr_3\n[sc\nsd]\nsB\nsc\nsd\nMd\nMd\nMd\nMd\n[sd\nse\nSf]\nse\n[Sd\nSB]\n[sc\nsB\nLA]\n*custosG\n

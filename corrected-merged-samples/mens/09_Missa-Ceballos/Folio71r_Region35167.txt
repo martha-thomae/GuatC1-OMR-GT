@@ -1,1 +1,0 @@
-*clefC2\n*met(C)\nLr_3\nsa\nMb\nMa\nMf\nMg\nSa\n*sc\nSr_3\nsr_3\nMr_4\nMa\nMa\nMg\nMf\nme\\\nmd\\\nMc\nMd\n*custose\n

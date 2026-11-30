@@ -1,1 +1,0 @@
-*clefC2\n*k[b-]\n*met(C|32)\nsd\nsg\nsa\nSb-\nsg\ns:a\nMg\nMa\nMb-\ns:cc\nMb-\nsg\nSa\nscc\nSb-\nsg\n*custosb\n

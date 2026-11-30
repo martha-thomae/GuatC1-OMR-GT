@@ -1,1 +1,0 @@
-*clefG2\n*met(C)\nsr_4\nsdd\nMcc\nMb\\\nMa\\\nscc\nmb\nma\nMb\nMa\nMcc\nM:dd\nmcc\nMcc\nsdd\nMr_4\nsdd\nMcc\nMb\\\nMa\\\nMcc\nMdd\n*custoscc\n

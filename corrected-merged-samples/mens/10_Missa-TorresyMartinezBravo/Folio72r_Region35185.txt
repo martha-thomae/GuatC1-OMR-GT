@@ -1,1 +1,0 @@
-*clefC3\n*met(C|)\nLr_3\nMr_4\nsg\nMg\nMa\nMf#\nsg\nme\nma\nmf\nmg\nsa\nSg\nsf\nSe\nsd\nsB\nMe\nMc\\\nsd\nSe\nSd\nMc#\nMB\nSc#\n==\n

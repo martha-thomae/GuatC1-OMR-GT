@@ -1,1 +1,0 @@
-*clefC4\ns:c\nMB\nsA\nLr_3\nLr_3\nMc\nMA\\\ns:c\nMc\nsB\nsA\nsr_4\nMf\nMf\nMf\nMA\ns:c\nME\nsA\nMc\nMc\nsc\nsA\nMc\nMB\nsA\nSA\n==\n

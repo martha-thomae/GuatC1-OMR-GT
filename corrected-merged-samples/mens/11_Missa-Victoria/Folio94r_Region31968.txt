@@ -1,1 +1,0 @@
-*clefF4\n*met(C|3/2)\nsG\nsE\nsF#\nSG\nsF\nsE\nsC\nsD\nSGG\nsr_1\nsG\nsE\nsF#\nSG\nsF\nsE\nsC\nsD\nSC\nsr_2\nsc\nsA\nsB\n*custosc\n

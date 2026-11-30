@@ -1,1 +1,0 @@
-*clefC2\n*met(C)\n[sg\nsa]\n[sf\nsg]\nMc\nM.cc\nUb\nUa\nMb\nMcc\nMa\nMa\nMa\nsg\nsg\n*custosg\n

@@ -1,1 +1,0 @@
-*clefC4\n*met(C)\ns:A\nMD\nMA\\\nMD\nMA\\\nMB\nMc\nM:d\nmc\nMB\nM:A\nmG\nME\nMF\n*custosE\n

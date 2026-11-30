@@ -1,1 +1,0 @@
-*clefC1\n*k[b-]\nLr_3\nMr_3\nscc\nMcc\nM:a\nmg\\\nmf\nmg\nma\nmb-\nmcc\nma\nM:dd\nmcc\nscc\nMb-\nMcc\nsa\nMa\n*custosa\n

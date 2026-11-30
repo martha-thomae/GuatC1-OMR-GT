@@ -1,1 +1,0 @@
-*clefF4\n*met(C)\nsr_3\nM.C\nmC\nMC\nMD\nM.E\nmF\nMG\nME\nMF\nMG\nSC\nSr_3\nMr_4\nMG\nMD\\\nMD\\\nMG\nsG\nME\nsC\nMD\nMD\n*custosGG\n

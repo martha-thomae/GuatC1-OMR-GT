@@ -1,1 +1,0 @@
-*clefC4\ns:G\nMF\nME\nMD\nsC\nsD\nMr_3\nMd\nMc\nMB\nMA\nM:G\nUF(\nUE)\nMD\nME\nMF#\nMG\nMd\nsc\nMB\nMA\\\nSA\n*met(C|3/2)\nSA\nsr_2\n*custosd\n

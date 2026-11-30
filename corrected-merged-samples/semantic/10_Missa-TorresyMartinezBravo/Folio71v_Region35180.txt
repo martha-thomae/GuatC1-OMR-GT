@@ -1,1 +1,0 @@
-*clefC4\n*met(C|)\nsr_4\nMe\nse\nMd\nme\nmf\nsd\nMc\nMB\nMc\nMc#\nsd\nMB\nsc\nsA\nsB\nsG\nsA\nsB\nSA\nsG\nMc\nMA\n[sF\nsG]\nSA\nLA\\\n==\n

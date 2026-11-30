@@ -1,1 +1,0 @@
-*clefC4\nMF\nMG\nsC\ns:F\nMF\nSE\n==\n*clefC4\n*met(C)\nM:A\\\nmA\\\nMA\\\nMD\nM:d\nmc\nMB\nMc\n*custosA\n

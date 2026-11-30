@@ -1,1 +1,0 @@
-*clefC3\nM:c\\\nmG\nMA\nsG\nMB\nM:A\nmB\nMA\nsB\nMB\nsc\nMA\n*met(C)\nsB\nsc\nSB\n==\n
