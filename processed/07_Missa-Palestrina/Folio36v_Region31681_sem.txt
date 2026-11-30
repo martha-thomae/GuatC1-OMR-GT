@@ -1,7 +1,7 @@
 *clefC4
-s:d
+s.d
 s~c
-Si~B
+S~B
 *met(C)
 SA
 Lr_3

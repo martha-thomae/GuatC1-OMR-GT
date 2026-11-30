@@ -1,13 +1,13 @@
 *clefC2
 M.d
-me/
+me
 sf
-Me/
+Me
 Md
 se
 Md
 se
-Me/
+Me
 Md
 Md
 s.g
@@ -16,6 +16,6 @@ Mf
 sg
 Mf
 Se
-*met(C.)_2223
+*met(C.)
 se
 *custosa

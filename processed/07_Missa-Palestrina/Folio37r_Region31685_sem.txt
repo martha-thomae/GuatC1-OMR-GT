@@ -2,7 +2,7 @@
 sc
 s.d
 Mc\
-Sic
+Sc
 sB
 sc
 se
@@ -11,13 +11,13 @@ sf
 s.g
 Mf
 s~f
-S~ie
-*met(C)_2222
+S~e
+*met(C)
 sc
 Mr_2
 MA
 MB
-Mc/
+Mc
 Md
 Me
 sf

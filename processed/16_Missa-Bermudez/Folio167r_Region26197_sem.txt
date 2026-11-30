@@ -1,7 +1,7 @@
 *clefC4
-*met(C3)_2223
+*met(C3)
 sc
-MB\
+MB
 sA
 MG\
 M~A\
@@ -10,10 +10,10 @@ sE
 sC
 MG\
 sD
-ME/
-M~F/
+ME
+M~F
 s~D
 sC
 sE
-MG/
+MG
 *custosF

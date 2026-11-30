@@ -9,7 +9,7 @@ Mr_3
 Md
 Mc
 MB
-MA/
+MA
 M.G
 UFL
 UEJ
@@ -22,7 +22,7 @@ sc
 MB
 MA\
 SA
-*met(C|3/2)_2232
+*met(C|3/2)
 SA
 sr_2
 *custosd

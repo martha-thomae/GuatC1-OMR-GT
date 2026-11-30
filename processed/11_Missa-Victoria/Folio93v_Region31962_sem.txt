@@ -1,5 +1,5 @@
 *clefC1
-*met(C|3/2)_2232
+*met(C|32)
 Lr_3
 sg
 sg

@@ -17,7 +17,7 @@ Ma
 sg
 Mf
 Se
-*met(C|3/2)_2232
+*met(C|32)
 Sf#
 sr_2
 *custosg

@@ -2,7 +2,7 @@
 Md
 M.e
 md
-mc/
+mc
 mB
 MA
 sd
@@ -10,7 +10,7 @@ Mc\
 s.d
 Me
 sf
-*met(C.)_2223
+*met(C.)
 se
 Me
 se

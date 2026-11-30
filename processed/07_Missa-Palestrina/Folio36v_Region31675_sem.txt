@@ -2,7 +2,7 @@
 sb
 scc
 sb
-Sia
+Sa
 sg
 *met(C)
 Sa
@@ -15,7 +15,7 @@ M.g\
 ma
 Mb
 M.a
-mg/
+mg
 sg
 Mf#
 sg

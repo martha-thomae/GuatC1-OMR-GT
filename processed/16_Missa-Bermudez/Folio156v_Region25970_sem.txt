@@ -1,14 +1,14 @@
 *clefG2
 Mb\
 ma
-mb/
+mb
 mcc
 ma
 Mb\
 scc
 Mb\
 scc
-*met(C.)_2223
+*met(C.)
 scc
 Mcc
 sb
