@@ -1,7 +1,0 @@
-*clefG2
-*k[b-]
-mf#
-me
-sf#
-Sg;
-==

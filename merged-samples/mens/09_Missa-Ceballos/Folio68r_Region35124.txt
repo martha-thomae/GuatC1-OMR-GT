@@ -1,8 +1,0 @@
-*clefC2
-Me\
-Mg
-Mf
-Mg
-sa
-Sa
-==

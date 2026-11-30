@@ -1,8 +1,0 @@
-*clefC4
-sA
-sG
-M.c
-mB
-sA
-SG
-==
