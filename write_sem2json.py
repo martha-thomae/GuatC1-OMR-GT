@@ -36,15 +36,8 @@ piece_names = [
     "27_Tantum-ergo"
 ]
 
-# Go through each piece
-for piece_name in piece_names:
-    # Get the corresponding JSON file of that piece
-    json_piece_filepath = outdir / (piece_name+".json")
-    with json_piece_filepath.open("r", encoding="utf-8") as jfile:
-        json_piece_data = json.load(jfile)
-    # and extract the data of json (the list of all region-related data)
-    list_regions_in_piece = json_piece_data["regions"]
 
+def change_encoding(keydir, sem_indir, piece_name, list_regions_in_piece):
     # For each piece, retrieve the folder in the 'semantic' directory,
     # and iterate through the folder to get all the sequential encoding .txt files
     for seq_filepath in (sem_indir / piece_name).iterdir():
@@ -59,7 +52,21 @@ for piece_name in piece_names:
         # Assigning the semantic content to the corresponding region in the json file
         for elem in list_regions_in_piece:
             if (elem["region_id"] == int(region_id)):
-                elem["semantic"] = content
+                elem[keydir] = content
+    return list_regions_in_piece
+
+
+# Go through each piece
+for piece_name in piece_names:
+    # Get the corresponding JSON file of that piece
+    json_piece_filepath = outdir / (piece_name+".json")
+    with json_piece_filepath.open("r", encoding="utf-8") as jfile:
+        json_piece_data = json.load(jfile)
+    # and extract the data of json (the list of all region-related data)
+    list_regions_in_piece = json_piece_data["regions"]
+
+    list_regions_in_piece = change_encoding("semantic", sem_indir, piece_name, list_regions_in_piece)
+
     # Write the data back to the json file
     with json_piece_filepath.open("w", encoding="utf-8") as jfile:
         json.dump({"regions": list_regions_in_piece}, jfile, indent=4, ensure_ascii=False)
