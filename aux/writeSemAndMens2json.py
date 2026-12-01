@@ -4,7 +4,7 @@ import json
 
 sem_indir = Path("merged-samples/semantic/")
 hummens_indir = Path("merged-samples/mens/")
-outdir = Path("original/")
+outdir = Path("../original/")
 
 piece_names = [
     "01_Asperges-me",
