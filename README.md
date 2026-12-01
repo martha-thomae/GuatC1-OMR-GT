@@ -18,7 +18,7 @@ The OMR ground truth data consists of:
 
 The repository contains two main folders:
 
-- [`processed`](./processed): contains the ready-to-use ground-truth files. The folder is divided into 27 sub-folders, corresponding to the 27 pieces of the manuscript. These subfolders contain the staff-region images and their corresponding agnostic and semantic encodings.
+- [`processed`](./processed): contains the ready-to-use ground-truth files. The folder is divided into 27 sub-folders, corresponding to the 27 pieces of the manuscript. These subfolders contain the staff-region images and their corresponding agnostic and humdrum mens encodings.
 - [`original`](./original): contains the output produced by MuRET. It consists of 27 JSON files, one for each piece. Each JSON file contains the information needed to identify and extract the individual staff regions and their corresponding encodings.
 
 
