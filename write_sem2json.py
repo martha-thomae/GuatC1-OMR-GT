@@ -37,10 +37,10 @@ piece_names = [
 ]
 
 
-def change_encoding(keydir, sem_indir, piece_name, list_regions_in_piece):
+def change_encoding(keydir, indir, piece_name, list_regions_in_piece):
     # For each piece, retrieve the folder in the 'semantic' directory,
     # and iterate through the folder to get all the sequential encoding .txt files
-    for seq_filepath in (sem_indir / piece_name).iterdir():
+    for seq_filepath in (indir / piece_name).iterdir():
         # Get two things from the sequentila encoding files:
         # - the filepath's region identifier to move to the right place in the JSON file
         # - the content to include it in the 'semantic' value of the corresponding region in the JSON file
@@ -66,7 +66,7 @@ for piece_name in piece_names:
     list_regions_in_piece = json_piece_data["regions"]
 
     list_regions_in_piece = change_encoding("semantic", sem_indir, piece_name, list_regions_in_piece)
-    list_regions_in_piece = change_encoding("humdrum-mens", sem_indir, piece_name, list_regions_in_piece)
+    list_regions_in_piece = change_encoding("humdrum-mens", hummens_indir, piece_name, list_regions_in_piece)
 
     # Write the data back to the json file
     with json_piece_filepath.open("w", encoding="utf-8") as jfile:
