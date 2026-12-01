@@ -1,8 +1,0 @@
-*clefG2
-mb\
-mcc
-Mdd
-Mee
-sdd
-Sb
-==

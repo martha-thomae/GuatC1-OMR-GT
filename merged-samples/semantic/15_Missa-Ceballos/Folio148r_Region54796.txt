@@ -1,9 +1,0 @@
-*clefC2
-Sg
-sf
-s~a
-S~g
-sf#
-Sg
-Sg
-==

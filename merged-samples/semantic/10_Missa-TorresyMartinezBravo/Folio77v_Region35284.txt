@@ -1,9 +1,0 @@
-*clefC1
-sa
-Mg
-Mf#
-sg
-mf#
-me
-sf#
-==
