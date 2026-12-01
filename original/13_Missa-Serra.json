@@ -13,7 +13,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, metersign.Ct:L3, note.whole:L4, note.whole:L3, note.half_down:L4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L4, note.half_up:S2, dot:S2, note.quarter_up:L2, note.half_up:S1, custos:L3",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nsg\nMb-\nMf\nsg\nM.f\nmg\nma\nmb-\nscc\nMb-\nMa\nsb-\nMa\nMb-\nM.f\nme-\nMd\n*custosg\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nsg\nMb-\nMf\nsg\nM:f\nmg\nma\nmb-\nscc\nMb-\nMa\nsb-\nMa\nMb-\nM:f\nme-\nMd\n*custosg\n"
         },
         {
             "image_name": "109v.jpg",
@@ -28,7 +28,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.whole:L3, note.half_up:S2, note.half_down:S3, note.whole:L4, note.half_down:S3, note.half_down:S4, dot:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.whole:S2, note.half_up:S2, note.half_up:S2, note.whole:S4, note.whole:S2, rest.breve:L3, rest.whole:L3, note.whole:S4, note.whole:S3, note.half_down:L4, note.half_up:S2, note.whole:L3, note.whole:S2, rest.whole:L2, note.whole:S2, note.whole:S1, custos:L6, note.half_up:S2",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nsg\nMf\nMa\nsb-\nMa\nM.cc\nmb-\nma\nmg\\\nsf\nMf\nMf\nscc\nsf\nSr_3\nsr_3\nscc\nsa\nMb-\nMf\nsg\nsf\nsr_2\nsf\nsd\nMf\n*custosff\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nsg\nMf\nMa\nsb-\nMa\nM:cc\nmb-\nma\nmg\\\nsf\nMf\nMf\nscc\nsf\nSr_3\nsr_3\nscc\nsa\nMb-\nMf\nsg\nsf\nsr_2\nsf\nsd\nMf\n*custosff\n"
         },
         {
             "image_name": "109v.jpg",
@@ -43,7 +43,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L2, accidental.flat:L4, note.whole:L6, note.whole:S5, note.half_down:L5, note.whole:S4, rest.whole:L4, note.whole:L4, note.whole:L3, note.half_down:L4, note.half_up:S2, note.breve:L3, note.half_down:L4, note.whole:L2, note.half_up:L2, note.whole:S1, note.whole:L1, note.half_up:S2, note.whole:L4, note.half_down:S3, note.whole:L3, accidental.flat:S3, note.breve:S3, note.whole:L3, note.breve:S2, note.breve:S2, dot:S2, verticalLine:L1, verticalLine:L1",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nsff\nsee-\nMdd\nscc\nsr_4\nsb-\nsg\nMb-\nMf\nSg\nMb-\nse-\nMe-\nsd\nsc\nMf\nsb-\nMa\nsg\nSa-\nsg\nSf\nS.f\n==\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nsff\nsee-\nMdd\nscc\nsr_4\nsb-\nsg\nMb-\nMf\nSg\nMb-\nse-\nMe-\nsd\nsc\nMf\nsb-\nMa\nsg\nSa-\nsg\nSf\nS:f\n==\n"
         },
         {
             "image_name": "109v.jpg",
@@ -58,7 +58,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, metersign.Ct:L3, note.whole:L4, note.half_down:S3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.half_down:S3, note.quarter_down:L4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L3, note.half_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.whole:L3, note.whole:S2, note.whole:L6, note.half_down:L5, note.half_down:L4, dot:S4, note.quarter_down:S4, note.half_down:L5, custos:S5",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nMa\nM.f\nmg\nMa\nmb-\nma\nmg\nmf\nMg\nMf\nmg\\\nma\nsb-\nMa\nsg\nsf\nsff\nMdd\nM.b-\nmcc\nMdd\n*custosee\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nMa\nM:f\nmg\nMa\nmb-\nma\nmg\nmf\nMg\nMf\nmg\\\nma\nsb-\nMa\nsg\nsf\nsff\nMdd\nM:b-\nmcc\nMdd\n*custosee\n"
         },
         {
             "image_name": "109v.jpg",
@@ -73,7 +73,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.quarter_down:S5, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S4, note.half_down:L5, note.whole:S4, note.half_down:S3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.half_down:S3, note.quarter_down:L4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.breve:L3, note.half_up:S2, note.whole:L6, note.half_down:L5, note.half_down:L4, note.half_up:S2, note.whole:L3, note.half_up:L3, note.half_down:S4, note.whole:S4, note.breve:S4, verticalLine:L1, verticalLine:L1",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nmee-\nmdd\nmcc\nmb-\nMcc\nMdd\nscc\nMa\nM.f\nmg\nMa\nmb-\nma\nmg\nmf\nSg\nMf\nsff\nMdd\nMb-\nMf\nsg\nMg\nMcc\nscc\nScc\n==\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nmee-\nmdd\nmcc\nmb-\nMcc\nMdd\nscc\nMa\nM:f\nmg\nMa\nmb-\nma\nmg\nmf\nSg\nMf\nsff\nMdd\nMb-\nMf\nsg\nMg\nMcc\nscc\nScc\n==\n"
         },
         {
             "image_name": "109v.jpg",
@@ -88,7 +88,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, metersign.Ct:L4, rest.longa2:L3, rest.longa2:L3, rest.breve:L3, note.whole:S3, note.whole:S2, note.half_down:S3, note.half_up:L2, note.whole:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L3, note.whole:S3, note.half_down:L3, note.half_down:S3, note.whole:L4, note.quarter_down:L4, note.quarter_down:S3, custos:L3",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nLr_3\nLr_3\nSr_3\nsB-\nsG\nMB-\nMF\nsG\nM.F\nmG\nmA\\\nmB-\nsc\nMB-\nMA\\\nsB-\nMA\\\nMB-\nsc\nmc\nmB-\n*custosA\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nLr_3\nLr_3\nSr_3\nsB-\nsG\nMB-\nMF\nsG\nM:F\nmG\nmA\\\nmB-\nsc\nMB-\nMA\\\nsB-\nMA\\\nMB-\nsc\nmc\nmB-\n*custosA\n"
         },
         {
             "image_name": "109v.jpg",
@@ -118,7 +118,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.whole:L5, note.half_down:S4, dot:S4, note.quarter_down:L4, note.whole:S3, note.whole:L4, note.whole:S3, rest.whole:L3, note.whole:S3, note.whole:S2, note.half_down:S3, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.breve:S3, note.half_down:S3, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L3, note.whole:S3, note.half_down:L3, note.breve:S3, fermata.above:S5, dot:S3, verticalLine:L1, verticalLine:L1",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nse-\nM.d\nmc\nsB-\nsc\nsB-\nsr_3\nsB-\nsG\nMB-\nM.F\nmG\nmA\\\nmB-\nsc\nSB-\nMB-\nmc\nmB-\nMA\\\nsB-\nMA\\\nS.B-;\n==\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nse-\nM:d\nmc\nsB-\nsc\nsB-\nsr_3\nsB-\nsG\nMB-\nM:F\nmG\nmA\\\nmB-\nsc\nSB-\nMB-\nmc\nmB-\nMA\\\nsB-\nMA\\\nS:B-;\n==\n"
         },
         {
             "image_name": "109v.jpg",
@@ -133,7 +133,7 @@
             "agnostic": "clef.C:L4, accidental.flat:S3, accidental.flat:L5, metersign.Ct:L4, rest.longa2:L3, rest.whole:L3, note.whole:S3, note.half_up:S2, note.half_up:S1, dot:S1, note.quarter_up:L2, note.half_up:S2, note.half_down:L3, note.whole:S3, accidental.flat:L3, note.whole:L3, note.quarter_up:S2, note.quarter_up:L2, note.quarter_up:S2, note.quarter_up:L3, note.whole:S3, note.quarter_up:L3, note.quarter_up:S2, note.half_down:L3, note.half_down:S3, custos:L6",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nLr_3\nsr_3\nsB-\nMG\nM.E-\nmF\nMG\nMA\\\nsB-\nsA-\nmG\nmF\nmG\nmA\nsB-\nmA\nmG\nMA\\\nMB-\n*custosg\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nLr_3\nsr_3\nsB-\nMG\nM:E-\nmF\nMG\nMA\\\nsB-\nsA-\nmG\nmF\nmG\nmA\nsB-\nmA\nmG\nMA\\\nMB-\n*custosg\n"
         },
         {
             "image_name": "109v.jpg",
@@ -148,7 +148,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, rest.breve:L3, note.whole:L6, note.half_down:S4, note.half_down:S3, dot:S3, note.quarter_down:L4, note.half_down:S4, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.whole:L4, note.half_down:S3, rest.half:L3, note.whole:S3, note.half_up:S2, note.whole:S3, note.half_up:L3, note.whole:S2, note.breve:L3, fermata.above:S5, verticalLine:L1, verticalLine:L1",
             "image_id": 2944,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:109v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nSr_3\nsg\nMd\nM.B-\nmc\nMd\nme-\nmd\nmc\nmB-\nsc\nMB-\nMr_3\nsB-\nMG\nsB-\nMA\nsG\nSA;\n==\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nSr_3\nsg\nMd\nM:B-\nmc\nMd\nme-\nmd\nmc\nmB-\nsc\nMB-\nMr_3\nsB-\nMG\nsB-\nMA\nsG\nSA;\n==\n"
         },
         {
             "image_name": "110r.jpg",
@@ -163,7 +163,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, metersign.Ct:L3, rest.longa2:L3, rest.whole:L3, note.whole:S4, note.whole:S3, note.half_down:S4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:S4, accidental.natural:L4, note.half_down:L4, note.whole:S4, note.whole:L3, note.whole:S3, note.half_down:L3, note.half_down:L3, custos:L4",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nLr_3\nsr_3\nsf\nsd\nMf\nMB-\nsc\nM.B-\nmc\nmd\nme-\nsf\nMe-\nMd\nsf\nMe\nsf\nsc\nsd\nMc\\\nMc\\\n*custose\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nLr_3\nsr_3\nsf\nsd\nMf\nMB-\nsc\nM:B-\nmc\nmd\nme-\nsf\nMe-\nMd\nsf\nMe\nsf\nsc\nsd\nMc\\\nMc\\\n*custose\n"
         },
         {
             "image_name": "110r.jpg",
@@ -178,7 +178,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, note.whole:L4, note.half_down:S3, dot:S3, note.quarter_down:S4, note.whole:S4, note.half_down:L3, note.half_down:L4, note.whole:S4, rest.whole:L4, note.whole:S4, note.whole:S3, note.whole:L4, note.half_down:S3, note.whole:S4, note.half_down:L4, note.half_down:S3, note.half_down:L3, note.whole:L5, note.whole:L3, rest.breve:L3, note.whole:S4, note.whole:S3, note.half_down:S4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, custos:S3",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nse-\nM.d\nmf\nsf\nMc\\\nMe-\nsf\nsr_4\nsf\nsd\nse-\nMd\nsf\nMe-\nMd\nMc\\\nsg\nsc\nSr_3\nsf\nsd\nMf\nMB-\nsc\nM.B-\nmc\n*custosd\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nse-\nM:d\nmf\nsf\nMc\\\nMe-\nsf\nsr_4\nsf\nsd\nse-\nMd\nsf\nMe-\nMd\nMc\\\nsg\nsc\nSr_3\nsf\nsd\nMf\nMB-\nsc\nM:B-\nmc\n*custosd\n"
         },
         {
             "image_name": "110r.jpg",
@@ -193,7 +193,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.whole:S3, note.whole:L5, note.half_down:S4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:S3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.half_down:L4, note.half_down:S4, note.half_down:L5, note.half_down:S4, note.whole:S4, note.whole:L4, note.half_down:S3, note.whole:L3, note.breve:S3, verticalLine:L1, verticalLine:L1",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nmd\nme-\nsf\nMe-\nsd\nsg\nMf\nsf\nMe-\nMd\nsd\nM.c\\\nmd\nMe-\nMf\nMg\nMf\nsf\nse-\nMd\nsc\nSd\n==\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nmd\nme-\nsf\nMe-\nsd\nsg\nMf\nsf\nMe-\nMd\nsd\nM:c\\\nmd\nMe-\nMf\nMg\nMf\nsf\nse-\nMd\nsc\nSd\n==\n"
         },
         {
             "image_name": "110r.jpg",
@@ -208,7 +208,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, metersign.Ct:L3, rest.breve:L3, rest.whole:L3, note.whole:S4, note.half_down:S3, note.half_up:S2, dot:S2, note.quarter_down:L3, note.half_down:S3, note.quarter_down:L4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.whole:L3, note.whole:S2, rest.breve:L3, note.whole:S4, note.half_up:L2, custos:L1",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nSr_3\nsr_3\nsf\nMd\nM.B-\nmc\\\nMd\nme-\nmd\nmc\nmB-\nmc\\\nmd\nse-\nMd\nsc\nsB-\nSr_3\nsf\nMA\n*custosF\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nSr_3\nsr_3\nsf\nMd\nM:B-\nmc\\\nMd\nme-\nmd\nmc\nmB-\nmc\\\nmd\nse-\nMd\nsc\nsB-\nSr_3\nsf\nMA\n*custosF\n"
         },
         {
             "image_name": "110r.jpg",
@@ -223,7 +223,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, note.half_up:L1, dot:S1, note.quarter_up:S1, note.half_up:L2, note.quarter_up:S2, note.quarter_up:L2, note.quarter_up:S1, note.quarter_up:L1, note.whole:S1, dot:S1, note.half_up:S2, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:L2, note.quarter_up:S1, note.whole:L2, note.whole:S4, note.half_down:S3, note.half_up:S2, dot:S2, note.quarter_down:L3, note.half_down:S3, accidental.natural:L4, note.half_down:L4, note.whole:S4, note.half_down:L4, note.breve:S4, verticalLine:L1, verticalLine:L1",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nM.F\nmG\nMA\nmB-\nmA\nmG\nmF\ns.G\nMB-\nmc\nmB-\nmA\nmG\nsA\nsf\nMd\nM.B-\nmc\\\nMd\nMe\nsf\nMe-\nSf\n==\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nM:F\nmG\nMA\nmB-\nmA\nmG\nmF\ns:G\nMB-\nmc\nmB-\nmA\nmG\nsA\nsf\nMd\nM:B-\nmc\\\nMd\nMe\nsf\nMe-\nSf\n==\n"
         },
         {
             "image_name": "110r.jpg",
@@ -238,7 +238,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, metersign.Ct:L4, rest.longa2:L3, rest.longa2:L3, rest.longa2:L4, rest.breve:L4, rest.whole:L4, note.whole:L4, note.whole:L3, note.half_down:L4, note.half_up:L2, note.whole:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L3, note.whole:L4, accidental.natural:S3, note.half_down:S3, note.whole:L4, custos:L2",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nLr_3\nLr_3\nLr_4\nSr_4\nsr_4\nsF\nsD\nMF\nMBB-\nsC\nM.BB-\nmC\nmD\\\nmE-\nsF\nME-\nMD\\\nsF\nME\nsF\n*custosBB\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nLr_3\nLr_3\nLr_4\nSr_4\nsr_4\nsF\nsD\nMF\nMBB-\nsC\nM:BB-\nmC\nmD\\\nmE-\nsF\nME-\nMD\\\nsF\nME\nsF\n*custosBB\n"
         },
         {
             "image_name": "110r.jpg",
@@ -253,7 +253,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L4, accidental.flat:L2, rest.breve:L2, note.whole:L2, note.whole:L1, note.half_up:L2, note.half_up:S0, note.whole:L1, note.half_up:S0, dot:S0, note.quarter_up:L1, note.quarter_up:S1, note.quarter_up:L2, note.whole:S2, note.whole:L2, note.half_up:S1, note.whole:L2, rest.longa2:L3, rest.whole:L3, note.whole:S5, note.whole:S4, note.half_down:S5, note.half_up:L2, custos:S2",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nSr_2\nsBB-\nsGG\nMBB-\nMFF\nsGG\nM.FF\nmGG\nmAA\nmBB-\nsC\nsBB-\nMAA\nsBB-\nLr_3\nsr_3\nsB-\nsG\nMB-\nMBB-\n*custosC\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nSr_2\nsBB-\nsGG\nMBB-\nMFF\nsGG\nM:FF\nmGG\nmAA\nmBB-\nsC\nsBB-\nMAA\nsBB-\nLr_3\nsr_3\nsB-\nsG\nMB-\nMBB-\n*custosC\n"
         },
         {
             "image_name": "110r.jpg",
@@ -268,7 +268,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.whole:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L3, note.whole:S3, note.half_down:L3, note.whole:S3, note.breve:L4, note.breve:L2, verticalLine:L1, verticalLine:L1",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nsC\nM.BB-\nmC\nmD\\\nmE-\nsF\nME-\nMD\\\nsE-\nMD\\\nsE-\nSF\nSBB-\n==\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nsC\nM:BB-\nmC\nmD\\\nmE-\nsF\nME-\nMD\\\nsE-\nMD\\\nsE-\nSF\nSBB-\n==\n"
         },
         {
             "image_name": "110r.jpg",
@@ -283,7 +283,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, metersign.Ct:L4, rest.breve:L3, note.whole:L4, note.half_up:L3, note.half_up:L2, dot:S2, note.quarter_up:S2, note.half_up:L3, note.quarter_down:S3, note.quarter_down:L3, note.quarter_up:S2, note.quarter_up:L2, note.breve:S2, note.whole:L4, note.whole:L4, note.half_up:L2, note.whole:S3, note.half_up:L3, custos:S2",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nSr_3\nsF\nMD\nM.BB-\nmC\nMD\nmE-\nmD\\\nmC\nmBB-\nSC\nsF\nsF\nMBB-\nsE-\nMD\n*custosC\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nSr_3\nsF\nMD\nM:BB-\nmC\nMD\nmE-\nmD\\\nmC\nmBB-\nSC\nsF\nsF\nMBB-\nsE-\nMD\n*custosC\n"
         },
         {
             "image_name": "110r.jpg",
@@ -298,7 +298,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, note.quarter_up:S2, note.quarter_up:L3, note.whole:S3, note.half_up:L3, note.whole:L4, note.whole:S0, rest.longa2:L3, note.whole:L4, note.half_up:L3, note.half_up:L2, dot:S2, note.quarter_up:S2, note.half_up:L3, note.quarter_down:S3, note.quarter_down:L3, note.quarter_up:S2, note.quarter_up:L2, note.breve:S2, note.breve:L4, verticalLine:L1, verticalLine:L1",
             "image_id": 2945,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nmC\nmD\nsE-\nMD\nsF\nsFF\nLr_3\nsF\nMD\nM.BB-\nmC\nMD\nmE-\nmD\\\nmC\nmBB-\nSC\nSF\n==\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nmC\nmD\nsE-\nMD\nsF\nsFF\nLr_3\nsF\nMD\nM:BB-\nmC\nMD\nmE-\nmD\\\nmC\nmBB-\nSC\nSF\n==\n"
         },
         {
             "image_name": "110v.jpg",
@@ -328,7 +328,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:L3, dot:S3, note.quarter_down:S3, note.whole:L4, rest.whole:L3, note.whole:L4, note.whole:L3, note.half_down:L4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L4, note.half_down:S5, note.half_down:L5, note.half_down:S4, custos:L4",
             "image_id": 2946,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nM.g\\\nma\nsb-\nsr_3\nsb-\nsg\nMb-\nMf\nsg\nM.f\nmg\nma\nmb-\nscc\nMb-\nMa\nsb-\nMa\nMb-\nMee-\nMdd\nMcc\n*custosb\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nM:g\\\nma\nsb-\nsr_3\nsb-\nsg\nMb-\nMf\nsg\nM:f\nmg\nma\nmb-\nscc\nMb-\nMa\nsb-\nMa\nMb-\nMee-\nMdd\nMcc\n*custosb\n"
         },
         {
             "image_name": "110v.jpg",
@@ -343,7 +343,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.quarter_down:L4, note.quarter_down:S3, note.half_up:L3, note.whole:S2, note.whole:S4, note.half_up:S2, note.half_down:L6, dot:S6, note.quarter_down:L6, note.whole:S5, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.breve:S2, note.breve:S2, fermata.above:S4, verticalLine:L1, verticalLine:L1",
             "image_id": 2946,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nmb-\nma\nMg\nsf\nscc\nMf\nM.ff\nmff\nsee-\nMdd\nmcc\nmb-\nma\nmg\\\nSf\nSf;\n==\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nmb-\nma\nMg\nsf\nscc\nMf\nM:ff\nmff\nsee-\nMdd\nmcc\nmb-\nma\nmg\\\nSf\nSf;\n==\n"
         },
         {
             "image_name": "110v.jpg",
@@ -358,7 +358,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, metersign.Ct:L4, rest.longa2:L3, rest.whole:L3, note.whole:S3, note.whole:S2, note.half_down:S3, note.half_up:L2, note.whole:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L3, note.half_down:L4, note.whole:S4, custos:L4",
             "image_id": 2946,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nLr_3\nsr_3\nsB-\nsG\nMB-\nMF\nsG\nM.F\nmG\nmA\\\nmB-\nsc\nMB-\nMA\\\nMc\nsd\n*custosc\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nLr_3\nsr_3\nsB-\nsG\nMB-\nMF\nsG\nM:F\nmG\nmA\\\nmB-\nsc\nMB-\nMA\\\nMc\nsd\n*custosc\n"
         },
         {
             "image_name": "110v.jpg",
@@ -388,7 +388,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_up:L2, note.half_up:S2, note.half_up:L2, note.whole:L2, note.half_up:S1, note.whole:L2, rest.whole:L2, note.whole:S3, note.whole:S2, note.half_down:S3, note.half_up:L2, note.whole:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.whole:S3, note.half_down:L3, note.breve:S3, verticalLine:L1, verticalLine:L1",
             "image_id": 2946,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:110v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMF\nMG\nMF\nsF\nME-\nsF\nsr_2\nsB-\nsG\nMB-\nMF\nsG\nM.F\nmG\nmA\\\nmB-\nsc\nsB-\nMA\\\nSB-\n==\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMF\nMG\nMF\nsF\nME-\nsF\nsr_2\nsB-\nsG\nMB-\nMF\nsG\nM:F\nmG\nmA\\\nmB-\nsc\nsB-\nMA\\\nSB-\n==\n"
         },
         {
             "image_name": "111r.jpg",
@@ -403,7 +403,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, metersign.Ct:L3, note.whole:S4, note.whole:S3, note.half_down:S4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:S4, accidental.sharp:L4, note.half_down:L4, note.whole:S4, custos:L4",
             "image_id": 2947,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nsf\nsd\nMf\nMB-\nsc\nM.B-\nmc\nmd\nme-\nsf\nMe-\nMd\nsf\nMeX#\nsf\n*custose\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nsf\nsd\nMf\nMB-\nsc\nM:B-\nmc\nmd\nme-\nsf\nMe-\nMd\nsf\nMeX#\nsf\n*custose\n"
         },
         {
             "image_name": "111r.jpg",
@@ -433,7 +433,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:S4, note.half_down:L4, note.half_down:S3, dot:S3, note.quarter_down:L3, note.whole:S2, rest.half:L3, note.half_down:S4, dot:S4, note.quarter_down:S4, note.whole:L4, note.half_down:S3, note.whole:L3, note.breve:S3, verticalLine:L1, verticalLine:L1",
             "image_id": 2947,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nsc\nM.B-\nmc\nmd\nme-\nsf\nMe-\nMd\nsf\nMe-\nM.d\nmc\\\nsB-\nMr_3\nM.f\nmf\nse-\nMd\nsc\nSd\n==\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nsc\nM:B-\nmc\nmd\nme-\nsf\nMe-\nMd\nsf\nMe-\nM:d\nmc\\\nsB-\nMr_3\nM:f\nmf\nse-\nMd\nsc\nSd\n==\n"
         },
         {
             "image_name": "111r.jpg",
@@ -463,7 +463,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, note.half_down:L4, note.half_up:L2, note.whole:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.half_down:S5, accidental.flat:L5, note.half_down:L5, note.half_down:S4, note.half_down:L4, note.half_down:S3, note.half_up:L2, note.whole:S2, note.whole:L2, rest.half:L3, note.whole:S3, note.half_down:L3, note.whole:L4, note.whole:S4, custos:S3",
             "image_id": 2947,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nMF\nMBB-\nsC\nM.BB-\nmC\nmD\\\nmE-\nsF\nME-\nMB-\nMA-\nMG\nMF\nME-\nMBB-\nsC\nsBB-\nMr_3\nsE-\nMD\\\nsF\nsG\n*custosE\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nMF\nMBB-\nsC\nM:BB-\nmC\nmD\\\nmE-\nsF\nME-\nMB-\nMA-\nMG\nMF\nME-\nMBB-\nsC\nsBB-\nMr_3\nsE-\nMD\\\nsF\nsG\n*custosE\n"
         },
         {
             "image_name": "111r.jpg",
@@ -478,7 +478,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, rest.whole:L3, rest.half:L3, note.half_down:S3, note.half_up:L3, note.half_up:S2, note.half_up:L2, note.half_up:S1, note.whole:L1, note.half_up:L2, note.half_up:L2, note.whole:S2, note.whole:L2, note.half_down:S3, note.half_up:L1, note.half_up:S1, note.half_up:L2, note.breve:S0, dot:S0, note.breve:L2, verticalLine:L1, verticalLine:L1",
             "image_id": 2947,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nsr_3\nMr_3\nME-\nMD\nMC\nMBB-\nMAA\nsGG\nMBB-\nMBB-\nsC\nsBB-\nME-\nMGG\nMAA\nMBB-\nS.FF\nSBB-\n==\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nsr_3\nMr_3\nME-\nMD\nMC\nMBB-\nMAA\nsGG\nMBB-\nMBB-\nsC\nsBB-\nME-\nMGG\nMAA\nMBB-\nS:FF\nSBB-\n==\n"
         },
         {
             "image_name": "111v.jpg",
@@ -493,7 +493,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, metersign.Ct:L3, note.whole:L4, note.whole:L3, note.half_down:L4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:L4, note.half_down:S3, note.whole:L4, rest.whole:L3, rest.half:L4, note.whole:L4, note.half_down:S4, note.half_down:S3, note.half_down:L4, custos:L4",
             "image_id": 2948,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nsg\nMb-\nMf\nsg\nM.f\nmg\nma\nmb-\nscc\nMb-\nMa\nsb-\nMa\nsb-\nsr_3\nMr_4\nsb-\nMcc\nMa\nMb-\n*custosb\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nsg\nMb-\nMf\nsg\nM:f\nmg\nma\nmb-\nscc\nMb-\nMa\nsb-\nMa\nsb-\nsr_3\nMr_4\nsb-\nMcc\nMa\nMb-\n*custosb\n"
         },
         {
             "image_name": "111v.jpg",
@@ -508,7 +508,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:L4, note.half_down:S3, note.whole:L4, rest.whole:L3, note.whole:L5, lnote.rect_up_left:S4, lnote.rect:L4, note.whole:S3, note.whole:L3, rest.half:L3, note.quarter_down:S3, note.quarter_down:S3, note.half_down:L4, note.half_down:S4, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L3, note.half_down:S3, note.quarter_down:L4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, accidental.sharp:L2, note.half_up:L2, note.half_down:L4, dot:S4, note.quarter_down:S4, note.whole:L4, note.whole:S3, custos:L3",
             "image_id": 2948,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMb-\nMa\nsb-\nsr_3\nsdd\n[scc\nsb-]\nsa\nsg\nMr_3\nma\nma\nMb-\nMcc\nmdd\nmcc\nmb-\nma\nMg\\\nMa\nmb-\nma\nmg\nmf\nMe\nM.b-\nmcc\nsb-\nsa\n*custosg\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMb-\nMa\nsb-\nsr_3\nsdd\n[scc\nsb-]\nsa\nsg\nMr_3\nma\nma\nMb-\nMcc\nmdd\nmcc\nmb-\nma\nMg\\\nMa\nmb-\nma\nmg\nmf\nMe\nM:b-\nmcc\nsb-\nsa\n*custosg\n"
         },
         {
             "image_name": "111v.jpg",
@@ -538,7 +538,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.quarter_down:S4, note.quarter_down:S4, note.quarter_down:L4, accidental.flat:S3, note.quarter_down:S3, note.half_down:L3, note.whole:S2, rest.half:L3, accidental.flat:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_down:L3, note.half_up:S2, note.half_up:S2, rest.breve:L3, note.half_down:L4, note.half_down:S4, note.half_down:L5, note.half_down:L4, note.half_down:L6, note.half_down:L6, note.half_down:S5, dot:S5, note.quarter_down:S5, note.whole:L5, rest.half:L4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:L3, note.half_down:S3, dot:S3, note.quarter_down:L4, note.whole:S4, rest.half:L4, note.whole:L4, note.half_up:S2, custos:L3",
             "image_id": 2948,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nmcc\nmcc\nmb-\nma-\nMg\\\nsf\nMr_3\nM.a-\nma-y\nMg\\\nMf\nMf\nSr_3\nMb-\nMcc\nMdd\nMb-\nMff\nMff\nM.ee-\nmee-\nsdd\nMr_4\nM.cc\nmcc\nMg\\\nM.a\nmb-\nscc\nMr_4\nsb-\nMf\n*custosg\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nmcc\nmcc\nmb-\nma-\nMg\\\nsf\nMr_3\nM:a-\nma-y\nMg\\\nMf\nMf\nSr_3\nMb-\nMcc\nMdd\nMb-\nMff\nMff\nM:ee-\nmee-\nsdd\nMr_4\nM:cc\nmcc\nMg\\\nM:a\nmb-\nscc\nMr_4\nsb-\nMf\n*custosg\n"
         },
         {
             "image_name": "111v.jpg",
@@ -553,7 +553,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:L3, dot:S3, note.quarter_down:S3, note.whole:L4, rest.half:L3, accidental.flat:S3, note.whole:S3, note.half_up:L2, note.half_up:S2, note.half_up:L2, note.whole:S1, rest.whole:L2, rest.half:L3, note.whole:L4, note.half_down:S3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.whole:L4, rest.breve:L3, note.half_down:L4, note.quarter_down:L4, note.quarter_down:S4, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L5, note.half_down:S4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:L4, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.whole:S3, verticalLine:L1, verticalLine:L1",
             "image_id": 2948,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nM.g\\\nma\nsb-\nMr_3\nsa-\nMe-\nMf\nMe-\nsd\nsr_2\nMr_3\nsb-\nMa\nM.g\\\nma\nsb-\nSr_3\nMb-\nmb-\nmcc\nMdd\nmcc\nmb-\nMcc\nmb-\nma\nsb-\nMa\nMdd\nMcc\nM.cc\nmcc\nMb-\nMb-\nma\nmg\\\nsa\n==\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nM:g\\\nma\nsb-\nMr_3\nsa-\nMe-\nMf\nMe-\nsd\nsr_2\nMr_3\nsb-\nMa\nM:g\\\nma\nsb-\nSr_3\nMb-\nmb-\nmcc\nMdd\nmcc\nmb-\nMcc\nmb-\nma\nsb-\nMa\nMdd\nMcc\nM:cc\nmcc\nMb-\nMb-\nma\nmg\\\nsa\n==\n"
         },
         {
             "image_name": "111v.jpg",
@@ -598,7 +598,7 @@
             "agnostic": "clef.C:L4, accidental.flat:S3, accidental.flat:L5, note.half_up:L1, note.whole:S3, note.half_down:S3, note.whole:S3, rest.half:L4, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:S4, note.whole:L5, note.whole:S4, rest.half:L4, note.whole:L4, accidental.sharp:S2, note.half_down:S3, note.whole:L4, note.whole:L4, rest.half:L3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_down:L3, note.whole:S3, note.whole:S3, rest.half:L4, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:S3, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S3, note.half_down:L4, note.half_down:S4, custos:L5",
             "image_id": 2948,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMD\nsB-\nMB-\nsB-\nMr_4\nM.e-\nme-\nMd\nse-\nsd\nMr_4\nsc\nMBX#\nsc\nsc\nMr_3\nM.B-\nmB-\nMA\\\nsB-\nsB-\nMr_4\nM.e-\nme-\nMB-\nmd\nmc\nMB-\nMc\nMd\n*custose\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMD\nsB-\nMB-\nsB-\nMr_4\nM:e-\nme-\nMd\nse-\nsd\nMr_4\nsc\nMBX#\nsc\nsc\nMr_3\nM:B-\nmB-\nMA\\\nsB-\nsB-\nMr_4\nM:e-\nme-\nMB-\nmd\nmc\nMB-\nMc\nMd\n*custose\n"
         },
         {
             "image_name": "111v.jpg",
@@ -613,7 +613,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.quarter_down:L5, note.quarter_down:S4, note.half_down:L4, note.whole:S3, rest.breve:L2, rest.half:L2, note.half_up:S2, dot:S2, note.quarter_down:L3, accidental.sharp:S3, note.half_down:S3, note.half_down:L4, note.half_down:L4, rest.whole:L2, rest.half:L2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.half_up:L3, note.quarter_down:S3, dot:S3, note.eighth_down:S3, note.half_down:S3, rest.whole:L2, rest.half:L2, note.half_up:S1, dot:S1, note.quarter_up:L2, note.half_up:S2, accidental.flat:L3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.quarter_down:L4, note.quarter_down:S3, accidental.flat:L3, note.whole:L3, note.half_up:S2, custos:L2",
             "image_id": 2948,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nme-\nmd\nMc\nsB-\nSr_2\nMr_2\nM.G\nmA\\\nMBX#\nMc\nMc\nsr_2\nMr_2\nM.F\nmG\nMA\nm.B-\nUB-\nMB-\nsr_2\nMr_2\nM.E-\nmF\nMG\nM.A-\\\nmB-\nmc\nmB-\nsA-\nMG\n*custosF\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nme-\nmd\nMc\nsB-\nSr_2\nMr_2\nM:G\nmA\\\nMBX#\nMc\nMc\nsr_2\nMr_2\nM:F\nmG\nMA\nm:B-\nUB-\nMB-\nsr_2\nMr_2\nM:E-\nmF\nMG\nM:A-\\\nmB-\nmc\nmB-\nsA-\nMG\n*custosF\n"
         },
         {
             "image_name": "111v.jpg",
@@ -628,7 +628,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_up:L2, note.half_up:L2, dot:S2, note.quarter_up:L2, note.half_down:L4, note.half_down:L3, note.half_down:S3, note.whole:L4, rest.whole:L3, note.half_down:S3, note.quarter_down:S3, note.quarter_down:L4, note.half_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.whole:S3, note.half_down:L3, note.half_down:S4, note.whole:L4, rest.whole:L3, note.half_down:L4, note.quarter_down:S3, note.quarter_down:S3, note.half_down:S3, note.half_down:L3, note.whole:S4, note.breve:L4, verticalLine:L1, verticalLine:L1",
             "image_id": 2948,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:111v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMF\nM.F\nmF\nMc\nMA\\\nMB-\nsc\nsr_3\nMB-\nmB-\nmc\nMd\nmc\nmB-\nMc\nmB-\nmA\\\nsB-\nMA\\\nMd\nsc\nsr_3\nMc\nmB-\nmB-\nMB-\nMA\\\nsd\nSc\n==\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMF\nM:F\nmF\nMc\nMA\\\nMB-\nsc\nsr_3\nMB-\nmB-\nmc\nMd\nmc\nmB-\nMc\nmB-\nmA\\\nsB-\nMA\\\nMd\nsc\nsr_3\nMc\nmB-\nmB-\nMB-\nMA\\\nsd\nSc\n==\n"
         },
         {
             "image_name": "112r.jpg",
@@ -643,7 +643,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, metersign.Ct:L3, note.half_up:S2, note.half_down:S3, note.half_down:L4, note.half_down:L3, note.half_down:S3, note.half_up:S2, note.half_up:S2, note.half_down:L4, note.whole:S3, note.half_down:L3, note.half_down:S4, note.half_down:S3, accidental.natural:L4, note.half_down:L4, note.half_down:S4, note.half_up:S2, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_down:S3, note.whole:S4, note.half_down:L5, note.half_down:L4, note.half_down:S4, custos:S3",
             "image_id": 2949,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nMB-\nMd\nMe-\nMc\\\nMd\nMB-\nMB-\nMe-\nsd\nMc\\\nMf\nMd\nMe\nMf\nMB-\nM.e-\nme-\nMd\nsf\nMg\nMe-\nMf\n*custosd\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nMB-\nMd\nMe-\nMc\\\nMd\nMB-\nMB-\nMe-\nsd\nMc\\\nMf\nMd\nMe\nMf\nMB-\nM:e-\nme-\nMd\nsf\nMg\nMe-\nMf\n*custosd\n"
         },
         {
             "image_name": "112r.jpg",
@@ -658,7 +658,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.half_down:S3, note.half_down:L5, note.whole:S4, note.half_down:L5, note.half_down:S4, note.whole:S4, rest.half:L4, note.half_down:L4, note.half_down:S4, note.half_down:L5, accidental.flat:S5, note.quarter_down:S5, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S3, note.half_down:L4, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, accidental.sharp:S2, note.half_up:S2, note.half_down:L5, dot:S5, note.quarter_down:L5, note.whole:S4, note.whole:L4, note.whole:S3, note.whole:L3, accidental.sharp:S2, note.half_up:S2, custos:L3",
             "image_id": 2949,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nMg\nsf\nMg\nMf\nsf\nMr_4\nMe-\nMf\nMg\nma-\nmg\nmf\nme-\nMd\nMe-\nmf\nme-\nmd\nmc\\\nMBX#\nM.g\nmg\nsf\nse-\nsd\nsc\nMBX#\n*custosc\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nMg\nsf\nMg\nMf\nsf\nMr_4\nMe-\nMf\nMg\nma-\nmg\nmf\nme-\nMd\nMe-\nmf\nme-\nmd\nmc\\\nMBX#\nM:g\nmg\nsf\nse-\nsd\nsc\nMBX#\n*custosc\n"
         },
         {
             "image_name": "112r.jpg",
@@ -688,7 +688,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, note.half_down:S3, note.whole:L3, rest.whole:L3, note.half_down:S4, note.quarter_down:S4, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L3, note.half_up:S2, note.half_down:L6, dot:S6, note.quarter_down:L6, note.half_down:S4, note.quarter_down:S5, note.quarter_down:L5, note.half_down:S4, note.half_down:L5, note.half_down:S5, note.quarter_down:L6, note.quarter_down:S5, note.half_down:L5, note.whole:S4, rest.whole:L3, rest.half:L4, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:S3, note.half_down:L4, dot:S4, note.quarter_down:S4, note.whole:L5, rest.half:L4, note.whole:S4, note.half_down:L3, note.half_down:S3, dot:S3, note.quarter_down:L4, custos:S4",
             "image_id": 2949,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nsc\nsr_3\nMf\nmf\nmf\nme-\nmd\nMc\\\nMB-\nM.b-\nmb-\nMf\nma\nmg\nMf\nMg\nMa\nmb-\nma\nMg\nsf\nsr_3\nMr_4\nM.g\nmg\nMd\nM.e-\nmf\nsg\nMr_4\nsf\nMc\\\nM.d\nme-\n*custosf\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nsc\nsr_3\nMf\nmf\nmf\nme-\nmd\nMc\\\nMB-\nM:b-\nmb-\nMf\nma\nmg\nMf\nMg\nMa\nmb-\nma\nMg\nsf\nsr_3\nMr_4\nM:g\nmg\nMd\nM:e-\nmf\nsg\nMr_4\nsf\nMc\\\nM:d\nme-\n*custosf\n"
         },
         {
             "image_name": "112r.jpg",
@@ -703,7 +703,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.whole:S4, rest.half:L4, note.whole:L4, note.half_up:S2, note.half_down:L3, dot:S3, note.quarter_down:S3, note.whole:L4, rest.half:L3, note.half_up:S2, dot:S2, note.quarter_up:S2, note.half_down:S4, note.half_down:S3, note.half_down:L4, note.whole:S4, rest.whole:L3, note.half_down:L4, note.quarter_down:L4, note.quarter_down:S4, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L5, note.whole:S4, note.half_down:L5, note.quarter_down:L5, note.quarter_down:L5, note.half_down:S4, accidental.natural:L4, note.half_down:L4, note.breve:S4, dot:S4, note.breve:S4, verticalLine:L1, verticalLine:L1",
             "image_id": 2949,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nsf\nMr_4\nse-\nMB-\nM.c\\\nmd\nse-\nMr_3\nM.B-\nmB-\nMf\nMd\nMe-\nsf\nsr_3\nMe-\nme-\nmf\nMg\nmf\nme-\nMf\nme-\nmd\nse-\nMd\nMg\nsf\nMg\nmg\nmg\nMf\nMe\nS.f\nSf\n==\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nsf\nMr_4\nse-\nMB-\nM:c\\\nmd\nse-\nMr_3\nM:B-\nmB-\nMf\nMd\nMe-\nsf\nsr_3\nMe-\nme-\nmf\nMg\nmf\nme-\nMf\nme-\nmd\nse-\nMd\nMg\nsf\nMg\nmg\nmg\nMf\nMe\nS:f\nSf\n==\n"
         },
         {
             "image_name": "112r.jpg",
@@ -748,7 +748,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, note.quarter_up:S2, note.quarter_up:L2, note.half_up:S1, note.whole:L4, note.whole:S3, note.whole:L3, note.whole:S2, note.whole:L2, note.half_up:S1, note.whole:L2, rest.half:L3, note.whole:S3, note.half_down:S3, note.whole:S3, rest.half:L4, note.half_down:S5, note.half_down:L6, note.half_down:L5, note.whole:S5, note.whole:L5, rest.whole:L4, rest.half:L4, note.whole:L4, accidental.sharp:S3, note.half_down:S3, note.whole:L4, note.whole:L4, rest.half:L3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_down:L3, custos:S3",
             "image_id": 2949,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nmC\nmBB-\nMAA\nsF\nsE-\nsD\nsC\nsBB-\nMAA\nsBB-\nMr_3\nsE-\nME-\nsE-\nMr_4\nMB-\nMc\nMA\nsB-\nsA\nsr_4\nMr_4\nsF\nMEX#\nsF\nsF\nMr_3\nM.E-\nmE-\nMD\\\n*custosE\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nmC\nmBB-\nMAA\nsF\nsE-\nsD\nsC\nsBB-\nMAA\nsBB-\nMr_3\nsE-\nME-\nsE-\nMr_4\nMB-\nMc\nMA\nsB-\nsA\nsr_4\nMr_4\nsF\nMEX#\nsF\nsF\nMr_3\nM:E-\nmE-\nMD\\\n*custosE\n"
         },
         {
             "image_name": "112r.jpg",
@@ -763,7 +763,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.breve:S3, note.whole:L2, rest.whole:L3, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.half_down:S3, note.half_down:S5, note.half_down:S5, accidental.flat:L5, note.half_down:L5, dot:S5, note.quarter_down:L5, note.breve:S4, rest.half:L3, note.half_up:S2, dot:S2, note.quarter_down:L3, accidental.sharp:S3, note.half_down:S3, note.half_down:L4, note.half_down:L4, rest.whole:L2, rest.half:L2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.half_up:L3, note.quarter_down:S3, dot:S3, note.eighth_down:S3, note.half_down:S3, rest.whole:L2, rest.half:L2, accidental.flat:S1, note.half_up:S1, custos:S1",
             "image_id": 2949,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nSE-\nsBB-\nsr_3\nME-\nMF\nMG\nME-\nMB-\nMB-\nM.A-\nmA-y\nSG\nMr_3\nM.C\nmD\\\nMEX#\nMF\nMF\nsr_2\nMr_2\nM.BB-\nmC\nMD\nm.E-\nUE-\nME-\nsr_2\nMr_2\nMAA-\n*custosAA\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nSE-\nsBB-\nsr_3\nME-\nMF\nMG\nME-\nMB-\nMB-\nM:A-\nmA-y\nSG\nMr_3\nM:C\nmD\\\nMEX#\nMF\nMF\nsr_2\nMr_2\nM:BB-\nmC\nMD\nm:E-\nUE-\nME-\nsr_2\nMr_2\nMAA-\n*custosAA\n"
         },
         {
             "image_name": "112r.jpg",
@@ -778,7 +778,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, note.quarter_up:L2, note.half_up:S2, note.half_down:L3, note.half_down:S3, note.whole:L2, rest.half:L3, note.whole:S3, note.half_down:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.whole:S3, rest.breve:L2, note.half_down:S3, note.quarter_down:S3, note.quarter_down:L4, note.half_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.whole:S3, note.half_down:L3, note.half_down:S4, note.whole:L4, note.half_up:S0, note.quarter_up:S0, note.quarter_up:S0, note.whole:L2, note.breve:S0, verticalLine:L1, verticalLine:L1",
             "image_id": 2949,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nmBB-\nMC\nMD\\\nME-\nsBB-\nMr_3\nsE-\nMD\\\nM.C\nmD\nsE-\nSr_2\nME-\nmE-\nmF\nMG\nmF\nmE-\nMF\nmE-\nmD\\\nsE-\nMD\\\nMG\nsF\nMFF\nmFF\nmFF\nsBB-\nSFF\n==\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nmBB-\nMC\nMD\\\nME-\nsBB-\nMr_3\nsE-\nMD\\\nM:C\nmD\nsE-\nSr_2\nME-\nmE-\nmF\nMG\nmF\nmE-\nMF\nmE-\nmD\\\nsE-\nMD\\\nMG\nsF\nMFF\nmFF\nmFF\nsBB-\nSFF\n==\n"
         },
         {
             "image_name": "112v.jpg",
@@ -793,7 +793,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, metersign.Ct:L3, rest.longa2:L3, rest.whole:L3, rest.half:L2, note.half_up:S2, note.half_up:L1, note.half_down:L3, note.quarter_up:S2, note.quarter_up:L2, note.quarter_down:L5, note.quarter_down:S4, note.half_down:L4, note.half_down:L4, note.half_down:L4, accidental.flat:S3, note.half_down:S3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.half_down:L4, note.half_down:S4, note.whole:L4, rest.half:L3, note.whole:L5, accidental.sharp:L4, note.half_down:L4, custos:S4",
             "image_id": 2950,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nLr_3\nsr_3\nMr_2\nMf\nMc\nMg\\\nmf\nme-\nmdd\nmcc\nMb-\nMb-\nMb-\nMa-\nM.g\\\nma\nMb-\nMcc\nsb-\nMr_3\nsdd\nMbX#\n*custoscc\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nLr_3\nsr_3\nMr_2\nMf\nMc\nMg\\\nmf\nme-\nmdd\nmcc\nMb-\nMb-\nMb-\nMa-\nM:g\\\nma\nMb-\nMcc\nsb-\nMr_3\nsdd\nMbX#\n*custoscc\n"
         },
         {
             "image_name": "112v.jpg",
@@ -808,7 +808,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:S4, note.half_down:L5, note.whole:S5, note.whole:L5, rest.longa2:L4, rest.half:L3, note.half_down:L3, note.half_up:L2, accidental.flat:S3, note.half_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:L2, note.quarter_up:S1, note.half_up:L1, note.half_down:S4, note.half_down:S4, accidental.sharp:L4, note.half_down:L4, note.half_down:L5, note.half_down:L5, note.whole:L3, dot:S3, note.half_up:S2, note.whole:L2, rest.whole:L2, rest.half:L3, note.half_down:L3, dot:S3, note.quarter_down:L3, note.quarter_down:L3, note.quarter_down:L3, custos:L4",
             "image_id": 2950,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMcc\nMdd\nsee-\nsdd\nLr_4\nMr_3\nMg\\\nMe-\nMa-\nmg\nmf\nme-\nmd\nMc\nMcc\nMcc\nMbX#\nMdd\nMdd\ns.g\nMf\nse-\nsr_2\nMr_3\nM.g\\\nmg\\\nmg\\\nmg\\\n*custosb\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMcc\nMdd\nsee-\nsdd\nLr_4\nMr_3\nMg\\\nMe-\nMa-\nmg\nmf\nme-\nmd\nMc\nMcc\nMcc\nMbX#\nMdd\nMdd\ns:g\nMf\nse-\nsr_2\nMr_3\nM:g\\\nmg\\\nmg\\\nmg\\\n*custosb\n"
         },
         {
             "image_name": "112v.jpg",
@@ -838,7 +838,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:S3, note.whole:L4, accidental.flat:S3, note.half_down:S3, note.half_up:L3, note.half_up:L2, note.half_up:S2, note.half_up:L3, accidental.flat:S3, note.half_down:S3, note.half_down:L4, note.half_up:L2, accidental.flat:S3, note.half_down:S3, note.half_down:L3, note.whole:L4, note.half_down:S5, note.half_down:L5, note.whole:S4, note.half_down:L4, note.whole:S3, rest.whole:L3, note.half_up:L3, note.whole:L5, note.half_down:L5, note.quarter_down:L5, dot:S5, note.eighth_down:L5, note.half_down:L5, rest.whole:L3, note.half_up:S2, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:S4, custos:S4",
             "image_id": 2950,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMa\nsb-\nMa-\nMg\nMe-\nMf\nMg\nMa-\nMb-\nMe-\nMa-\nMg\\\nsb-\nMee-\nMdd\nscc\nMb-\nsa\nsr_3\nMg\nsdd\nMdd\nm.dd\nUdd\nMdd\nsr_3\nMf\nM.cc\nmcc\nMcc\n*custoscc\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMa\nsb-\nMa-\nMg\nMe-\nMf\nMg\nMa-\nMb-\nMe-\nMa-\nMg\\\nsb-\nMee-\nMdd\nscc\nMb-\nsa\nsr_3\nMg\nsdd\nMdd\nm:dd\nUdd\nMdd\nsr_3\nMf\nM:cc\nmcc\nMcc\n*custoscc\n"
         },
         {
             "image_name": "112v.jpg",
@@ -853,7 +853,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:S4, note.half_down:S4, note.half_down:S4, note.half_down:L5, note.half_down:L4, note.half_down:S5, dot:S5, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S4, accidental.flat:S3, note.half_down:S3, dot:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:L2, note.half_up:S2, note.half_down:S4, note.whole:L4, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.half_down:L5, note.whole:S4, note.breve:L4, verticalLine:L1, verticalLine:L1",
             "image_id": 2950,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMcc\nMcc\nMcc\nMdd\nMb-\nM.ee-\nmdd\nmcc\nmb-\nMcc\nM.a-\nmg\nmf\nme-\nMf\nMcc\nsb-\nMa\nMb-\nMcc\nMdd\nscc\nSb-\n==\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMcc\nMcc\nMcc\nMdd\nMb-\nM:ee-\nmdd\nmcc\nmb-\nMcc\nM:a-\nmg\nmf\nme-\nMf\nMcc\nsb-\nMa\nMb-\nMcc\nMdd\nscc\nSb-\n==\n"
         },
         {
             "image_name": "112v.jpg",
@@ -883,7 +883,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.quarter_down:S4, note.quarter_down:L4, accidental.sharp:S3, note.half_down:S3, note.half_up:S2, dot:S2, note.quarter_down:L3, accidental.sharp:S3, note.half_down:S3, note.whole:L4, accidental.sharp:S3, note.whole:S3, rest.half:L4, note.half_down:L4, accidental.sharp:S3, note.half_down:S3, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, accidental.sharp:S3, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, note.half_up:L2, note.half_up:S2, note.half_up:S2, accidental.flat:L3, note.half_up:L3, note.half_up:L2, note.whole:S2, rest.whole:L3, note.whole:S4, dot:S4, note.half_down:L4, accidental.sharp:S3, note.half_down:S3, note.half_down:L4, note.whole:S4, rest.whole:L3, custos:S2",
             "image_id": 2950,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nmd\nmc\nMBX#\nM.G\nmA\\\nMBX#\nsc\nsBX#\nMr_4\nMc\nMBX#\nMe-\nmd\nmc\nmBX#\nmA\\\nMG\nMF\nMG\nMG\nMA-\nMF\nsG\nsr_3\ns.d\nMc\nMBX#\nMc\nsd\nsr_3\n*custosG\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nmd\nmc\nMBX#\nM:G\nmA\\\nMBX#\nsc\nsBX#\nMr_4\nMc\nMBX#\nMe-\nmd\nmc\nmBX#\nmA\\\nMG\nMF\nMG\nMG\nMA-\nMF\nsG\nsr_3\ns:d\nMc\nMBX#\nMc\nsd\nsr_3\n*custosG\n"
         },
         {
             "image_name": "112v.jpg",
@@ -898,7 +898,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, rest.half:L2, note.whole:S2, note.half_up:S2, note.half_down:L5, note.half_down:L5, note.half_down:S4, note.half_down:S4, note.whole:L4, note.half_down:S3, note.half_down:S4, note.whole:L5, note.whole:L4, rest.half:L4, note.half_down:S4, note.half_down:S3, note.quarter_down:S3, note.quarter_down:S3, note.half_down:L4, dot:S4, note.quarter_down:S3, accidental.flat:L3, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L2, rest.half:L3, note.whole:S3, note.half_up:S2, note.half_down:L4, note.half_up:S2, note.half_down:L3, note.whole:S3, note.quarter_down:L4, note.quarter_down:S3, note.whole:L3, rest.half:L2, note.whole:L2, note.half_up:L2, note.half_up:L3, note.half_up:L2, custos:S2",
             "image_id": 2950,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMr_2\nsG\nMG\nMe-\nMe-\nMd\nMd\nsc\nMB-\nMd\nse-\nsc\nMr_4\nMd\nMB-\nmB-\nmB-\nM.c\nmB-\nmA-\nmG\nMF\nMr_3\nsB-\nMG\nMc\nMG\nMA\\\nsB-\nmc\nmB-\nsA\nMr_2\nsF\nMF\nMA\nMF\n*custosG\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMr_2\nsG\nMG\nMe-\nMe-\nMd\nMd\nsc\nMB-\nMd\nse-\nsc\nMr_4\nMd\nMB-\nmB-\nmB-\nM:c\nmB-\nmA-\nmG\nMF\nMr_3\nsB-\nMG\nMc\nMG\nMA\\\nsB-\nmc\nmB-\nsA\nMr_2\nsF\nMF\nMA\nMF\n*custosG\n"
         },
         {
             "image_name": "112v.jpg",
@@ -913,7 +913,7 @@
             "agnostic": "clef.C:L4, accidental.flat:S3, accidental.flat:L5, note.half_up:S2, note.half_up:L3, note.half_down:S3, note.half_down:L4, note.whole:S3, rest.breve:L3, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.whole:L5, note.half_down:S4, note.half_down:L4, note.half_down:S5, note.whole:S3, rest.half:L3, note.whole:S3, note.half_down:L5, note.whole:S4, note.whole:S4, note.half_down:L3, note.whole:S4, note.half_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.half_down:L4, dot:S4, note.quarter_down:L4, accidental.sharp:S3, note.half_down:S3, note.half_up:S2, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_up:L2, custos:S2",
             "image_id": 2950,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMG\nMA\nMB-\nMc\nsB-\nSr_3\nMB-\nMc\nMd\nse-\nMd\nMc\nMf\nsB-\nMr_3\nsB-\nMe-\nsd\nsd\nMA\\\nsd\nMG\nmA\\\nmB-\nM.c\nmc\nMBX#\nMG\nM.c\nmc\nMF\n*custosG\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMG\nMA\nMB-\nMc\nsB-\nSr_3\nMB-\nMc\nMd\nse-\nMd\nMc\nMf\nsB-\nMr_3\nsB-\nMe-\nsd\nsd\nMA\\\nsd\nMG\nmA\\\nmB-\nM:c\nmc\nMBX#\nMG\nM:c\nmc\nMF\n*custosG\n"
         },
         {
             "image_name": "112v.jpg",
@@ -928,7 +928,7 @@
             "agnostic": "clef.C:L4, accidental.flat:S3, accidental.flat:L5, note.quarter_up:S2, note.quarter_up:L3, note.whole:S3, note.half_up:L3, note.half_up:L2, note.half_down:S3, dot:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:L2, note.half_up:S2, note.half_down:L5, dot:S5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L4, dot:S4, note.quarter_down:S3, accidental.flat:L3, note.quarter_up:L3, note.quarter_up:S2, note.whole:L3, note.half_up:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.half_down:L3, note.whole:S3, note.half_down:L3, note.breve:S3, verticalLine:L1, verticalLine:L1",
             "image_id": 2950,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:112v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nmG\nmA\nsB-\nMA\nMF\nM.B-\nmA\nmG\nmF\nMG\nM.e-\nmd\nmc\nmB-\nM.c\nmB-\nmA-\nmG\nsA\nMG\nM.F\nmG\nMA\\\nsB-\nMA\\\nSB-\n==\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nmG\nmA\nsB-\nMA\nMF\nM:B-\nmA\nmG\nmF\nMG\nM:e-\nmd\nmc\nmB-\nM:c\nmB-\nmA-\nmG\nsA\nMG\nM:F\nmG\nMA\\\nsB-\nMA\\\nSB-\n==\n"
         },
         {
             "image_name": "113r.jpg",
@@ -943,7 +943,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, metersign.Ct:L4, note.whole:S4, note.whole:S3, note.half_down:S4, note.half_up:S2, note.half_up:L3, note.half_up:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:L4, note.half_down:L4, note.half_down:S3, note.whole:S4, accidental.sharp:L4, note.half_down:L4, note.whole:S4, rest.half:L4, note.whole:L5, note.half_down:L4, note.half_down:S4, note.half_down:L5, accidental.flat:S5, custos:S5",
             "image_id": 2951,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nsf\nsd\nMf\nMB-\nMc\nMc\nM.B-\nmc\nmd\nme-\nse-\nMe-\nMd\nsf\nMeX#\nsf\nMr_4\nsg\nMe-\nMf\nMg\n*custosa-\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nsf\nsd\nMf\nMB-\nMc\nMc\nM:B-\nmc\nmd\nme-\nse-\nMe-\nMd\nsf\nMeX#\nsf\nMr_4\nsg\nMe-\nMf\nMg\n*custosa-\n"
         },
         {
             "image_name": "113r.jpg",
@@ -958,7 +958,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, accidental.flat:S5, note.whole:S5, note.whole:L5, rest.breve:L3, note.whole:L5, note.whole:L4, note.half_down:L5, note.half_up:L3, note.half_down:S3, note.half_down:S3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.quarter_down:L4, note.quarter_down:S4, note.whole:L5, note.half_down:S4, note.half_down:L4, note.whole:L5, note.half_down:S4, note.whole:L5, rest.half:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:S1, note.half_up:S1, note.half_down:L4, note.half_down:L4, note.half_up:L3, note.half_up:S2, custos:L3",
             "image_id": 2951,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nsa-\nsg\nSr_3\nsg\nse-\nMg\nMc\nMd\nMd\nM.c\\\nmd\nme-\nmf\nsg\nMf\nMe-\nsg\nMf\nsg\nMr_4\nsf\nMe-\nMd\nsG\nMG\nMe-\nMe-\nMc\nMB-\n*custosc\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nsa-\nsg\nSr_3\nsg\nse-\nMg\nMc\nMd\nMd\nM:c\\\nmd\nme-\nmf\nsg\nMf\nMe-\nsg\nMf\nsg\nMr_4\nsf\nMe-\nMd\nsG\nMG\nMe-\nMe-\nMc\nMB-\n*custosc\n"
         },
         {
             "image_name": "113r.jpg",
@@ -988,7 +988,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, note.half_down:S3, note.half_up:S2, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.whole:L4, rest.whole:L3, rest.half:L2, note.half_up:S2, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.quarter_down:L5, dot:S5, note.eighth_down:L5, note.half_down:L5, note.half_down:L5, note.half_down:L5, accidental.sharp:S4, note.half_down:S4, note.whole:L5, accidental.sharp:S4, note.quarter_down:S4, accidental.sharp:L4, note.quarter_down:L4, accidental.sharp:S4, note.half_down:S4, note.half_down:S4, note.half_down:L6, note.half_down:L6, custos:S5",
             "image_id": 2951,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nMB-\nMc\\\nMd\nMe-\nMf\nse-\nsr_3\nMr_2\nMB-\nMc\\\nMd\nMe-\nMf\nm.g\nUg\nMg\nMg\nMg\nMf#\nsg\nmf#\nmeX#\nMf#\nMf#y\nMb-\nMb-\n*custosa\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nMB-\nMc\\\nMd\nMe-\nMf\nse-\nsr_3\nMr_2\nMB-\nMc\\\nMd\nMe-\nMf\nm:g\nUg\nMg\nMg\nMg\nMf#\nsg\nmf#\nmeX#\nMf#\nMf#y\nMb-\nMb-\n*custosa\n"
         },
         {
             "image_name": "113r.jpg",
@@ -1003,7 +1003,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.half_down:S5, dot:S5, note.quarter_down:S5, note.whole:L5, rest.half:L4, accidental.sharp:L4, note.half_down:L4, note.half_down:S5, note.quarter_down:S5, note.quarter_down:S5, note.half_down:L5, note.half_down:L5, note.half_down:S4, note.half_down:S4, rest.whole:L3, rest.half:L3, note.half_up:S2, note.half_down:L4, dot:S4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L3, accidental.flat:S5, note.half_down:S5, dot:S5, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.whole:S4, note.whole:L4, note.half_down:S3, note.breve:S4, note.whole:S4, verticalLine:L1, verticalLine:L1",
             "image_id": 2951,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nM.a\nma\nsg\nMr_4\nMeX#\nMa\nma\nma\nMg\nMg\nMf\nMf\nsr_3\nMr_3\nMB-\nM.e-\nmd\nmc\nmB-\nMc\nM.a-\nmg\nmf\nme-\nsf\nse-\nMd\nSf\nsf\n==\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nM:a\nma\nsg\nMr_4\nMeX#\nMa\nma\nma\nMg\nMg\nMf\nMf\nsr_3\nMr_3\nMB-\nM:e-\nmd\nmc\nmB-\nMc\nM:a-\nmg\nmf\nme-\nsf\nse-\nMd\nSf\nsf\n==\n"
         },
         {
             "image_name": "113r.jpg",
@@ -1033,7 +1033,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, note.half_down:S4, dot:S4, note.quarter_down:L4, note.half_down:S3, note.half_down:L3, note.whole:S2, note.whole:S4, rest.breve:L3, rest.half:L4, note.half_down:S4, note.half_down:S3, accidental.flat:L5, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, note.half_up:L3, note.half_down:S3, note.half_down:S3, accidental.flat:S1, note.whole:S1, note.whole:L1, note.whole:S4, dot:S4, note.half_up:S2, accidental.sharp:L2, note.whole:L2, rest.half:L2, note.whole:S2, note.half_up:S2, note.half_down:S3, note.half_down:S3, custos:S2",
             "image_id": 2951,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nM.G\nmF\nME-\nMD\\\nsC\nsG\nSr_3\nMr_4\nMG\nME-\nMA-\nmG\nmF\nmE-\nmD\\\nMC\nMD\nME-\nME-\nsAA-\nsGG\ns.G\nMC\nsBBX#\nMr_2\nsC\nMC\nME-\nME-\n*custosC\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nM:G\nmF\nME-\nMD\\\nsC\nsG\nSr_3\nMr_4\nMG\nME-\nMA-\nmG\nmF\nmE-\nmD\\\nMC\nMD\nME-\nME-\nsAA-\nsGG\ns:G\nMC\nsBBX#\nMr_2\nsC\nMC\nME-\nME-\n*custosC\n"
         },
         {
             "image_name": "113r.jpg",
@@ -1048,7 +1048,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.half_up:S2, note.half_up:S2, note.half_up:L3, note.half_up:L2, note.whole:L4, note.whole:L2, rest.half:L4, note.half_down:S4, accidental.flat:L5, note.whole:L5, note.whole:L4, rest.half:L4, note.half_down:S4, note.half_down:S3, note.quarter_down:S3, note.quarter_down:S3, note.half_down:L4, dot:S4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L2, rest.half:L4, note.whole:S4, note.half_down:S3, note.half_down:L4, note.half_down:L3, accidental.sharp:S3, note.whole:S3, note.whole:L4, rest.half:L2, note.whole:L2, note.half_up:S1, note.whole:S0, rest.half:L1, note.half_up:S0, note.half_up:L1, note.half_up:S1, custos:L2",
             "image_id": 2951,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nMC\nMC\nMD\nMBB-\nsF\nsBB-\nMr_4\nMG\nsA-\nsF\nMr_4\nMG\nME-\nmE-\nmE-\nM.F\nmE-\nmD\nmC\nMBB-\nMr_4\nsG\nME-\nMF\nMD\\\nsEX#\nsF\nMr_2\nsBB-\nMAA\nsFF\nMr_1\nMFF\nMGG\nMAA\n*custosBB\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nMC\nMC\nMD\nMBB-\nsF\nsBB-\nMr_4\nMG\nsA-\nsF\nMr_4\nMG\nME-\nmE-\nmE-\nM:F\nmE-\nmD\nmC\nMBB-\nMr_4\nsG\nME-\nMF\nMD\\\nsEX#\nsF\nMr_2\nsBB-\nMAA\nsFF\nMr_1\nMFF\nMGG\nMAA\n*custosBB\n"
         },
         {
             "image_name": "113r.jpg",
@@ -1063,7 +1063,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.half_up:L2, note.half_up:L2, rest.half:L2, note.half_up:L2, note.half_up:S2, note.half_up:L3, note.quarter_down:S3, dot:S3, note.eighth_down:S3, note.half_down:S3, rest.half:L3, note.half_down:S3, note.half_down:L4, note.half_down:S4, accidental.flat:L5, note.half_down:L5, note.half_down:L4, note.half_down:S3, note.half_down:L3, note.whole:S3, note.half_up:L2, note.half_up:S2, note.whole:L3, note.whole:L3, rest.half:L3, note.half_up:L3, note.half_down:S4, note.half_down:S4, note.half_down:S4, accidental.sharp:L4, note.half_down:L4, note.whole:S4, rest.half:L2, note.half_up:S2, note.half_down:L4, custos:L4",
             "image_id": 2951,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nMBB-\nMBB-\nMr_2\nMBB-\nMC\nMD\nm.E-\nUE-\nME-\nMr_3\nME-\nMF\nMG\nMA-\nMF\nME-\nMD\\\nsE-\nMBB-\nMC\nsD\nsD\nMr_3\nMD\nMG\nMG\nMG\nMF#\nsG\nMr_2\nMC\nMF\n*custosF\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nMBB-\nMBB-\nMr_2\nMBB-\nMC\nMD\nm:E-\nUE-\nME-\nMr_3\nME-\nMF\nMG\nMA-\nMF\nME-\nMD\\\nsE-\nMBB-\nMC\nsD\nsD\nMr_3\nMD\nMG\nMG\nMG\nMF#\nsG\nMr_2\nMC\nMF\n*custosF\n"
         },
         {
             "image_name": "113r.jpg",
@@ -1078,7 +1078,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.quarter_down:L4, note.quarter_down:L4, note.half_down:L4, accidental.sharp:S3, note.half_down:S3, note.half_down:L4, note.half_down:L4, rest.half:L2, note.half_up:L2, note.half_down:S3, dot:S3, note.quarter_down:L3, note.quarter_up:S2, note.quarter_up:L2, note.half_up:S2, accidental.flat:L5, note.half_down:L5, dot:S5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L4, dot:S4, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.half_up:L2, note.breve:S0, note.breve:L2, verticalLine:L1, verticalLine:L1",
             "image_id": 2951,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nmF\nmF\nMF\nMEX#\nMF\nMF\nMr_2\nMBB-\nM.E-\nmD\\\nmC\nmBB-\nMC\nM.A-\nmG\nmF\nmE-\nM.F\nmG\nmF\nmE-\nMD\\\nME-\nMF\nMBB-\nSFF\nSBB-\n==\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nmF\nmF\nMF\nMEX#\nMF\nMF\nMr_2\nMBB-\nM:E-\nmD\\\nmC\nmBB-\nMC\nM:A-\nmG\nmF\nmE-\nM:F\nmG\nmF\nmE-\nMD\\\nME-\nMF\nMBB-\nSFF\nSBB-\n==\n"
         },
         {
             "image_name": "113v.jpg",
@@ -1108,7 +1108,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.quarter_down:L6, note.quarter_down:S5, note.quarter_down:L5, note.quarter_down:S4, note.half_down:L4, rest.half:L4, rest.whole:L3, rest.half:L4, note.whole:L5, note.half_down:S4, note.half_down:S4, note.whole:L4, note.half_down:S3, note.whole:L4, rest.whole:L3, rest.half:L3, accidental.flat:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_down:L3, note.half_up:S2, accidental.flat:S3, note.half_down:S3, note.half_up:L3, note.half_up:L3, note.half_up:S2, dot:S2, note.quarter_up:S2, note.half_up:S2, note.whole:L4, note.half_down:S3, note.half_down:L4, custos:L3",
             "image_id": 2952,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nmff\nmee-\nmdd\nmcc\nMb-\nMr_4\nsr_3\nMr_4\nsdd\nMcc\nMcc\nsb-\nMa\nsb-\nsr_3\nMr_3\nM.a-\nma-y\nMg\\\nMf\nMa-\nMg\nMg\nM.f\nmf\nMf\nsb-\nMa\nMb-\n*custosg\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nmff\nmee-\nmdd\nmcc\nMb-\nMr_4\nsr_3\nMr_4\nsdd\nMcc\nMcc\nsb-\nMa\nsb-\nsr_3\nMr_3\nM:a-\nma-y\nMg\\\nMf\nMa-\nMg\nMg\nM:f\nmf\nMf\nsb-\nMa\nMb-\n*custosg\n"
         },
         {
             "image_name": "113v.jpg",
@@ -1123,7 +1123,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:L3, note.half_down:S3, note.half_up:S2, note.half_down:L3, note.half_down:S3, note.whole:L4, rest.breve:L3, note.whole:S2, note.half_down:L4, note.half_down:L3, note.whole:S3, note.whole:L4, rest.half:L4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L3, note.half_down:L4, note.half_down:S3, note.half_down:L5, note.half_down:S4, dot:S4, note.quarter_down:S4, note.whole:S4, rest.breve:L3, accidental.sharp:L4, note.half_down:L4, note.half_down:L5, custos:L3",
             "image_id": 2952,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMg\\\nMa\nMf\nMg\\\nMa\nsb-\nSr_3\nsf\nMb-\nMg\\\nsa\nsb-\nMr_4\nM.cc\nmcc\nmb-\nma\nMg\\\nMb-\nMa\nMdd\nM.cc\nmcc\nscc\nSr_3\nMbX#\nMdd\n*custosg\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMg\\\nMa\nMf\nMg\\\nMa\nsb-\nSr_3\nsf\nMb-\nMg\\\nsa\nsb-\nMr_4\nM:cc\nmcc\nmb-\nma\nMg\\\nMb-\nMa\nMdd\nM:cc\nmcc\nscc\nSr_3\nMbX#\nMdd\n*custosg\n"
         },
         {
             "image_name": "113v.jpg",
@@ -1138,7 +1138,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:L3, dot:S3, note.quarter_down:S3, accidental.sharp:L4, note.half_down:L4, note.half_down:S4, note.half_down:S4, accidental.flat:L4, note.half_down:L4, note.whole:S4, note.half_up:S2, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_up:S2, rest.half:L4, note.half_down:S5, dot:S5, note.quarter_down:S5, note.quarter_down:L5, note.quarter_down:L5, note.whole:S4, dot:S4, note.half_down:L4, note.whole:S3, note.whole:S1, rest.whole:L2, note.half_down:L3, note.quarter_down:S3, note.quarter_down:L4, note.half_down:S4, note.quarter_down:S4, note.quarter_down:S4, custos:S2",
             "image_id": 2952,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nM.g\\\nma\nMbX#\nMcc\nMcc\nMb-X\nscc\nMf\nM.b-\nmb-\nMf\nMr_4\nM.ee-\nmee-\nmdd\nmdd\ns.cc\nMb-\nsa\nsd\nsr_2\nMg\\\nma\nmb-\nMcc\nmcc\nmcc\n*custosf\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nM:g\\\nma\nMbX#\nMcc\nMcc\nMb-X\nscc\nMf\nM:b-\nmb-\nMf\nMr_4\nM:ee-\nmee-\nmdd\nmdd\ns:cc\nMb-\nsa\nsd\nsr_2\nMg\\\nma\nmb-\nMcc\nmcc\nmcc\n*custosf\n"
         },
         {
             "image_name": "113v.jpg",
@@ -1168,7 +1168,7 @@
             "agnostic": "clef.C:L4, accidental.flat:S3, accidental.flat:L5, metersign.Ct:L4, note.whole:S3, note.whole:S2, note.half_down:S3, note.half_up:L2, note.half_up:S2, note.half_up:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.half_down:S3, note.half_down:L3, note.whole:S3, note.quarter_down:L4, note.quarter_down:S3, note.whole:L3, rest.half:L4, note.half_down:L4, note.half_down:S4, note.half_down:S4, note.whole:S4, note.whole:L5, custos:S2",
             "image_id": 2952,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nsB-\nsG\nMB-\nMF\nMG\nMG\nM.F\nmG\nmA\\\nmB-\nsc\nMB-\nMA\\\nsB-\nmc\nmB-\nsA\nMr_4\nMc\nMd\nMd\nsd\nse-\n*custosG\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nsB-\nsG\nMB-\nMF\nMG\nMG\nM:F\nmG\nmA\\\nmB-\nsc\nMB-\nMA\\\nsB-\nmc\nmB-\nsA\nMr_4\nMc\nMd\nMd\nsd\nse-\n*custosG\n"
         },
         {
             "image_name": "113v.jpg",
@@ -1183,7 +1183,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, rest.half:L2, note.half_up:S2, note.whole:S0, note.half_up:L1, note.whole:S2, accidental.sharp:L2, note.half_up:L2, note.half_up:S2, note.quarter_down:L3, note.quarter_down:L3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.whole:L3, rest.whole:L2, rest.half:L2, note.whole:S2, accidental.sharp:L2, note.half_up:L2, note.half_up:S2, note.half_up:L3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.whole:L3, note.half_up:S2, note.half_up:S2, note.half_down:L3, note.half_down:S3, note.whole:L4, note.whole:L2, rest.whole:L3, rest.half:L4, note.half_down:S5, dot:S5, note.quarter_down:S5, note.half_down:L5, custos:S4",
             "image_id": 2952,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMr_2\nMG\nsC\nMD\nsG\nMF#\nMG\nmA\\\nmA\\\nM.B-\nmB-\nsA\nsr_2\nMr_2\nsG\nMF#\nMG\nMA\nM.B-\nmB-\nsA\nMG\nMG\nMA\\\nMB-\nsc\nsF\nsr_3\nMr_4\nM.f\nmf\nMe-\n*custosd\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMr_2\nMG\nsC\nMD\nsG\nMF#\nMG\nmA\\\nmA\\\nM:B-\nmB-\nsA\nsr_2\nMr_2\nsG\nMF#\nMG\nMA\nM:B-\nmB-\nsA\nMG\nMG\nMA\\\nMB-\nsc\nsF\nsr_3\nMr_4\nM:f\nmf\nMe-\n*custosd\n"
         },
         {
             "image_name": "113v.jpg",
@@ -1198,7 +1198,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_down:S4, note.half_down:S5, note.half_down:L5, note.half_down:S4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.whole:S3, rest.breve:L3, rest.half:L3, note.whole:S3, note.half_down:L4, note.half_down:S4, note.quarter_down:L5, note.quarter_down:S4, note.half_down:L4, note.half_down:S4, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, accidental.flat:L3, note.half_up:L3, dot:S3, note.quarter_up:L3, note.whole:S2, note.whole:L2, note.half_down:S3, note.half_up:S2, note.whole:L3, note.whole:S3, rest.half:L3, note.half_down:L4, dot:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, custos:S3",
             "image_id": 2952,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMd\nMf\nMe-\nMd\nM.c\nmc\nsB-\nSr_3\nMr_3\nsB-\nMc\nMd\nme-\nmd\nMc\nMd\nme-\nmd\nmc\nmB-\nM.A-\nmA\nsG\nsF\nMB-\nMG\nsA\nsB-\nMr_3\nM.c\nmc\nmB-\nmA\\\nMG\n*custosB\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMd\nMf\nMe-\nMd\nM:c\nmc\nsB-\nSr_3\nMr_3\nsB-\nMc\nMd\nme-\nmd\nMc\nMd\nme-\nmd\nmc\nmB-\nM:A-\nmA\nsG\nsF\nMB-\nMG\nsA\nsB-\nMr_3\nM:c\nmc\nmB-\nmA\\\nMG\n*custosB\n"
         },
         {
             "image_name": "113v.jpg",
@@ -1213,7 +1213,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_down:S3, note.whole:L3, accidental.sharp:S3, note.half_down:S3, note.half_down:S4, note.half_up:S2, dot:S2, note.quarter_up:L3, accidental.sharp:S3, note.half_down:S3, note.half_down:S3, note.whole:L4, note.half_down:S4, note.whole:L5, note.half_down:S4, note.whole:L4, note.whole:S3, rest.half:L4, note.half_down:S4, note.half_down:L4, note.half_down:S3, note.half_down:L3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, accidental.sharp:L2, note.half_up:L2, note.half_up:S2, note.half_up:S2, accidental.sharp:L2, note.half_up:L2, note.whole:S2, note.half_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.half_down:L4, note.quarter_down:L4, note.quarter_down:L4, custos:L2",
             "image_id": 2952,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:113v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMB-\nsA\nMBX#\nMd\nM.G\nmA\nMBX#\nMBny\nsc\nMd\nse-\nMd\nsc\nsB-\nMr_4\nMd\nMc\nMB-\nMA\\\nM.B-\nmB-\nmA\nmG\nMF#\nMG\nMG\nMF#\nsG\nMG\nmA\\\nmB-\nMc\nmc\nmc\n*custosF\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMB-\nsA\nMBX#\nMd\nM:G\nmA\nMBX#\nMBny\nsc\nMd\nse-\nMd\nsc\nsB-\nMr_4\nMd\nMc\nMB-\nMA\\\nM:B-\nmB-\nmA\nmG\nMF#\nMG\nMG\nMF#\nsG\nMG\nmA\\\nmB-\nMc\nmc\nmc\n*custosF\n"
         },
         {
             "image_name": "113v.jpg",
@@ -1258,7 +1258,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.half_down:S3, note.quarter_down:L4, note.quarter_down:L4, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, rest.half:L2, rest.whole:L3, rest.half:L3, note.whole:S3, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, note.half_up:L3, note.whole:S3, note.whole:L4, note.half_down:S3, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:L5, accidental.flat:S5, note.half_down:S5, note.half_down:S4, note.half_up:S2, note.half_up:S2, note.half_up:S2, dot:S2, note.quarter_up:S2, note.half_up:S2, note.whole:S2, note.half_up:L2, custos:S2",
             "image_id": 2953,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nme-\nme-\nmf\nme-\nmd\nmc\\\nMB-\nMr_2\nsr_3\nMr_3\nsd\nMc\\\nMd\nMe-\nmf\nme-\nmd\nmc\\\nMB-\nMc\nsd\nse-\nMd\nM.f\nmf\nMg\nMa-\nMf\nMB-\nMB-\nM.B-\nmB-\nMB-\nsB-\nMA\n*custosB\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nme-\nme-\nmf\nme-\nmd\nmc\\\nMB-\nMr_2\nsr_3\nMr_3\nsd\nMc\\\nMd\nMe-\nmf\nme-\nmd\nmc\\\nMB-\nMc\nsd\nse-\nMd\nM:f\nmf\nMg\nMa-\nMf\nMB-\nMB-\nM:B-\nmB-\nMB-\nsB-\nMA\n*custosB\n"
         },
         {
             "image_name": "114r.jpg",
@@ -1273,7 +1273,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.half_up:S2, note.half_down:S3, note.half_down:L4, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.whole:S3, note.half_down:L4, note.half_down:S4, note.quarter_down:L5, note.quarter_down:S4, accidental.flat:S5, note.half_down:L4, note.half_down:S5, note.quarter_down:L5, note.quarter_down:S4, note.whole:L4, note.half_down:S3, note.whole:L4, rest.breve:L3, note.whole:L3, note.half_down:S4, note.half_down:S3, accidental.sharp:L4, note.whole:L4, note.whole:S4, rest.half:L5, note.half_down:L5, dot:S5, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S3, note.half_down:S4, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L3, custos:S3",
             "image_id": 2953,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMB-\nMd\nMe-\nMc\\\nMd\nMe-\nMf\nsd\nMe-\nMf\nmg\nmf\nMe-\nMa-\nmg\nmf\nse-\nMd\nse-\nSr_3\nsc\nMf\nMd\nseX#\nsf\nMr_5\nM.g\nmg\nmf\nme-\nMd\nMf\nMe-\nmd\nmc\\\n*custosd\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMB-\nMd\nMe-\nMc\\\nMd\nMe-\nMf\nsd\nMe-\nMf\nmg\nmf\nMe-\nMa-\nmg\nmf\nse-\nMd\nse-\nSr_3\nsc\nMf\nMd\nseX#\nsf\nMr_5\nM:g\nmg\nmf\nme-\nMd\nMf\nMe-\nmd\nmc\\\n*custosd\n"
         },
         {
             "image_name": "114r.jpg",
@@ -1288,7 +1288,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.whole:S3, note.half_down:L4, note.half_down:L4, note.half_down:S4, note.quarter_down:L5, note.quarter_down:L5, note.half_down:S4, note.half_down:S4, note.whole:L4, note.half_down:S3, note.half_up:S2, dot:S2, note.quarter_down:L3, note.half_down:S3, rest.whole:L3, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:L4, note.half_down:L4, note.half_down:S3, note.half_down:S3, note.half_down:L3, note.quarter_down:S3, note.quarter_down:L3, accidental.sharp:S2, note.whole:S2, note.half_down:L5, note.half_down:L5, note.quarter_down:L4, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.quarter_down:S3, note.quarter_down:L3, note.quarter_down:S2, custos:L2",
             "image_id": 2953,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nsd\nMe-\nMe-\nMf\nmg\nmg\nMf\nMf\nse-\nMd\nM.B-\nmc\\\nMd\nsr_3\nM.f\nmf\nMe-\nMe-\nMd\nMd\nMc\\\nmd\nmc\\\nsBX#\nMg\nMg\nme-\nmf\nme-\nmd\nmc\\\nmd\nmc\\\nmB-\\\n*custosA\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nsd\nMe-\nMe-\nMf\nmg\nmg\nMf\nMf\nse-\nMd\nM:B-\nmc\\\nMd\nsr_3\nM:f\nmf\nMe-\nMe-\nMd\nMd\nMc\\\nmd\nmc\\\nsBX#\nMg\nMg\nme-\nmf\nme-\nmd\nmc\\\nmd\nmc\\\nmB-\\\n*custosA\n"
         },
         {
             "image_name": "114r.jpg",
@@ -1333,7 +1333,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, note.whole:S1, note.whole:L1, rest.breve:L2, rest.half:L3, note.whole:S4, accidental.sharp:L4, note.half_down:L4, note.half_down:S4, note.half_down:L5, note.half_down:S5, dot:S5, note.quarter_down:S5, note.whole:L5, rest.whole:L3, rest.half:L4, note.whole:S4, note.half_down:L4, note.half_down:L4, note.half_down:S3, note.whole:L3, note.whole:S2, note.half_up:L2, note.half_up:L3, dot:S3, note.quarter_up:L3, note.half_down:S3, note.half_down:L4, note.half_down:L3, note.half_down:S3, note.half_down:S3, note.whole:L2, note.whole:S3, custos:L4",
             "image_id": 2953,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nsAA\nsGG\nSr_2\nMr_3\nsG\nMF#\nMG\nMA\nM.B-\nmB-\nsA\nsr_3\nMr_4\nsG\nMF\nMF\nME-\nsD\nsC\nMBB-\nM.D\nmD\nME-\nMF\nMD\\\nME-\nME-\nsBB-\nsE-\n*custosF\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nsAA\nsGG\nSr_2\nMr_3\nsG\nMF#\nMG\nMA\nM:B-\nmB-\nsA\nsr_3\nMr_4\nsG\nMF\nMF\nME-\nsD\nsC\nMBB-\nM:D\nmD\nME-\nMF\nMD\\\nME-\nME-\nsBB-\nsE-\n*custosF\n"
         },
         {
             "image_name": "114r.jpg",
@@ -1348,7 +1348,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.half_down:L4, dot:S4, note.quarter_down:L4, note.whole:L2, rest.longa2:L3, rest.half:L3, note.whole:S3, note.half_down:L4, note.half_down:S4, accidental.flat:L5, note.quarter_down:L5, note.quarter_down:S4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.whole:S3, rest.longa2:L3, note.whole:S2, note.half_down:L4, note.half_down:L3, accidental.sharp:S3, note.whole:S3, note.whole:L4, rest.half:L4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L3, note.half_down:L4, note.half_down:S3, note.quarter_down:S3, note.quarter_down:S3, note.half_up:L3, custos:S2",
             "image_id": 2953,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nM.F\nmF\nsBB-\nLr_3\nMr_3\nsE-\nMF\nMG\nmA-\nmG\nM.F\nmF\nsE-\nLr_3\nsC\nMF\nMD\\\nsEX#\nsF\nMr_4\nM.G\nmG\nmF\nmE-\nMD\\\nMF\nME-\nmE-\nmE-\nMD\n*custosC\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nM:F\nmF\nsBB-\nLr_3\nMr_3\nsE-\nMF\nMG\nmA-\nmG\nM:F\nmF\nsE-\nLr_3\nsC\nMF\nMD\\\nsEX#\nsF\nMr_4\nM:G\nmG\nmF\nmE-\nMD\\\nMF\nME-\nmE-\nmE-\nMD\n*custosC\n"
         },
         {
             "image_name": "114r.jpg",
@@ -1408,7 +1408,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, rest.whole:L2, rest.half:L3, note.quarter_down:L4, note.quarter_down:L4, accidental.flat:S3, note.half_down:S3, note.half_down:S3, note.half_down:L3, dot:S3, note.quarter_down:L3, note.whole:S2, rest.whole:L3, rest.half:L4, note.half_down:S4, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.whole:L5, note.half_down:S4, accidental.sharp:L4, note.half_down:L4, note.half_down:S4, note.half_down:L5, note.half_down:S4, note.half_down:S4, note.half_down:L4, note.whole:L3, note.whole:S2, note.breve:S2, verticalLine:L1, verticalLine:L1",
             "image_id": 2954,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nsr_2\nMr_3\nmb-\nmb-\nMa-\nMa-y\nM.g\\\nmg\\\nsf\nsr_3\nMr_4\nMcc\nMa\nMb-\nMcc\nsdd\nMcc\nMbX#\nMcc\nMdd\nMcc\nMcc\nMb-\nsg\nsf\nSf\n==\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nsr_2\nMr_3\nmb-\nmb-\nMa-\nMa-y\nM:g\\\nmg\\\nsf\nsr_3\nMr_4\nMcc\nMa\nMb-\nMcc\nsdd\nMcc\nMbX#\nMcc\nMdd\nMcc\nMcc\nMb-\nsg\nsf\nSf\n==\n"
         },
         {
             "image_name": "114v.jpg",
@@ -1423,7 +1423,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, metersign.Ct:L3, note.whole:L4, note.whole:L3, note.half_down:L4, note.half_up:S2, note.half_up:L3, note.half_up:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L5, note.whole:S5, note.whole:L5, rest.whole:L3, rest.half:L4, note.half_down:L5, note.half_down:S5, dot:S5, note.quarter_down:S5, custos:L5",
             "image_id": 2954,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nsg\nMb-\nMf\nMg\nMg\nM.f\nmg\nma\nmb-\nscc\nMdd\nsee-\nsdd\nsr_3\nMr_4\nMdd\nM.ee-\nmee-\n*custosdd\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nsg\nMb-\nMf\nMg\nMg\nM:f\nmg\nma\nmb-\nscc\nMdd\nsee-\nsdd\nsr_3\nMr_4\nMdd\nM:ee-\nmee-\n*custosdd\n"
         },
         {
             "image_name": "114v.jpg",
@@ -1498,7 +1498,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, metersign.Ct:L4, rest.half:L3, note.whole:S3, note.half_down:L5, note.half_down:S4, note.half_down:S4, rest.half:L3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.half_down:L3, note.whole:S3, note.half_down:L3, note.half_down:S3, note.half_down:S4, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:L5, note.half_down:S4, note.half_down:L4, note.half_down:L4, custos:L4",
             "image_id": 2954,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nMr_3\nsB-\nMe-\nMd\nMd\nMr_3\nM.B-\nmB-\nmA\nmG\nM.F\nmG\nMA\\\nsB-\nMA\\\nMB-\nMd\nM.e-\nme-\nMe-\nMd\nMc\nMc\n*custosc\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nMr_3\nsB-\nMe-\nMd\nMd\nMr_3\nM:B-\nmB-\nmA\nmG\nM:F\nmG\nMA\\\nsB-\nMA\\\nMB-\nMd\nM:e-\nme-\nMe-\nMd\nMc\nMc\n*custosc\n"
         },
         {
             "image_name": "114v.jpg",
@@ -1513,7 +1513,7 @@
             "agnostic": "clef.C:L4, accidental.flat:S3, accidental.flat:L5, rest.whole:L3, rest.half:L3, note.whole:L4, note.half_down:S3, rest.half:L3, note.whole:L3, note.half_up:S2, note.half_up:L3, note.half_up:L1, note.whole:S2, dot:S2, note.half_up:S2, accidental.sharp:L2, note.whole:L2, rest.whole:L3, rest.half:L3, note.half_down:L4, note.half_down:L4, note.half_down:S3, note.half_down:S3, note.half_down:L3, rest.whole:L3, rest.half:L3, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_down:S3, note.half_down:S3, note.half_down:L3, rest.half:L4, note.half_down:S4, note.half_down:S3, note.half_down:S4, custos:S3",
             "image_id": 2954,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:114v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nsr_3\nMr_3\nsc\nMB-\nMr_3\nsA\nMG\nMA\nMD\ns.G\nMG\nsF#\nsr_3\nMr_3\nMc\nMc\nMB-\nMB-\nMA\\\nsr_3\nMr_3\nM.c\nmc\nMB-\nMB-\nMA\\\nMr_4\nMd\nMB-\nMd\n*custosB\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nsr_3\nMr_3\nsc\nMB-\nMr_3\nsA\nMG\nMA\nMD\ns:G\nMG\nsF#\nsr_3\nMr_3\nMc\nMc\nMB-\nMB-\nMA\\\nsr_3\nMr_3\nM:c\nmc\nMB-\nMB-\nMA\\\nMr_4\nMd\nMB-\nMd\n*custosB\n"
         },
         {
             "image_name": "114v.jpg",
@@ -1543,7 +1543,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, metersign.Ct:L3, rest.half:L4, note.half_down:S4, note.half_down:L5, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, note.half_down:L4, note.half_down:S3, note.half_down:L3, note.half_up:S2, note.half_up:S2, note.half_down:S4, dot:S4, note.quarter_down:L4, note.whole:S3, note.half_down:L4, note.half_down:S4, note.half_up:S2, note.half_down:L5, note.half_down:S4, note.quarter_down:S4, note.quarter_down:S4, custos:L4",
             "image_id": 2955,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nMr_4\nMf\nMg\nMg\nmf\nme-\nmd\nmc\\\nMB-\nMe-\nMd\nMc\\\nMB-\nMB-\nM.f\nme-\nsd\nMe-\nMf\nMB-\nMg\nMf\nmf\nmf\n*custose\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nMr_4\nMf\nMg\nMg\nmf\nme-\nmd\nmc\\\nMB-\nMe-\nMd\nMc\\\nMB-\nMB-\nM:f\nme-\nsd\nMe-\nMf\nMB-\nMg\nMf\nmf\nmf\n*custose\n"
         },
         {
             "image_name": "115r.jpg",
@@ -1573,7 +1573,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, metersign.Ct:L3, rest.breve:L2, note.whole:S2, note.whole:S1, note.half_up:S2, note.half_up:L1, rest.half:L2, note.half_up:L2, dot:S2, note.quarter_up:L2, note.quarter_up:S1, note.quarter_up:L1, note.half_up:S1, note.half_up:L3, note.half_up:L1, note.half_down:S4, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:L5, note.half_down:S4, note.half_down:L4, note.half_down:L4, rest.half:L4, note.whole:S4, note.half_down:L4, custos:S3",
             "image_id": 2955,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nSr_2\nsB-\nsG\nMB-\nMF\nMr_2\nM.A\nmA\nmG\nmF\nMG\nMc\nMF\nMf\nM.g\nmg\nMg\nMf\nMe-\nMe-\nMr_4\nsf\nMe-\n*custosd\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nSr_2\nsB-\nsG\nMB-\nMF\nMr_2\nM:A\nmA\nmG\nmF\nMG\nMc\nMF\nMf\nM:g\nmg\nMg\nMf\nMe-\nMe-\nMr_4\nsf\nMe-\n*custosd\n"
         },
         {
             "image_name": "115r.jpg",
@@ -1588,7 +1588,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, rest.half:L3, note.whole:S3, note.half_up:L3, note.whole:S2, note.whole:L2, note.half_up:S2, note.half_up:L3, dot:S3, note.quarter_up:S2, note.quarter_up:L2, note.quarter_up:S1, note.whole:L2, rest.half:L3, note.half_down:S3, note.half_down:L4, note.half_down:L4, note.whole:S3, note.whole:S4, note.whole:S3, note.half_down:L4, note.half_down:L4, note.whole:S3, note.half_down:S4, note.half_down:S4, note.half_down:S3, note.half_down:S4, rest.half:L4, note.half_down:S4, custos:L4",
             "image_id": 2955,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMr_3\nsd\nMc\nsB-\nsA\nMB-\nM.c\nmB-\nmA\nmG\nsA\nMr_3\nMd\nMe-\nMe-\nsd\nsf\nsd\nMe-\nMe-\nsd\nMf\nMf\nMd\nMf\nMr_4\nMf\n*custose\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMr_3\nsd\nMc\nsB-\nsA\nMB-\nM:c\nmB-\nmA\nmG\nsA\nMr_3\nMd\nMe-\nMe-\nsd\nsf\nsd\nMe-\nMe-\nsd\nMf\nMf\nMd\nMf\nMr_4\nMf\n*custose\n"
         },
         {
             "image_name": "115r.jpg",
@@ -1648,7 +1648,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, metersign.Ct:L4, rest.breve:L2, rest.half:L2, note.whole:L2, note.half_down:S3, note.half_down:L3, note.half_down:L3, rest.half:L3, note.half_down:L4, dot:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.whole:S2, note.whole:L2, rest.whole:L2, rest.half:L2, note.half_up:L2, note.half_up:S2, dot:S2, note.quarter_up:S2, note.half_up:S2, note.half_up:L2, note.half_up:S1, note.half_up:L1, custos:L2",
             "image_id": 2955,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nSr_2\nMr_2\nsBB-\nME-\nMD\\\nMD\\\nMr_3\nM.F\nmF\nmE-\nmD\\\nsC\nsBB-\nsr_2\nMr_2\nMBB-\nM.C\nmC\nMC\nMBB-\nMAA\nMGG\n*custosBB\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nSr_2\nMr_2\nsBB-\nME-\nMD\\\nMD\\\nMr_3\nM:F\nmF\nmE-\nmD\\\nsC\nsBB-\nsr_2\nMr_2\nMBB-\nM:C\nmC\nMC\nMBB-\nMAA\nMGG\n*custosBB\n"
         },
         {
             "image_name": "115r.jpg",
@@ -1663,7 +1663,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.whole:L2, accidental.sharp:S0, note.whole:S0, rest.half:L3, note.whole:S4, note.half_down:L4, note.whole:S3, note.whole:S3, note.whole:L3, rest.half:L4, note.half_down:S5, note.half_down:S5, note.half_down:L5, note.whole:S5, note.whole:L4, rest.half:L4, note.half_down:S5, dot:S5, note.quarter_down:S5, note.half_down:L5, note.whole:S5, note.whole:L4, rest.half:L4, note.half_down:S5, note.half_down:S4, note.half_down:S5, rest.half:L4, note.half_down:S5, accidental.flat:L5, custos:L5",
             "image_id": 2955,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nsBB-\nsFF#\nMr_3\nsG\nMF\nsE-\nsE-\nsD\nMr_4\nMB-\nMB-\nMA\nsB-\nsF\nMr_4\nM.B-\nmB-\nMA\nsB-\nsF\nMr_4\nMB-\nMG\nMB-\nMr_4\nMB-\n*custosA-\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nsBB-\nsFF#\nMr_3\nsG\nMF\nsE-\nsE-\nsD\nMr_4\nMB-\nMB-\nMA\nsB-\nsF\nMr_4\nM:B-\nmB-\nMA\nsB-\nsF\nMr_4\nMB-\nMG\nMB-\nMr_4\nMB-\n*custosA-\n"
         },
         {
             "image_name": "115r.jpg",
@@ -1693,7 +1693,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.whole:L3, rest.longa2:L3, note.half_down:L4, note.half_down:L4, note.half_down:S4, note.half_down:L4, accidental.flat:S3, note.half_down:S3, note.half_down:L3, note.whole:S2, note.whole:L2, note.whole:L2, dot:S2, note.half_up:L2, note.whole:S1, rest.breve:L2, rest.half:L3, note.half_down:L3, note.half_up:L1, accidental.flat:S3, note.half_down:S3, custos:L3",
             "image_id": 2956,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nsg\nLr_3\nMb-\nMb-\nMcc\nMb-\nMa-\nMg\\\nsf\nse-\ns.e-\nMe-\nsd\nSr_2\nMr_3\nMg\\\nMc\nMa-\n*custosg\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nsg\nLr_3\nMb-\nMb-\nMcc\nMb-\nMa-\nMg\\\nsf\nse-\ns:e-\nMe-\nsd\nSr_2\nMr_3\nMg\\\nMc\nMa-\n*custosg\n"
         },
         {
             "image_name": "115v.jpg",
@@ -1723,7 +1723,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, metersign.Ct:L3, rest.whole:L3, note.half_down:S4, note.half_down:S4, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:S4, note.whole:S4, note.half_up:L3, note.whole:L4, note.whole:S4, note.half_down:L4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.quarter_up:S2, note.quarter_up:S2, note.whole:S3, note.whole:L4, note.half_down:S3, note.whole:S3, accidental.sharp:L2, note.half_up:L2, custos:L3",
             "image_id": 2956,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsr_3\nMcc\nMcc\nM.dd\nmdd\nMcc\nscc\nMg\nsb-\nscc\nMb-\nM.b-\nmb-\nmf\nmf\nsa\nsb-\nMa\nsa\nMeX#\n*custosg\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsr_3\nMcc\nMcc\nM:dd\nmdd\nMcc\nscc\nMg\nsb-\nscc\nMb-\nM:b-\nmb-\nmf\nmf\nsa\nsb-\nMa\nsa\nMeX#\n*custosg\n"
         },
         {
             "image_name": "115v.jpg",
@@ -1738,7 +1738,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.whole:L3, note.whole:S3, note.half_up:L3, note.quarter_up:L3, note.quarter_up:L3, note.half_up:L3, note.quarter_up:S1, note.quarter_up:S1, note.whole:S2, note.whole:L3, note.whole:S2, rest.half:L2, note.whole:S2, accidental.sharp:L2, note.half_up:L2, note.half_up:L3, note.half_up:L3, rest.half:L2, note.half_up:S2, note.half_down:S3, dot:S3, note.quarter_down:S3, note.whole:L3, rest.half:L3, note.whole:L4, note.half_down:L4, custos:L5",
             "image_id": 2956,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nsg\nsa\nMg\nmg\nmg\nMg\nmd\nmd\nsf\nsg\nsf\nMr_2\nsf\nMeX#\nMg\nMg\nMr_2\nMf\nM.a\nma\nsg\nMr_3\nsb-\nMb-\n*custosdd\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nsg\nsa\nMg\nmg\nmg\nMg\nmd\nmd\nsf\nsg\nsf\nMr_2\nsf\nMeX#\nMg\nMg\nMr_2\nMf\nM:a\nma\nsg\nMr_3\nsb-\nMb-\n*custosdd\n"
         },
         {
             "image_name": "115v.jpg",
@@ -1753,7 +1753,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:L5, note.half_down:L5, note.half_down:S4, note.half_down:S4, rest.half:L4, note.half_down:S4, note.half_down:S4, note.half_down:S4, note.half_down:S5, note.half_down:S5, note.half_down:L5, note.half_down:L5, rest.half:L4, note.whole:L5, note.half_down:L5, note.half_down:L6, note.half_down:L6, note.whole:S5, rest.half:L4, note.half_down:L4, dot:S4, note.quarter_down:S4, note.quarter_down:L5, note.quarter_down:S5, custos:L5",
             "image_id": 2956,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMdd\nMdd\nMcc\nMcc\nMr_4\nMcc\nMcc\nMcc\nMee-\nMee-\nMdd\nMdd\nMr_4\nsdd\nMdd\nMff\nMff\nsee-\nMr_4\nM.b-\nmcc\nmdd\nmee-\n*custosdd\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMdd\nMdd\nMcc\nMcc\nMr_4\nMcc\nMcc\nMcc\nMee-\nMee-\nMdd\nMdd\nMr_4\nsdd\nMdd\nMff\nMff\nsee-\nMr_4\nM:b-\nmcc\nmdd\nmee-\n*custosdd\n"
         },
         {
             "image_name": "115v.jpg",
@@ -1768,7 +1768,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_down:L4, note.half_down:L4, note.half_down:S4, note.half_down:S4, accidental.sharp:L5, note.half_down:L5, note.half_down:L5, note.half_down:S5, dot:S5, note.quarter_down:S5, note.half_down:S4, rest.half:L4, note.half_down:L5, note.half_down:L5, note.half_down:L5, note.half_down:L5, note.half_down:S4, note.half_down:S4, note.whole:S3, custos:L4",
             "image_id": 2956,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nM.B-\nmB-\nMc\nMc\nMd\nMd\nMeX#\nMeny\nM.f\nmf\nMd\nMr_4\nMe-\nMe-\nMe-\nMe-\nMd\nMd\nsB-\n*custosc\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nM:B-\nmB-\nMc\nMc\nMd\nMd\nMeX#\nMeny\nM:f\nmf\nMd\nMr_4\nMe-\nMe-\nMe-\nMe-\nMd\nMd\nsB-\n*custosc\n"
         },
         {
             "image_name": "115v.jpg",
@@ -1783,7 +1783,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.whole:L4, note.whole:S2, note.whole:S2, rest.whole:L3, rest.half:L3, note.whole:L4, note.half_down:S3, accidental.flat:L3, note.half_up:L3, note.half_up:L2, note.half_up:S2, dot:S2, accidental.natural:L3, note.quarter_up:L3, note.half_down:S3, note.half_down:L5, note.half_down:S4, note.half_down:S4, note.whole:L4, note.whole:S3, note.breve:L3, verticalLine:L1, verticalLine:L1",
             "image_id": 2956,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nsc\nsG\nsG\nsr_3\nMr_3\nsc\nMB-\nMA-\nMF\nM.G\nmAnX\nMB-\nMe-\nMd\nMd\nsc\nsB-\nSA\n==\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nsc\nsG\nsG\nsr_3\nMr_3\nsc\nMB-\nMA-\nMF\nM:G\nmAnX\nMB-\nMe-\nMd\nMd\nsc\nsB-\nSA\n==\n"
         },
         {
             "image_name": "115v.jpg",
@@ -1798,7 +1798,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, metersign.Ct:L4, rest.whole:L3, rest.half:L4, note.whole:L4, note.half_down:S3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.whole:L4, rest.half:L3, note.whole:S3, note.half_up:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.whole:S3, rest.half:L3, note.half_up:L3, dot:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.whole:L3, custos:S2",
             "image_id": 2956,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nsr_3\nMr_4\nsc\nMB-\nM.A\\\nmB-\nsc\nMr_3\nsB-\nMA\nM.G\nmA\nsB-\nMr_3\nM.A\nmA\nmG\nmG\nM.F\nmG\nsA\n*custosG\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nsr_3\nMr_4\nsc\nMB-\nM:A\\\nmB-\nsc\nMr_3\nsB-\nMA\nM:G\nmA\nsB-\nMr_3\nM:A\nmA\nmG\nmG\nM:F\nmG\nsA\n*custosG\n"
         },
         {
             "image_name": "115v.jpg",
@@ -1813,7 +1813,7 @@
             "agnostic": "clef.C:L4, accidental.flat:S3, accidental.flat:L5, rest.half:L2, note.whole:S2, note.half_up:L2, note.half_up:S1, dot:S1, note.quarter_up:L2, note.whole:S2, rest.half:L2, note.quarter_up:L2, note.quarter_up:L2, note.half_up:L2, note.quarter_up:S1, note.quarter_up:S1, note.half_up:L1, dot:S1, accidental.natural:S1, note.quarter_up:S1, note.whole:L2, rest.whole:L2, note.half_up:S2, note.half_up:S2, note.whole:S3, note.half_up:L3, note.half_up:L3, note.half_down:L4, dot:S4, note.quarter_down:L4, note.whole:S3, note.half_down:S3, note.half_down:S3, custos:S3",
             "image_id": 2956,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:115v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMr_2\nsG\nMF\nM.E-\nmF\nsG\nMr_2\nmF\nmF\nMF\nmE-\nmE-\nM.D\nmE\nsF\nsr_2\nMG\nMG\nsB-\nMA\nMA\nM.c\nmc\nsB-\nMB-\nMB-\n*custosB\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMr_2\nsG\nMF\nM:E-\nmF\nsG\nMr_2\nmF\nmF\nMF\nmE-\nmE-\nM:D\nmE\nsF\nsr_2\nMG\nMG\nsB-\nMA\nMA\nM:c\nmc\nsB-\nMB-\nMB-\n*custosB\n"
         },
         {
             "image_name": "115v.jpg",
@@ -1843,7 +1843,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.half_down:L4, note.half_down:L4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_down:S4, note.half_down:S4, note.half_down:L5, note.half_down:L5, note.half_down:S5, note.half_down:S5, note.half_down:L6, dot:S6, accidental.flat:S5, note.quarter_down:S5, note.half_down:L5, rest.half:L4, accidental.flat:S5, note.half_down:S5, note.half_down:S5, note.half_down:S5, note.half_down:S5, note.half_down:L5, note.half_down:L5, note.half_up:S1, note.whole:L3, custos:L3",
             "image_id": 2957,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMe-\nMe-\nM.e-\nme-\nMf\nMf\nMg\nMg\nMa\nMa\nM.b-\nma-\nMg\nMr_4\nMa-\nMa-y\nMa-y\nMa-y\nMg\nMg\nMG\nsc\n*custosc\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMe-\nMe-\nM:e-\nme-\nMf\nMf\nMg\nMg\nMa\nMa\nM:b-\nma-\nMg\nMr_4\nMa-\nMa-y\nMa-y\nMa-y\nMg\nMg\nMG\nsc\n*custosc\n"
         },
         {
             "image_name": "116r.jpg",
@@ -1873,7 +1873,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, metersign.Ct:L3, note.half_down:S4, note.half_down:S4, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:S4, note.whole:S4, note.half_up:L3, note.whole:L4, note.whole:S4, note.half_down:L4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.quarter_up:S2, note.quarter_up:S2, note.whole:S3, note.whole:L4, note.half_down:S3, note.whole:S3, note.half_up:L2, custos:L3",
             "image_id": 2957,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nMf\nMf\nM.g\nmg\nMf\nsf\nMc\nse-\nsf\nMe-\nM.e-\nme-\nmB-\nmB-\nsd\nse-\nMd\nsd\nMA\n*custosc\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nMf\nMf\nM:g\nmg\nMf\nsf\nMc\nse-\nsf\nMe-\nM:e-\nme-\nmB-\nmB-\nsd\nse-\nMd\nsd\nMA\n*custosc\n"
         },
         {
             "image_name": "116r.jpg",
@@ -1888,7 +1888,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, lnote.rect_up_left:L3, lnote.rect:S3, note.half_up:L3, note.quarter_up:L3, note.quarter_up:L3, note.half_up:L3, note.quarter_up:S1, note.quarter_up:S1, lnote.rect_up_left:S2, lnote.rect:L3, note.whole:S2, rest.half:L2, note.whole:S2, note.half_up:L2, note.half_up:L3, note.half_up:L3, rest.half:L2, note.half_up:S2, note.half_down:S3, dot:S3, note.quarter_down:S3, note.whole:L3, rest.half:L4, note.whole:L4, note.half_down:L4, note.half_down:L5, note.half_down:L5, custos:S4",
             "image_id": 2957,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n[sc\nsd]\nMc\nmc\nmc\nMc\nmG\nmG\n[sB-\nsc]\nsB-\nMr_2\nsB-\nMA\nMc\nMc\nMr_2\nMB-\nM.d\nmd\nsc\nMr_4\nse-\nMe-\nMg\nMg\n*custosf\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n[sc\nsd]\nMc\nmc\nmc\nMc\nmG\nmG\n[sB-\nsc]\nsB-\nMr_2\nsB-\nMA\nMc\nMc\nMr_2\nMB-\nM:d\nmd\nsc\nMr_4\nse-\nMe-\nMg\nMg\n*custosf\n"
         },
         {
             "image_name": "116r.jpg",
@@ -1903,7 +1903,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, note.half_down:S4, note.half_down:S4, rest.half:L4, note.half_down:S4, note.half_down:S4, note.half_down:S4, accidental.flat:S5, note.half_down:S5, note.half_down:S5, note.half_down:L5, note.half_down:L5, rest.half:L4, note.whole:L5, note.half_down:L5, note.half_down:L6, note.half_down:L6, accidental.flat:S5, note.whole:S5, rest.half:L4, note.half_down:L4, dot:S4, note.quarter_down:S4, note.quarter_down:L5, accidental.flat:S5, note.quarter_down:S5, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, custos:S4",
             "image_id": 2957,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMf\nMf\nMr_4\nMf\nMf\nMf\nMa-\nMa-y\nMg\nMg\nMr_4\nsg\nMg\nMb-\nMb-\nsa-\nMr_4\nM.e-\nmf\nmg\nma-\nMg\nmf\nme-\n*custosf\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMf\nMf\nMr_4\nMf\nMf\nMf\nMa-\nMa-y\nMg\nMg\nMr_4\nsg\nMg\nMb-\nMb-\nsa-\nMr_4\nM:e-\nmf\nmg\nma-\nMg\nmf\nme-\n*custosf\n"
         },
         {
             "image_name": "116r.jpg",
@@ -1948,7 +1948,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, metersign.Ct:L4, rest.half:L4, note.whole:L4, note.half_down:S3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.whole:L4, rest.half:L3, note.whole:S3, note.half_up:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.whole:S3, rest.half:L3, note.half_up:L3, dot:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.whole:L3, custos:S2",
             "image_id": 2957,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nMr_4\nsF\nME-\nM.D\\\nmE-\nsF\nMr_3\nsE-\nMD\nM.C\nmD\nsE-\nMr_3\nM.D\nmD\nmC\nmC\nM.BB-\nmC\nsD\n*custosC\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nMr_4\nsF\nME-\nM:D\\\nmE-\nsF\nMr_3\nsE-\nMD\nM:C\nmD\nsE-\nMr_3\nM:D\nmD\nmC\nmC\nM:BB-\nmC\nsD\n*custosC\n"
         },
         {
             "image_name": "116r.jpg",
@@ -1963,7 +1963,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, rest.half:L2, note.whole:S2, note.half_up:L2, note.half_up:S1, dot:S1, note.quarter_up:L2, note.whole:S2, rest.half:L2, note.quarter_up:L2, note.quarter_up:L2, note.half_up:L2, note.quarter_up:S1, note.quarter_up:S1, note.half_up:L1, dot:S1, note.quarter_up:S1, note.whole:L2, rest.whole:L2, note.half_up:S2, note.half_up:S2, note.whole:S3, note.half_down:L3, note.half_down:L3, note.half_down:L4, dot:S4, note.quarter_down:L4, note.whole:S3, note.half_down:S3, custos:S3",
             "image_id": 2957,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nMr_2\nsC\nMBB-\nM.AA\nmBB-\nsC\nMr_2\nmBB-\nmBB-\nMBB-\nmAA\nmAA\nM.GG\nmAA\nsBB-\nsr_2\nMC\nMC\nsE-\nMD\\\nMD\\\nM.F\nmF\nsE-\nME-\n*custosE\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nMr_2\nsC\nMBB-\nM:AA\nmBB-\nsC\nMr_2\nmBB-\nmBB-\nMBB-\nmAA\nmAA\nM:GG\nmAA\nsBB-\nsr_2\nMC\nMC\nsE-\nMD\\\nMD\\\nM:F\nmF\nsE-\nME-\n*custosE\n"
         },
         {
             "image_name": "116r.jpg",
@@ -1993,7 +1993,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S4, dot:S4, note.quarter_down:L5, note.half_down:S5, note.quarter_down:L5, note.quarter_down:S4, note.whole:L4, rest.half:L3, note.half_down:S3, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.half_down:L5, note.half_down:L4, note.half_down:S3, note.half_down:L5, note.half_down:S4, note.half_down:S4, note.half_down:L4, note.half_down:L4, custos:S3",
             "image_id": 2958,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMdd\nmcc\nmb-\nM.cc\nmdd\nMee-\nmdd\nmcc\nsb-\nMr_3\nMa\nMg\\\nMa\nMb-\nMcc\nMdd\nMb-\nMa\nMdd\nMcc\nMcc\nMb-\nMb-\n*custosa\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMdd\nmcc\nmb-\nM:cc\nmdd\nMee-\nmdd\nmcc\nsb-\nMr_3\nMa\nMg\\\nMa\nMb-\nMcc\nMdd\nMb-\nMa\nMdd\nMcc\nMcc\nMb-\nMb-\n*custosa\n"
         },
         {
             "image_name": "116v.jpg",
@@ -2008,7 +2008,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:S3, note.half_down:S3, note.half_down:L3, note.half_down:S4, note.half_down:L4, note.half_down:L4, note.whole:S3, rest.half:L3, note.half_down:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.whole:L3, rest.half:L3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.quarter_down:L4, note.quarter_down:S4, note.half_down:L5, note.half_down:L5, rest.half:L3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.quarter_down:S3, note.quarter_down:S3, note.half_down:L3, note.half_down:L3, rest.whole:L3, custos:S4",
             "image_id": 2958,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMa\nMa\nMg\\\nMcc\nMb-\nMb-\nsa\nMr_3\nMa\nM.a\nma\nsg\nMr_3\nM.g\\\nma\nmb-\nmcc\nMdd\nMdd\nMr_3\nM.a\nma\nma\nma\nMg\\\nMg\\\nsr_3\n*custoscc\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMa\nMa\nMg\\\nMcc\nMb-\nMb-\nsa\nMr_3\nMa\nM:a\nma\nsg\nMr_3\nM:g\\\nma\nmb-\nmcc\nMdd\nMdd\nMr_3\nM:a\nma\nma\nma\nMg\\\nMg\\\nsr_3\n*custoscc\n"
         },
         {
             "image_name": "116v.jpg",
@@ -2038,7 +2038,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_down:L5, note.half_down:L4, note.whole:S4, rest.half:L4, note.half_down:S4, note.half_down:L5, note.half_down:L4, note.half_down:S4, note.half_down:S3, note.whole:L4, rest.half:L4, note.whole:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S3, dot:S3, note.quarter_down:L4, note.whole:S4, rest.whole:L3, note.half_down:L4, dot:S4, note.quarter_down:S4, note.half_down:L5, note.half_down:S3, dot:S3, note.quarter_down:L4, note.half_down:S4, rest.whole:L3, note.half_down:L3, note.whole:L4, custos:S4",
             "image_id": 2958,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMdd\nMb-\nscc\nMr_4\nMcc\nMdd\nMb-\nMcc\nMa\nsb-\nMr_4\nsdd\nmcc\nmb-\nM.a\nmb-\nscc\nsr_3\nM.b-\nmcc\nMdd\nM.a\nmb-\nMcc\nsr_3\nMg\\\nsb-\n*custoscc\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMdd\nMb-\nscc\nMr_4\nMcc\nMdd\nMb-\nMcc\nMa\nsb-\nMr_4\nsdd\nmcc\nmb-\nM:a\nmb-\nscc\nsr_3\nM:b-\nmcc\nMdd\nM:a\nmb-\nMcc\nsr_3\nMg\\\nsb-\n*custoscc\n"
         },
         {
             "image_name": "116v.jpg",
@@ -2083,7 +2083,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_down:L4, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.whole:S4, rest.half:L3, note.half_down:L3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.whole:L4, rest.half:L2, note.half_up:S2, dot:S2, note.quarter_up:S2, note.half_up:S2, note.half_down:S3, note.half_down:S3, rest.half:L3, note.half_down:L3, dot:S3, note.quarter_down:L3, note.quarter_down:L3, note.quarter_down:L3, note.half_down:L4, note.half_down:L4, rest.half:L3, note.whole:S3, note.half_down:L3, note.half_up:S2, note.half_down:L4, custos:S3",
             "image_id": 2958,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMc\nMA\\\nMB-\nMc\nsd\nMr_3\nMA\\\nM.A\\\nmB-\nsc\nMr_2\nM.G\nmG\nMG\nMB-\nMB-\nMr_3\nM.A\\\nmA\\\nmA\\\nmA\\\nMc\nMc\nMr_3\nsB-\nMA\\\nMG\nMc\n*custosB\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMc\nMA\\\nMB-\nMc\nsd\nMr_3\nMA\\\nM:A\\\nmB-\nsc\nMr_2\nM:G\nmG\nMG\nMB-\nMB-\nMr_3\nM:A\\\nmA\\\nmA\\\nmA\\\nMc\nMc\nMr_3\nsB-\nMA\\\nMG\nMc\n*custosB\n"
         },
         {
             "image_name": "116v.jpg",
@@ -2098,7 +2098,7 @@
             "agnostic": "clef.C:L4, accidental.flat:S3, accidental.flat:L5, note.whole:S3, rest.half:L2, note.whole:L2, note.half_up:S1, note.half_up:L1, note.half_up:S2, note.half_up:L2, note.half_down:S3, dot:S3, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:L2, note.quarter_up:L2, note.whole:S3, note.half_up:L3, note.half_up:S2, note.half_up:L3, note.half_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.whole:L2, rest.whole:L2, rest.half:L3, note.half_down:S3, note.half_down:L3, note.half_down:L3, rest.half:L4, note.half_down:L4, custos:S3",
             "image_id": 2958,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nsB-\nMr_2\nsF\nME-\nMD\nMG\nMF\nM.B-\nmB-\nmA\nmG\nmF\nmF\nsB-\nMA\nMG\nMA\nMB-\nmA\nmG\nsF\nsr_2\nMr_3\nMB-\nMA\\\nMA\\\nMr_4\nMc\n*custosB\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nsB-\nMr_2\nsF\nME-\nMD\nMG\nMF\nM:B-\nmB-\nmA\nmG\nmF\nmF\nsB-\nMA\nMG\nMA\nMB-\nmA\nmG\nsF\nsr_2\nMr_3\nMB-\nMA\\\nMA\\\nMr_4\nMc\n*custosB\n"
         },
         {
             "image_name": "116v.jpg",
@@ -2113,7 +2113,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_down:S3, note.half_down:S3, note.half_down:L3, dot:S3, note.quarter_down:L3, note.whole:S2, rest.half:L3, note.whole:S3, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L3, note.half_down:S3, note.half_down:L4, custos:S3",
             "image_id": 2958,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:116v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMB-\nMB-\nM.A\\\nmA\\\nsG\nMr_3\nsB-\nmA\nmG\nM.F\nmG\nmA\\\nmB-\nsc\nmB-\nmA\\\nM.G\nmA\nmB-\nmc\nsd\nmc\nmB-\nMA\\\nMB-\nMc\n*custosB\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMB-\nMB-\nM:A\\\nmA\\\nsG\nMr_3\nsB-\nmA\nmG\nM:F\nmG\nmA\\\nmB-\nsc\nmB-\nmA\\\nM:G\nmA\nmB-\nmc\nsd\nmc\nmB-\nMA\\\nMB-\nMc\n*custosB\n"
         },
         {
             "image_name": "116v.jpg",
@@ -2143,7 +2143,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.half_down:S4, dot:S4, note.quarter_down:L5, accidental.flat:S5, note.half_down:S5, note.quarter_down:L5, note.quarter_down:S4, note.whole:L4, rest.half:L3, note.half_down:S3, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.half_down:S4, note.half_down:L5, note.half_down:L4, note.half_down:S3, note.half_down:L5, note.half_down:S4, note.half_down:S4, note.half_down:L4, note.half_down:L4, custos:S3",
             "image_id": 2959,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nM.f\nmg\nMa-\nmg\nmf\nse-\nMr_3\nMd\nMc\\\nMd\nMe-\nMf\nMg\nMe-\nMd\nMg\nMf\nMf\nMe-\nMe-\n*custosd\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nM:f\nmg\nMa-\nmg\nmf\nse-\nMr_3\nMd\nMc\\\nMd\nMe-\nMf\nMg\nMe-\nMd\nMg\nMf\nMf\nMe-\nMe-\n*custosd\n"
         },
         {
             "image_name": "117r.jpg",
@@ -2158,7 +2158,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.half_down:S3, note.half_down:S3, note.half_down:L3, note.half_down:S4, note.half_down:L4, note.half_down:L4, note.whole:S3, rest.half:L3, note.half_down:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.whole:L3, rest.half:L3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.quarter_down:L4, note.quarter_down:S4, note.half_down:L5, note.half_down:L5, rest.half:L3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.quarter_down:S3, note.quarter_down:S3, note.half_down:L3, note.half_down:L3, custos:S4",
             "image_id": 2959,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nMd\nMc\\\nMf\nMe-\nMe-\nsd\nMr_3\nMd\nM.d\nmd\nsc\nMr_3\nM.c\\\nmd\nme-\nmf\nMg\nMg\nMr_3\nM.d\nmd\nmd\nmd\nMc\\\nMc\\\n*custosf\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMd\nMd\nMc\\\nMf\nMe-\nMe-\nsd\nMr_3\nMd\nM:d\nmd\nsc\nMr_3\nM:c\\\nmd\nme-\nmf\nMg\nMg\nMr_3\nM:d\nmd\nmd\nmd\nMc\\\nMc\\\n*custosf\n"
         },
         {
             "image_name": "117r.jpg",
@@ -2188,7 +2188,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, rest.half:L4, note.half_down:S4, note.half_down:L5, note.half_down:L4, note.whole:S4, rest.half:L4, note.half_down:S4, note.half_down:L5, note.half_down:L4, note.half_down:S4, note.half_down:S3, note.whole:L4, rest.half:L4, note.whole:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S3, dot:S3, note.quarter_down:L4, note.whole:S4, rest.whole:L3, note.half_down:L4, dot:S4, note.quarter_down:S4, note.half_down:L5, note.half_down:S3, dot:S3, note.quarter_down:L4, note.half_down:S4, custos:L3",
             "image_id": 2959,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMr_4\nMf\nMg\nMe-\nsf\nMr_4\nMf\nMg\nMe-\nMf\nMd\nse-\nMr_4\nsg\nmf\nme-\nM.d\nme-\nsf\nsr_3\nM.e-\nmf\nMg\nM.d\nme-\nMf\n*custosc\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMr_4\nMf\nMg\nMe-\nsf\nMr_4\nMf\nMg\nMe-\nMf\nMd\nse-\nMr_4\nsg\nmf\nme-\nM:d\nme-\nsf\nsr_3\nM:e-\nmf\nMg\nM:d\nme-\nMf\n*custosc\n"
         },
         {
             "image_name": "117r.jpg",
@@ -2203,7 +2203,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, rest.whole:L3, note.half_up:L3, note.whole:S4, note.half_down:S4, note.half_down:L5, dot:S5, note.beamedRight1_down:S4, note.beamedLeft1_down:L4, accidental.natural:S3, note.whole:S3, rest.half:L4, note.whole:L4, note.half_down:S3, note.whole:L3, note.breve:S3, verticalLine:L1, verticalLine:L1",
             "image_id": 2959,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nsr_3\nMc\nsf\nMf\nM.g\nUfL\nUe-J\nsdnX\nMr_4\nse-\nMd\nsc\nSd\n==\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nsr_3\nMc\nsf\nMf\nM:g\nUf(\nUe-)\nsdnX\nMr_4\nse-\nMd\nsc\nSd\n==\n"
         },
         {
             "image_name": "117r.jpg",
@@ -2233,7 +2233,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.half_down:L4, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.whole:S4, rest.half:L3, note.half_down:L3, note.half_down:L3, dot:S3, note.quarter_down:S3, note.whole:L4, rest.half:L2, note.half_up:S2, dot:S2, note.quarter_up:S2, note.half_up:S2, note.half_down:S3, note.half_down:S3, rest.half:L3, note.half_down:L3, dot:S3, note.quarter_down:L3, note.quarter_down:L3, note.quarter_down:L3, note.half_down:L4, note.half_down:L4, rest.half:L3, note.whole:S3, note.half_down:L3, custos:S2",
             "image_id": 2959,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nMF\nMD\\\nME-\nMF\nsG\nMr_3\nMD\\\nM.D\\\nmE-\nsF\nMr_2\nM.C\nmC\nMC\nME-\nME-\nMr_3\nM.D\\\nmD\\\nmD\\\nmD\\\nMF\nMF\nMr_3\nsE-\nMD\\\n*custosC\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nMF\nMD\\\nME-\nMF\nsG\nMr_3\nMD\\\nM:D\\\nmE-\nsF\nMr_2\nM:C\nmC\nMC\nME-\nME-\nMr_3\nM:D\\\nmD\\\nmD\\\nmD\\\nMF\nMF\nMr_3\nsE-\nMD\\\n*custosC\n"
         },
         {
             "image_name": "117r.jpg",
@@ -2248,7 +2248,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.half_up:S2, note.half_down:L4, note.whole:S3, rest.half:L2, note.whole:L2, note.half_up:S1, note.half_up:L1, note.half_up:S2, note.half_up:L2, note.half_down:S3, dot:S3, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:L2, note.quarter_up:L2, note.whole:S3, note.half_up:L3, note.half_up:S2, note.half_up:L3, note.half_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.whole:L2, rest.whole:L2, rest.half:L3, note.half_down:S3, custos:L3",
             "image_id": 2959,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nMC\nMF\nsE-\nMr_2\nsBB-\nMAA\nMGG\nMC\nMBB-\nM.E-\nmE-\nmD\nmC\nmBB-\nmBB-\nsE-\nMD\nMC\nMD\nME-\nmD\nmC\nsBB-\nsr_2\nMr_3\nME-\n*custosD\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nMC\nMF\nsE-\nMr_2\nsBB-\nMAA\nMGG\nMC\nMBB-\nM:E-\nmE-\nmD\nmC\nmBB-\nmBB-\nsE-\nMD\nMC\nMD\nME-\nmD\nmC\nsBB-\nsr_2\nMr_3\nME-\n*custosD\n"
         },
         {
             "image_name": "117r.jpg",
@@ -2263,7 +2263,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, note.half_down:L3, note.half_down:L3, rest.half:L3, note.half_down:L4, note.half_down:S3, note.half_down:S3, note.half_down:L3, dot:S3, note.quarter_down:L3, note.whole:S2, rest.half:L3, note.whole:S3, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L2, dot:S2, note.quarter_up:S2, note.quarter_down:L3, note.quarter_down:S3, note.whole:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, custos:L4",
             "image_id": 2959,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nMD\\\nMD\\\nMr_3\nMF\nME-\nME-\nM.D\\\nmD\\\nsC\nMr_3\nsE-\nmD\nmC\nM.BB-\nmC\nmD\\\nmE-\nsF\nmE-\nmD\\\nM.C\nmD\nmE-\nmF\nsG\n*custosF\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nMD\\\nMD\\\nMr_3\nMF\nME-\nME-\nM:D\\\nmD\\\nsC\nMr_3\nsE-\nmD\nmC\nM:BB-\nmC\nmD\\\nmE-\nsF\nmE-\nmD\\\nM:C\nmD\nmE-\nmF\nsG\n*custosF\n"
         },
         {
             "image_name": "117r.jpg",
@@ -2278,7 +2278,7 @@
             "agnostic": "clef.F:L4, accidental.flat:L2, accidental.flat:S3, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L3, note.half_down:S3, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.half_down:S3, note.quarter_up:L3, note.quarter_up:S2, accidental.natural:L2, note.whole:L2, rest.whole:L1, note.breve:S0, note.breve:L2, verticalLine:L1, verticalLine:L1",
             "image_id": 2959,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nmF\nmE-\nMD\\\nME-\nMF\nmE-\nmD\\\nM.C\nmD\nME-\nmD\nmC\nsBB\nsr_1\nSFF\nSBB-\n==\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nmF\nmE-\nMD\\\nME-\nMF\nmE-\nmD\\\nM:C\nmD\nME-\nmD\nmC\nsBB\nsr_1\nSFF\nSBB-\n==\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2293,7 +2293,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, metersign.Ct:L3, note.whole:L4, note.whole:L3, note.half_down:L4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:L4, note.half_down:S3, note.whole:L4, rest.breve:L3, rest.whole:L3, rest.half:L2, note.whole:S2, note.half_up:L3, custos:S3",
             "image_id": 2960,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nsg\nMb-\nMf\nsg\nM.f\nmg\nma\nmb-\nscc\nMb-\nMa\nsb-\nMa\nsb-\nSr_3\nsr_3\nMr_2\nsf\nMg\n*custosa\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\n*met(C)\nsb-\nsg\nMb-\nMf\nsg\nM:f\nmg\nma\nmb-\nscc\nMb-\nMa\nsb-\nMa\nsb-\nSr_3\nsr_3\nMr_2\nsf\nMg\n*custosa\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2308,7 +2308,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.whole:S3, note.whole:L4, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.whole:L4, note.half_down:S3, note.half_down:L4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_down:S3, note.half_up:L3, note.half_up:L3, accidental.sharp:S2, note.half_up:S2, note.half_up:L3, accidental.sharp:S2, note.whole:S2, rest.half:L3, note.whole:S3, note.half_down:S3, note.whole:L4, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:L4, custos:S5",
             "image_id": 2960,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nsa\nsb-\nma\nmb-\nscc\nsb-\nMa\nMb-\nM.b-\nmb-\nMa\nMg\nMg\nMf#\nMg\nsf#\nMr_3\nsa\nMa\nsb-\nM.dd\nmdd\nMb-\n*custosee\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nsa\nsb-\nma\nmb-\nscc\nsb-\nMa\nMb-\nM:b-\nmb-\nMa\nMg\nMg\nMf#\nMg\nsf#\nMr_3\nsa\nMa\nsb-\nM:dd\nmdd\nMb-\n*custosee\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2323,7 +2323,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.quarter_down:S5, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:S3, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_down:L3, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_down:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_up:S2, custos:L4",
             "image_id": 2960,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nmee-\nmdd\nmcc\nmb-\nMcc\nM.cc\nmcc\nMa\nmdd\nmcc\nmb-\nma\nMb-\nM.b-\nmb-\nMg\\\nmcc\nmb-\nma\nmg\\\nMa\nM.a\nma\nMf\n*custosb\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nmee-\nmdd\nmcc\nmb-\nMcc\nM:cc\nmcc\nMa\nmdd\nmcc\nmb-\nma\nMb-\nM:b-\nmb-\nMg\\\nmcc\nmb-\nma\nmg\\\nMa\nM:a\nma\nMf\n*custosb\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2353,7 +2353,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, accidental.sharp:L4, note.half_down:L4, note.half_down:S4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.whole:L4, accidental.flat:S3, note.whole:S3, note.half_down:L3, note.breve:S2, note.breve:S2, verticalLine:L1, verticalLine:L1",
             "image_id": 2960,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nmcc\nmb-\nma\nmg\\\nMf\nMb-\nma\nmb-\nscc\nMbX#\nMcc\nM.cc\nmcc\nsb-\nsa-\nMg\\\nSf\nSf\n==\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nmcc\nmb-\nma\nmg\\\nMf\nMb-\nma\nmb-\nscc\nMbX#\nMcc\nM:cc\nmcc\nsb-\nsa-\nMg\\\nSf\nSf\n==\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2368,7 +2368,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, metersign.Ct:L4, rest.breve:L3, rest.half:L3, note.whole:S3, note.half_down:L4, note.whole:S4, note.whole:L5, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:L4, note.half_down:S3, note.whole:L2, note.half_up:S2, note.whole:L3, note.whole:S3, dot:S3, note.half_up:L3, note.half_down:S4, note.quarter_down:L4, note.quarter_down:S3, custos:L3",
             "image_id": 2960,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nSr_3\nMr_3\nsB-\nMc\nsd\nse-\nsd\nMc\nMB-\nsc\nMB-\nsF\nMG\nsA\ns.B-\nMA\nMd\nmc\nmB-\n*custosA\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\n*met(C)\nSr_3\nMr_3\nsB-\nMc\nsd\nse-\nsd\nMc\nMB-\nsc\nMB-\nsF\nMG\nsA\ns:B-\nMA\nMd\nmc\nmB-\n*custosA\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2383,7 +2383,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_down:L3, note.whole:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L4, note.quarter_down:S4, note.whole:L5, note.half_down:S4, note.whole:L4, note.half_down:S4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:L4, accidental.sharp:S3, note.half_down:S3, note.half_down:L4, note.half_up:L3, note.half_up:S2, note.half_up:L3, note.whole:S4, note.half_down:S4, note.whole:S4, rest.half:L4, note.half_down:S4, dot:S4, note.quarter_down:S4, custos:S3",
             "image_id": 2960,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMA\\\nsd\nmc\nmB-\nmc\nmd\nse-\nMd\nsc\nMd\nM.d\nmd\nMc\nMBX#\nMc\nMA\nMG\nMA\nsd\nMd\nsd\nMr_4\nM.d\nmd\n*custosB\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMA\\\nsd\nmc\nmB-\nmc\nmd\nse-\nMd\nsc\nMd\nM:d\nmd\nMc\nMBX#\nMc\nMA\nMG\nMA\nsd\nMd\nsd\nMr_4\nM:d\nmd\n*custosB\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2398,7 +2398,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.half_down:S3, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_down:L3, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_down:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_up:S2, note.quarter_down:L4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L3, note.half_up:L3, custos:L3",
             "image_id": 2960,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nMB-\nme-\nmd\nmc\nmB-\nMc\nM.c\nmc\nMA\\\nmd\nmc\nmB-\nmA\\\nMB-\nM.B-\nmB-\nMG\nmc\nmB-\nmA\nmG\nMA\nMA\n*custosA\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nMB-\nme-\nmd\nmc\nmB-\nMc\nM:c\nmc\nMA\\\nmd\nmc\nmB-\nmA\\\nMB-\nM:B-\nmB-\nMG\nmc\nmB-\nmA\nmG\nMA\nMA\n*custosA\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2413,7 +2413,7 @@
             "agnostic": "clef.C:L4, accidental.flat:L5, accidental.flat:S3, note.quarter_up:L3, note.half_up:L2, note.quarter_down:S3, note.quarter_down:L3, note.quarter_up:S2, note.quarter_up:L2, note.half_up:S2, note.half_up:S2, dot:S2, note.quarter_up:S2, note.half_up:S2, accidental.flat:L3, note.whole:L3, note.half_up:S2, note.half_down:S3, note.half_down:S3, note.half_up:S2, note.half_down:S3, note.half_up:L2, note.half_up:S2, note.half_down:S3, dot:S3, note.quarter_down:L4, note.whole:S4, note.quarter_down:L4, note.quarter_down:S3, note.whole:L4, custos:S4",
             "image_id": 2960,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:117v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC4\n*k[b-e-]\nmA\nMF\nmB-\nmA\\\nmG\nmF\nMG\nM.G\nmG\nMG\nsA-\nMG\nMB-\nMB-\nMG\nMB-\nMF\nMG\nM.B-\nmc\nsd\nmc\nmB-\nsc\n*custosd\n"
+            "humdrum-mens": "*clefC4\n*k[b-e-]\nmA\nMF\nmB-\nmA\\\nmG\nmF\nMG\nM:G\nmG\nMG\nsA-\nMG\nMB-\nMB-\nMG\nMB-\nMF\nMG\nM:B-\nmc\nsd\nmc\nmB-\nsc\n*custosd\n"
         },
         {
             "image_name": "117v.jpg",
@@ -2443,7 +2443,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, metersign.Ct:L3, rest.longa2:L3, rest.longa2:L3, note.whole:S4, note.whole:S3, note.half_down:L4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L3, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.half_down:L4, note.half_down:S3, note.whole:S4, accidental.sharp:L4, note.half_down:L4, note.whole:S4, note.breve:S4, note.half_down:S4, note.half_down:S4, custos:S4",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nLr_3\nLr_3\nsf\nsd\nMe-\nMB-\nsc\nM.B-\nmc\nmd\nme-\nsf\nMe-\nMd\nsf\nMeX#\nsf\nSf\nMf\nMf\n*custosf\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nLr_3\nLr_3\nsf\nsd\nMe-\nMB-\nsc\nM:B-\nmc\nmd\nme-\nsf\nMe-\nMd\nsf\nMeX#\nsf\nSf\nMf\nMf\n*custosf\n"
         },
         {
             "image_name": "118r.jpg",
@@ -2458,7 +2458,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.quarter_down:S4, note.half_down:S4, note.half_down:S4, note.half_down:L4, note.half_down:S3, note.half_down:L3, note.whole:S3, rest.half:L4, accidental.sharp:S4, note.whole:S4, note.half_down:S4, note.whole:L5, rest.whole:L3, note.half_down:L5, dot:S5, note.quarter_down:L5, note.half_down:L4, accidental.flat:S5, note.quarter_down:S5, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.half_down:S4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:S3, custos:L5",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nmf\nMf\nMf\nMe-\nMd\nMc\\\nsd\nMr_4\nsf#\nMf\nsg\nsr_3\nM.g\nmg\nMe-\nma-\nmg\nmf\nme-\nMf\nM.f\nmf\nMd\n*custosg\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nmf\nMf\nMf\nMe-\nMd\nMc\\\nsd\nMr_4\nsf#\nMf\nsg\nsr_3\nM:g\nmg\nMe-\nma-\nmg\nmf\nme-\nMf\nM:f\nmf\nMd\n*custosg\n"
         },
         {
             "image_name": "118r.jpg",
@@ -2473,7 +2473,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_down:L3, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_down:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_up:S2, note.quarter_down:L4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.whole:L3, note.half_down:S4, note.whole:S2, custos:L5",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nmg\nmf\nme-\nmd\nMe-\nM.e-\nme-\nMc\\\nmf\nme-\nmd\nmc\\\nMd\nM.d\nmd\nMB-\nme-\nmd\nmc\nmB-\nsc\nMf\nsB-\n*custosg\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nmg\nmf\nme-\nmd\nMe-\nM:e-\nme-\nMc\\\nmf\nme-\nmd\nmc\\\nMd\nM:d\nmd\nMB-\nme-\nmd\nmc\nmB-\nsc\nMf\nsB-\n*custosg\n"
         },
         {
             "image_name": "118r.jpg",
@@ -2488,7 +2488,7 @@
             "agnostic": "clef.C:L3, accidental.flat:S2, accidental.flat:L4, rest.half:L4, note.half_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, accidental.sharp:L4, note.half_down:L4, note.half_down:S4, note.half_down:S4, note.half_down:S4, note.half_down:S3, note.half_down:S4, note.half_down:L3, note.half_down:S3, note.half_down:S4, dot:S4, note.quarter_down:L5, note.whole:S5, note.quarter_down:L5, note.quarter_down:S4, custos:L5",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMr_4\nMg\nmf\nme-\nmd\nmc\\\nMB-\nMe-\nmd\nme-\nsf\nMeX#\nMf\nMf\nMf\nMd\nMf\nMc\\\nMd\nM.f\nmg\nsa\nmg\nmf\n*custosg\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMr_4\nMg\nmf\nme-\nmd\nmc\\\nMB-\nMe-\nmd\nme-\nsf\nMeX#\nMf\nMf\nMf\nMd\nMf\nMc\\\nMd\nM:f\nmg\nsa\nmg\nmf\n*custosg\n"
         },
         {
             "image_name": "118r.jpg",
@@ -2518,7 +2518,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, metersign.Ct:L4, rest.half:L2, note.whole:L2, note.half_up:S2, note.whole:L3, note.whole:S3, note.whole:L3, note.quarter_up:S2, note.quarter_up:L2, note.half_up:S1, note.whole:L2, note.half_up:S0, note.half_up:L1, note.whole:S0, note.whole:L2, rest.whole:L1, note.whole:S0, note.whole:L1, dot:S1, note.half_up:S1, note.half_up:L2, custos:S3",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nMr_2\nsBB-\nMC\nsD\nsE-\nsD\nmC\nmBB-\nMAA\nsBB-\nMFF\nMGG\nsFF\nsBB-\nsr_1\nsFF\ns.GG\nMAA\nMBB-\n*custosE\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nMr_2\nsBB-\nMC\nsD\nsE-\nsD\nmC\nmBB-\nMAA\nsBB-\nMFF\nMGG\nsFF\nsBB-\nsr_1\nsFF\ns:GG\nMAA\nMBB-\n*custosE\n"
         },
         {
             "image_name": "118r.jpg",
@@ -2533,7 +2533,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.half_down:S3, note.quarter_down:L4, note.quarter_down:S3, note.quarter_up:L3, note.quarter_up:S2, note.quarter_up:L2, note.quarter_up:S1, note.half_up:L1, note.whole:S0, note.half_up:S1, note.half_up:L2, note.whole:S0, note.half_up:L2, note.half_down:S5, dot:S5, note.quarter_down:S5, note.half_down:L4, note.half_down:S4, note.half_up:S2, note.half_down:L3, note.half_down:S3, note.whole:L3, rest.half:L3, note.whole:L3, note.half_down:L3, custos:S4",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nME-\nmF\nmE-\nmD\nmC\nmBB-\nmAA\nMGG\nsFF\nMAA\nMBB-\nsFF\nMBB-\nM.B-\nmB-\nMF\nMG\nMC\nMD\\\nME-\nsD\nMr_3\nsD\nMD\\\n*custosG\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nME-\nmF\nmE-\nmD\nmC\nmBB-\nmAA\nMGG\nsFF\nMAA\nMBB-\nsFF\nMBB-\nM:B-\nmB-\nMF\nMG\nMC\nMD\\\nME-\nsD\nMr_3\nsD\nMD\\\n*custosG\n"
         },
         {
             "image_name": "118r.jpg",
@@ -2548,7 +2548,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.whole:S4, rest.half:L4, note.half_down:S4, dot:S4, note.quarter_down:S4, note.half_down:S3, accidental.flat:L5, note.quarter_down:L5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.half_down:L4, note.half_down:L4, dot:S4, note.quarter_down:L4, note.half_down:L3, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_down:S3, note.half_down:S3, dot:S3, note.quarter_down:S3, note.half_up:S2, note.quarter_down:L4, note.quarter_down:S3, custos:L3",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nsG\nMr_4\nM.G\nmG\nME-\nmA-\nmG\nmF\nmE-\nMF\nM.F\nmF\nMD\\\nmG\nmF\nmE-\nmD\\\nME-\nM.E-\nmE-\nMC\nmF\nmE-\n*custosD\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nsG\nMr_4\nM:G\nmG\nME-\nmA-\nmG\nmF\nmE-\nMF\nM:F\nmF\nMD\\\nmG\nmF\nmE-\nmD\\\nME-\nM:E-\nmE-\nMC\nmF\nmE-\n*custosD\n"
         },
         {
             "image_name": "118r.jpg",
@@ -2563,7 +2563,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.quarter_up:L3, note.quarter_up:S2, note.half_up:L3, note.half_up:L3, dot:S3, note.quarter_up:L3, note.half_up:L2, note.quarter_down:S3, note.quarter_down:L3, note.quarter_up:S2, note.quarter_up:L2, note.whole:S2, note.whole:L4, note.whole:S3, rest.whole:L2, rest.half:L2, note.half_up:L2, note.half_up:L2, note.half_up:L1, note.half_up:L2, note.half_up:S0, note.whole:L1, note.whole:S0, rest.whole:L2, custos:L4",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nmD\nmC\nMD\nM.D\nmD\nMBB-\nmE-\nmD\\\nmC\nmBB-\nsC\nsF\nsE-\nsr_2\nMr_2\nMBB-\nMBB-\nMGG\nMBB-\nMFF\nsGG\nsFF\nsr_2\n*custosF\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nmD\nmC\nMD\nM:D\nmD\nMBB-\nmE-\nmD\\\nmC\nmBB-\nsC\nsF\nsE-\nsr_2\nMr_2\nMBB-\nMBB-\nMGG\nMBB-\nMFF\nsGG\nsFF\nsr_2\n*custosF\n"
         },
         {
             "image_name": "118r.jpg",
@@ -2578,7 +2578,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, rest.half:L3, note.half_down:L4, note.half_down:L4, note.half_down:L3, note.half_down:L4, note.half_up:S2, note.whole:L3, note.half_up:S2, dot:S2, note.quarter_up:L2, note.half_up:S1, note.half_up:L2, note.half_up:S2, note.half_down:L4, note.half_down:L3, note.half_down:S3, note.breve:L4, note.breve:L2, verticalLine:L1, verticalLine:L1",
             "image_id": 2961,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nMr_3\nMF\nMF\nMD\\\nMF\nMC\nsD\nM.C\nmBB-\nMAA\nMBB-\nMC\nMF\nMD\\\nME-\nSF\nSBB-\n==\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nMr_3\nMF\nMF\nMD\\\nMF\nMC\nsD\nM:C\nmBB-\nMAA\nMBB-\nMC\nMF\nMD\\\nME-\nSF\nSBB-\n==\n"
         },
         {
             "image_name": "118v.jpg",
@@ -2608,7 +2608,7 @@
             "agnostic": "clef.C:L1, accidental.flat:L4, accidental.flat:L2, note.half_up:S2, note.whole:L4, note.half_down:S3, note.whole:S4, note.half_down:L4, note.half_down:L5, dot:S5, note.quarter_down:S4, note.quarter_down:L4, note.quarter_down:S3, note.whole:L3, note.half_down:S3, note.whole:L4, note.quarter_down:S3, note.quarter_down:L3, note.whole:S2, rest.half:L2, note.whole:S2, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L4, note.half_down:S4, note.half_down:L4, note.half_down:S3, note.half_down:L3, custos:S3",
             "image_id": 2962,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:118v.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC1\n*k[b-e-]\nMf\nsb-\nMa\nscc\nMb-\nM.dd\nmcc\nmb-\nma\nsg\nMa\nsb-\nma\nmg\\\nsf\nMr_2\nsf\nMb-\nma\nmb-\nMcc\nMb-\nMa\nMg\\\n*custosa\n"
+            "humdrum-mens": "*clefC1\n*k[b-e-]\nMf\nsb-\nMa\nscc\nMb-\nM:dd\nmcc\nmb-\nma\nsg\nMa\nsb-\nma\nmg\\\nsf\nMr_2\nsf\nMb-\nma\nmb-\nMcc\nMb-\nMa\nMg\\\n*custosa\n"
         },
         {
             "image_name": "118v.jpg",
@@ -2713,7 +2713,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, metersign.Ct:L3, rest.half:L2, note.whole:S2, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L4, note.half_down:S4, dot:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, note.half_down:L4, note.whole:S3, rest.whole:L3, note.whole:S4, note.whole:S3, note.whole:L4, dot:S4, note.half_down:S3, note.whole:L3, rest.half:L4, note.half_down:S4, custos:S4",
             "image_id": 2963,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:119r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nMr_2\nsB-\nMe-\nmd\nme-\nM.f\nme-\nmd\nmc\\\nMB-\nMe-\nsd\nsr_3\nsf\nsd\ns.e-\nMd\nsc\nMr_4\nMf\n*custosf\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\n*met(C)\nMr_2\nsB-\nMe-\nmd\nme-\nM:f\nme-\nmd\nmc\\\nMB-\nMe-\nsd\nsr_3\nsf\nsd\ns:e-\nMd\nsc\nMr_4\nMf\n*custosf\n"
         },
         {
             "image_name": "119r.jpg",
@@ -2743,7 +2743,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, rest.half:L3, note.half_down:L4, note.half_down:S3, dot:S3, note.quarter_down:L3, note.whole:S2, note.whole:S4, note.whole:S2, rest.half:L4, note.half_down:S4, note.half_up:S2, note.half_up:S2, note.half_up:S2, note.half_down:S4, note.whole:L4, rest.whole:L3, rest.half:L2, note.whole:S2, note.half_down:L4, note.quarter_down:S3, note.quarter_down:L4, note.whole:S4, note.quarter_down:L4, note.quarter_down:S3, note.whole:L3, custos:S4",
             "image_id": 2963,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:119r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nMr_3\nMe-\nM.d\nmc\\\nsB-\nsf\nsB-\nMr_4\nMf\nMB-\nMB-\nMB-\nMf\nse-\nsr_3\nMr_2\nsB-\nMe-\nmd\nme-\nsf\nme-\nmd\nsc\n*custosf\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nMr_3\nMe-\nM:d\nmc\\\nsB-\nsf\nsB-\nMr_4\nMf\nMB-\nMB-\nMB-\nMf\nse-\nsr_3\nMr_2\nsB-\nMe-\nmd\nme-\nsf\nme-\nmd\nsc\n*custosf\n"
         },
         {
             "image_name": "119r.jpg",
@@ -2758,7 +2758,7 @@
             "agnostic": "clef.C:L3, accidental.flat:L4, accidental.flat:S2, rest.whole:L3, note.whole:S4, note.half_down:S3, note.whole:S4, note.half_down:L3, note.half_down:S3, note.half_down:L4, dot:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_down:S3, rest.half:L3, note.whole:S4, note.half_down:S3, note.half_down:L6, dot:S5, note.quarter_down:S5, note.half_down:L5, note.breve:S4, dot:S4, note.breve:S4, verticalLine:L1, verticalLine:L1",
             "image_id": 2963,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:119r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefC3\n*k[b-e-]\nsr_3\nsf\nMd\nsf\nMc\\\nMd\nM.e-\nme-\nmd\nmc\\\nMd\nMr_3\nsf\nMd\nM.b-\nma\nMg\nS.f\nSf\n==\n"
+            "humdrum-mens": "*clefC3\n*k[b-e-]\nsr_3\nsf\nMd\nsf\nMc\\\nMd\nM:e-\nme-\nmd\nmc\\\nMd\nMr_3\nsf\nMd\nM:b-\nma\nMg\nS:f\nSf\n==\n"
         },
         {
             "image_name": "119r.jpg",
@@ -2773,7 +2773,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, metersign.Ct:L4, rest.breve:L2, rest.whole:L2, note.whole:L2, note.whole:L1, note.half_up:L2, note.whole:S0, accidental.sharp:L0, note.half_up:L0, note.whole:S0, rest.whole:L2, note.whole:L4, note.whole:L3, note.whole:L4, note.half_up:L2, note.half_up:L2, note.half_up:S0, note.half_up:S0, note.half_up:L1, dot:S1, note.quarter_up:S1, custos:L2",
             "image_id": 2963,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:119r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nSr_2\nsr_2\nsBB-\nsGG\nMBB-\nsFF\nMEEX#\nsFF\nsr_2\nsF\nsD\nsF\nMBB-\nMBB-\nMFF\nMFF\nM.GG\nmAA\n*custosBB\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\n*met(C)\nSr_2\nsr_2\nsBB-\nsGG\nMBB-\nsFF\nMEEX#\nsFF\nsr_2\nsF\nsD\nsF\nMBB-\nMBB-\nMFF\nMFF\nM:GG\nmAA\n*custosBB\n"
         },
         {
             "image_name": "119r.jpg",
@@ -2788,7 +2788,7 @@
             "agnostic": "clef.F:L4, accidental.flat:S3, accidental.flat:L2, note.whole:L2, rest.half:L3, note.whole:L4, note.half_down:S3, note.whole:S4, note.half_down:L4, note.half_down:S4, dot:S4, note.quarter_down:L4, note.quarter_down:S3, note.quarter_down:L3, note.half_up:S2, note.half_up:L2, note.whole:S2, note.whole:L3, note.whole:L4, note.whole:L3, note.whole:L4, note.whole:L2, note.whole:S2, note.whole:L2, note.whole:S2, note.whole:L3, custos:S3",
             "image_id": 2963,
             "url": "https://muret.dlsi.ua.es/images/iiif/2/6%3A220:masters:119r.jpg/full/full/0/default.jpg",
-            "humdrum-mens": "*clefF4\n*k[b-e-]\nsBB-\nMr_3\nsF\nME-\nsG\nMF\nM.G\nmF\nmE-\nmD\\\nMC\nMBB-\nsC\nsD\nsF\nsD\nsF\nsBB-\nsC\nsBB-\nsC\nsD\n*custosE\n"
+            "humdrum-mens": "*clefF4\n*k[b-e-]\nsBB-\nMr_3\nsF\nME-\nsG\nMF\nM:G\nmF\nmE-\nmD\\\nMC\nMBB-\nsC\nsD\nsF\nsD\nsF\nsBB-\nsC\nsBB-\nsC\nsD\n*custosE\n"
         },
         {
             "image_name": "119r.jpg",
