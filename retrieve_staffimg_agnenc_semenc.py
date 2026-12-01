@@ -45,11 +45,18 @@ def save_encoding(region, encoding_type, output_dir):
     """Save a region's encoding to a text file."""
     seq = region[encoding_type]
 
+    encodtype_to_suffix = {
+        "agnostic": "agn",
+        "semantic": "sem",
+        "humdrum-mens": "mns"
+    }
+
     output_file = (
         output_dir
         / f"Folio{region['image_name'][:-4]}"
-        f"_Region{region['region_id']}_{encoding_type[:3]}.txt"
+        f"_Region{region['region_id']}_{encodtype_to_suffix[encoding_type]}.txt"
     )
+
     clean_sequence = " ".join(seq.split(', '))
     output_file.write_text(clean_sequence, encoding="utf-8")
 
@@ -65,7 +72,8 @@ def process_file(filepath, session):
     for region in musicwork["regions"]:
         extract_staff_image(region, output_dir, session)
         save_encoding(region, "agnostic", output_dir)
-        save_encoding(region, "semantic", output_dir)
+        #save_encoding(region, "semantic", output_dir)
+        save_encoding(region, "humdrum-mens", output_dir)
 
 
 def main():
